@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #05070a;
+    color: #e6edf3;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+@keyframes freshness-pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.animate-freshness-pulse {
+  animation: freshness-pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes comet-tail-sweep {
+  0% {
+    stroke-dashoffset: 14;
+    opacity: 0;
+  }
+  4% {
+    opacity: 0.55;
+  }
+  80% {
+    stroke-dashoffset: -106;
+    opacity: 0.55;
+  }
+  86% {
+    stroke-dashoffset: -106;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: -106;
+    opacity: 0;
+  }
+}
+
+@keyframes comet-mid-sweep {
+  0% {
+    stroke-dashoffset: 9;
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  80% {
+    stroke-dashoffset: -111;
+    opacity: 1;
+  }
+  86% {
+    stroke-dashoffset: -111;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: -111;
+    opacity: 0;
+  }
+}
+
+@keyframes comet-head-sweep {
+  0% {
+    stroke-dashoffset: 3.2;
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  80% {
+    stroke-dashoffset: -116.8;
+    opacity: 1;
+  }
+  86% {
+    stroke-dashoffset: -116.8;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: -116.8;
+    opacity: 0;
+  }
+}
+
+.animate-comet-tail {
+  stroke-dasharray: 14 240;
+  stroke-dashoffset: 14;
+  animation: comet-tail-sweep 4.2s linear infinite;
+  filter: blur(1.2px);
+}
+
+.animate-comet-mid {
+  stroke-dasharray: 9 240;
+  stroke-dashoffset: 9;
+  animation: comet-mid-sweep 4.2s linear infinite;
+  filter: drop-shadow(0 0 4px rgba(52, 211, 153, 0.8));
+}
+
+.animate-comet-head {
+  stroke-dasharray: 3.2 240;
+  stroke-dashoffset: 3.2;
+  animation: comet-head-sweep 4.2s linear infinite;
+  filter: drop-shadow(0 0 6px rgba(167, 243, 208, 0.95));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-freshness-pulse {
+    animation: none;
+    opacity: 0;
+  }
+
+  .animate-comet-tail,
+  .animate-comet-mid,
+  .animate-comet-head {
+    animation: none;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,51 @@
+name: Update Vulnerability Feed
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-vulns
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install --no-cache-dir -r scripts/requirements.txt
+
+      - name: Fetch and normalize vulnerability data
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: |
+          UTC_HOUR=$(date -u +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$UTC_HOUR" = "00" ] || [ "$UTC_HOUR" = "01" ]; then
+            python scripts/fetch_vulns.py
+          else
+            python scripts/fetch_vulns.py --skip-mitre
+          fi
+
+      - name: Commit and push updated JSON feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          if git diff --cached --quiet -- public/data/; then
+            echo "No changes in public/data/ to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update vulnerability feed $(date -u +'%Y-%m-%dT%H:%MZ')"
+          git push

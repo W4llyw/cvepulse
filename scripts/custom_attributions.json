@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional manual threat actor attribution overrides keyed by CVE ID. Entries here are merged automatically by scripts/fetch_vulns.py on every run.",
+  "overrides": {}
+}
