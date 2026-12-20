@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:33:24Z",
+  "generated_at": "2026-12-20T17:18:00Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -15,14 +15,14 @@
       "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.9978,
+        "epss_score": 0.9984,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -63,14 +63,14 @@
       "summary": "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.9948,
+        "epss_score": 0.997,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -111,14 +111,14 @@
       "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.987,
+        "epss_score": 0.9881,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -5915,14 +5915,14 @@
       "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.0239,
+        "epss_score": 0.0271,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -5971,14 +5971,14 @@
       "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.0158,
+        "epss_score": 0.0169,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -6211,14 +6211,14 @@
       "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.1048,
+        "epss_score": 0.1049,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -7979,14 +7979,14 @@
       "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.0118,
+        "epss_score": 0.0124,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-11-20",
         "kev_added": "2026-11-20",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
@@ -8622,14 +8622,14 @@
       "summary": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells and run commands as root.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.2356,
+        "epss_score": 0.2394,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-10-28",
         "kev_added": "2026-10-28",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-20T17:17:35Z"
       },
       "affected": [
         {
