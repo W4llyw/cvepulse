@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:15:24Z",
+  "generated_at": "2026-12-21T08:50:37Z",
   "count": 272,
   "sources": [
     "CISA KEV",
@@ -358,21 +358,346 @@
       "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.5,
         "epss_score": 0.8079,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-12-16",
+        "published": "2026-12-08",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "Windows",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 1607",
+          "versions": "< 10.0.14393.9782"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 1809",
+          "versions": "< 10.0.17763.9623"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 21H2",
+          "versions": "< 10.0.19044.7940"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 22H2",
+          "versions": "< 10.0.19045.7940"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 24H2",
+          "versions": "< 10.0.26100.10185"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 25H2",
+          "versions": "< 10.0.26200.10185"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 26H1",
+          "versions": "< 10.0.28000.3779"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 26H2",
+          "versions": "< 10.0.26300.10185"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Desigo Cc",
+          "versions": "8.0"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Pcs 7",
+          "versions": "9.1"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc127E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc227E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc277E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc227G Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc277G  Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc277G Pro Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc327G  Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc377G Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc327E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc347E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc347G Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc377E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc427E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc477E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc477E Pro Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc527G Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc547J Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc627E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc627E-5 Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc647E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc677E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc847E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc1047E Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc3000 Smart V2 Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc3000 Smart V3 Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-21A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-24A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-28A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-29A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-32A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Px-32A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-39A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Px-39A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Px-39A Pro Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-53A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-53B Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-54A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-56A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Bx-59A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Md-57A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Px-24A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Px-28A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rc-543A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rc-543B Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rc-545A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rw-545A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rs-545A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rs-717A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rs-828A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rw-528A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rw-548A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rs-528A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rs-548A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rw-543A Firmware",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Simatic Ipc Rw-543B Firmware",
+          "versions": "All / unspecified"
         }
       ],
       "tags": [
@@ -409,10 +734,15 @@
           "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
           "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705"
+        ],
         "writeups": [
           "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-          "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+          "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+          "https://cert-portal.siemens.com/productcert/html/ssa-135195.html",
+          "https://cert-portal.siemens.com/productcert/html/ssa-476645.html",
+          "https://cert-portal.siemens.com/productcert/html/ssa-774070.html"
         ]
       }
     },
@@ -421,21 +751,41 @@
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
       "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7592,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-12-16",
+        "published": "2026-12-09",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Fortinet",
           "product": "FortiWeb",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortiweb",
+          "versions": ">= 7.4.10, < 7.4.14"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortiweb",
+          "versions": ">= 7.6.5, < 7.6.10"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortiweb",
+          "versions": ">= 8.0.2, < 8.0.6"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortiweb",
+          "versions": "7.2.12"
         }
       ],
       "tags": [
@@ -464,9 +814,13 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-          "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+          "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "https://fortiguard.fortinet.com/psirt/#7607"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+        ],
         "writeups": [
           "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
         ]
@@ -477,21 +831,56 @@
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8556,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-12-15",
+        "published": "2026-11-26",
         "kev_added": "2026-12-15",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Broadcom",
           "product": "VMware vCenter Server",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Cloud Foundation",
+          "versions": ">= 5.0, < 5.2.5"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Telco Cloud Infrastructure",
+          "versions": "3.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Telco Cloud Platform",
+          "versions": ">= 3.0, <= 5.2"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": "7.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": "8.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.0, < 9.0.2.0300"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.1, < 9.1.2.0"
         }
       ],
       "tags": [
@@ -520,9 +909,12 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-          "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+          "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123903"
+        ],
         "writeups": [
           "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
         ]
@@ -533,21 +925,51 @@
       "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
       "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.5948,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-12-11",
+        "published": "2026-11-30",
         "kev_added": "2026-12-11",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Vite",
           "product": "Vite",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Vitejs",
+          "product": "Vite",
+          "versions": ">= 4.0.0, < 6.4.6"
+        },
+        {
+          "vendor": "Vitejs",
+          "product": "Vite",
+          "versions": ">= 7.0.0, < 7.3.8"
+        },
+        {
+          "vendor": "Vitejs",
+          "product": "Vite",
+          "versions": ">= 8.0.0, < 8.1.7"
+        },
+        {
+          "vendor": "Vitejs",
+          "product": "Vite",
+          "versions": ">= 8.2.0, < 8.2.5"
+        },
+        {
+          "vendor": "Vitejs",
+          "product": "Vite",
+          "versions": ">= 8.3.0, < 8.3.7"
+        },
+        {
+          "vendor": "Voidzero",
+          "product": "Vite\\+",
+          "versions": "< 1.5.1"
         }
       ],
       "tags": [
@@ -562,10 +984,29 @@
           "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1",
+          "https://github.com/vitejs/vite/commit/517affb174632db347a6a2426f12eab020277946",
+          "https://github.com/vitejs/vite/commit/8ef8a1b27bcd0e8e7693569f98b52b1b111025ca",
+          "https://github.com/vitejs/vite/commit/e5f23b60f0c46a906a60986faad88a5bd7611a15",
+          "https://github.com/vitejs/vite/pull/24043",
+          "https://github.com/vitejs/vite/pull/24044",
+          "https://github.com/vitejs/vite/releases/tag/v6.4.6",
+          "https://github.com/vitejs/vite/releases/tag/v7.3.8",
+          "https://github.com/vitejs/vite/releases/tag/v8.1.7",
+          "https://github.com/vitejs/vite/releases/tag/v8.2.5",
+          "https://github.com/vitejs/vite/releases/tag/v8.3.7"
         ],
-        "pocs": [],
-        "writeups": []
+        "pocs": [
+          "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+        ],
+        "writeups": [
+          "https://github.com/vitejs/vite/blob/v6.4.6/packages/vite/CHANGELOG.md",
+          "https://github.com/vitejs/vite/blob/v7.3.8/packages/vite/CHANGELOG.md",
+          "https://github.com/vitejs/vite/blob/v8.1.7/packages/vite/CHANGELOG.md",
+          "https://github.com/vitejs/vite/blob/v8.2.5/packages/vite/CHANGELOG.md"
+        ]
       }
     },
     {
@@ -959,21 +1400,31 @@
       "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
       "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.1,
         "epss_score": 0.685,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-12-10",
+        "published": "2026-12-02",
         "kev_added": "2026-12-10",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "JetBrains",
           "product": "TeamCity",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Jetbrains",
+          "product": "Teamcity",
+          "versions": "< 2026.1.7"
+        },
+        {
+          "vendor": "Jetbrains",
+          "product": "Teamcity",
+          "versions": ">= 2026.2, < 2026.2.3"
         }
       ],
       "tags": [
@@ -987,11 +1438,15 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+          "https://www.jetbrains.com/privacy-security/issues-fixed/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+        ],
         "writeups": [
-          "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
+          "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/"
         ]
       }
     },
@@ -1573,27 +2028,43 @@
       "title": "Drupal Core Remote Code Execution Vulnerability",
       "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.773,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-24",
+        "published": "2026-11-26",
         "kev_added": "2026-11-24",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Drupal",
           "product": "Core",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Drupal",
+          "product": "Drupal",
+          "versions": "< 10.6.22"
+        },
+        {
+          "vendor": "Drupal",
+          "product": "Drupal",
+          "versions": ">= 11.0.0, < 11.3.22"
+        },
+        {
+          "vendor": "Drupal",
+          "product": "Drupal",
+          "versions": ">= 11.4.0, < 11.4.13"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-636",
-        "high-epss"
+        "high-epss",
+        "CWE-306"
       ],
       "attributions": [],
       "articles": [],
@@ -1601,9 +2072,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+          "https://www.drupal.org/sa-core-2026-017"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-132165"
+        ],
         "writeups": [
           "https://www.drupal.org/sa-core-2026-017"
         ]
@@ -1614,21 +2088,26 @@
       "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
       "summary": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7821,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-23",
+        "published": "2026-11-20",
         "kev_added": "2026-11-23",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Project MONAI",
           "product": "MONAI Label",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Monai",
+          "product": "Monai Label",
+          "versions": "< 0.8.6"
         }
       ],
       "tags": [
@@ -1643,11 +2122,17 @@
           "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
           "https://github.com/Project-MONAI/MONAILabel/pull/1915"
+        ],
+        "pocs": [
+          "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133968"
+        ],
+        "writeups": [
+          "https://github.com/Project-MONAI/MONAILabel/pull/1915",
+          "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6",
+          "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
         ]
       }
     },
@@ -1697,27 +2182,48 @@
       "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
       "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.8,
         "epss_score": 0.8403,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-18",
+        "published": "2026-04-10",
         "kev_added": "2026-11-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "BerriAI",
           "product": "LiteLLM",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Litellm",
+          "product": "Litellm",
+          "versions": ">= 1.81.8, < 1.83.10"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Ansible Automation Platform",
+          "versions": ">= 2.0, < 2.6-9"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Openshift Ai",
+          "versions": ">= 3.3, < 3.3.4"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Openshift Lightspeed",
+          "versions": "All / unspecified"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-420",
-        "high-epss"
+        "high-epss",
+        "CWE-94"
       ],
       "attributions": [
         {
@@ -1748,12 +2254,20 @@
           "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
+          "https://access.redhat.com/errata/RHSA-2026:24866",
+          "https://access.redhat.com/errata/RHSA-2026:30056",
+          "https://access.redhat.com/security/cve/CVE-2026-40217",
+          "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-40217.json"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-40217"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
-          "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
+          "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+          "https://bugzilla.redhat.com/show_bug.cgi?id=2457301"
         ]
       }
     },
@@ -1762,21 +2276,26 @@
       "title": "Apache Axis Unsafe Reflection Vulnerability",
       "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7186,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-18",
+        "published": "2026-11-06",
         "kev_added": "2026-11-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Apache",
           "product": "Axis",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Axis",
+          "versions": ">= 1.0, <= 1.4"
         }
       ],
       "tags": [
@@ -1790,11 +2309,16 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-90436"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
+          "https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd",
+          "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-90436"
+        ],
         "writeups": [
-          "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz"
+          "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+          "http://www.openwall.com/lists/oss-security/2026/11/06/12"
         ]
       }
     },
@@ -1844,21 +2368,46 @@
       "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7709,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-10",
+        "published": "2026-11-02",
         "kev_added": "2026-11-10",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Barracuda Networks",
           "product": "Barracuda Email Security Gateway (ESG)",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 300 Firmware",
+          "versions": "< 9.4.0.030"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 400 Firmware",
+          "versions": "< 9.4.0.030"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 600 Firmware",
+          "versions": "< 9.4.0.030"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 800 Firmware",
+          "versions": "< 9.4.0.030"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 900 Firmware",
+          "versions": "< 9.4.0.030"
         }
       ],
       "tags": [
@@ -1879,9 +2428,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-116606"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
+          "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-116606"
+        ],
         "writeups": [
           "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
           "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0042.md",
@@ -1894,21 +2446,66 @@
       "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
       "summary": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.2,
         "epss_score": 0.6646,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-10",
+        "published": "2026-11-02",
         "kev_added": "2026-11-10",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Barracuda Networks",
           "product": "Multiple Products",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 300 Firmware",
+          "versions": "< 9.4.0.029"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 400 Firmware",
+          "versions": "< 9.4.0.029"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 600 Firmware",
+          "versions": "< 9.4.0.029"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 800 Firmware",
+          "versions": "< 9.4.0.029"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 900 Firmware",
+          "versions": "< 9.4.0.029"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Web Application Firewall",
+          "versions": "< 12.3.1.002"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Web Security Gateway Firmware",
+          "versions": "< 15.0.0.009"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Load Balancer Adc Firmware",
+          "versions": "< 6.4"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Message Archiver Firmware",
+          "versions": "< 5.5.4.002"
         }
       ],
       "tags": [
@@ -1929,9 +2526,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-111560"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
+          "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111560"
+        ],
         "writeups": [
           "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
           "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0041.md",
@@ -2056,21 +2656,61 @@
       "title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
       "summary": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.1,
         "epss_score": 0.5707,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-11-03",
+        "published": "2026-10-31",
         "kev_added": "2026-11-03",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "WordPress",
           "product": "WordPress Core",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 4.7, < 4.7.39"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 4.8, < 4.8.34"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 4.9, < 4.9.35"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 5.0, < 5.0.31"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 5.1, < 5.1.28"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 5.2, < 5.2.30"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 5.3, < 5.3.27"
+        },
+        {
+          "vendor": "Wordpress",
+          "product": "Wordpress",
+          "versions": ">= 5.4, < 5.4.25"
         }
       ],
       "tags": [
@@ -2084,12 +2724,22 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
+          "https://core.trac.wordpress.org/browser/tags/7.1.4/src/wp-admin/includes/class-wp-upgrader.php#L346",
+          "https://core.trac.wordpress.org/browser/tags/7.1.4/src/wp-admin/includes/update-core.php#L1545"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-119977"
+        ],
         "writeups": [
           "https://wordpress.org/news/2026/10/wordpress-7-1-4",
-          "https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-core/wordpress-core-470-713-unauthenticated-upgrade-window-staged-installer-remote-code-execution"
+          "https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-core/wordpress-core-470-713-unauthenticated-upgrade-window-staged-installer-remote-code-execution",
+          "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/class-core-upgrader.php#L162",
+          "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/class-wp-upgrader.php#L378",
+          "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/update-core.php#L1549",
+          "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/setup-config.php#L282",
+          "https://wordpress.org/news/2026/10/wordpress-7-1-4/",
+          "https://www.wordfence.com/threat-intel/vulnerabilities/id/4b4da0cf-d9f4-47c4-a0e8-6c4dc5a6f250?source=cve"
         ]
       }
     },
@@ -2098,21 +2748,51 @@
       "title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
       "summary": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.7645,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-29",
+        "published": "2026-10-13",
         "kev_added": "2026-10-29",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "GitLab",
           "product": "Community Edition and Enterprise Edition",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Gitlab",
+          "product": "Gitlab",
+          "versions": ">= 19.2.0, < 19.2.8"
+        },
+        {
+          "vendor": "Gitlab",
+          "product": "Gitlab",
+          "versions": ">= 19.3.0, < 19.3.5"
+        },
+        {
+          "vendor": "Gitlab",
+          "product": "Gitlab",
+          "versions": ">= 19.4.0, < 19.4.2"
+        },
+        {
+          "vendor": "Ruby-Lang",
+          "product": "Ruby",
+          "versions": ">= 3.3.0, < 3.3.13"
+        },
+        {
+          "vendor": "Ruby-Lang",
+          "product": "Ruby",
+          "versions": ">= 3.4.0, < 3.4.12"
+        },
+        {
+          "vendor": "Ruby-Lang",
+          "product": "Ruby",
+          "versions": ">= 4.0.0, < 4.0.8"
         }
       ],
       "tags": [
@@ -2126,12 +2806,20 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-97229"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
+          "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/rapid7/metasploit-framework/pull/22017",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-97229"
+        ],
         "writeups": [
           "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves",
-          "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/"
+          "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/",
+          "https://gitlab.com/gitlab-org/gitlab/-/work_items/630686",
+          "https://hackerone.com/reports/4055749",
+          "https://hackerone.com/reports/4058589",
+          "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/"
         ]
       }
     },
@@ -2334,21 +3022,71 @@
       "title": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
       "summary": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.3,
         "epss_score": 0.759,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-27",
+        "published": "2026-07-14",
         "kev_added": "2026-10-27",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Adobe",
           "product": "Commerce and Magento",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.4"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.5"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.6"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.7"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.8"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce",
+          "versions": "2.4.9"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce B2B",
+          "versions": "1.3.3"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Commerce B2B",
+          "versions": "1.3.4"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Magento",
+          "versions": "2.4.6"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "I\\/O Events",
+          "versions": ">= 1.6.0, < 1.21.0"
         }
       ],
       "tags": [
@@ -2362,11 +3100,16 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48356"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48356",
+          "https://helpx.adobe.com/security/products/magento/apsb26-73.html"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48356"
+        ],
         "writeups": [
-          "https://www.adobe.com/trust/security/products/commerce/apsb26-73.html"
+          "https://www.adobe.com/trust/security/products/commerce/apsb26-73.html",
+          "https://sansec.io/research/magento-cms-block-loader-deepveindrilling#indicators-of-compromise",
+          "https://sansec.io/research/polyshell-mass-attack-wave"
         ]
       }
     },
@@ -2738,21 +3481,26 @@
       "title": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
       "summary": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7683,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-23",
+        "published": "2026-10-14",
         "kev_added": "2026-10-23",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Collabora",
           "product": "Collabora Online – Built-in CODE Server",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Collabora",
+          "product": "Collabora Online - Built-In Code Server",
+          "versions": "< 26.4.303"
         }
       ],
       "tags": [
@@ -2767,11 +3515,15 @@
           "https://github.com/CollaboraOnline/online/security/advisories/GHSA-g3vx-3m76-fghh",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-110447"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-110447",
           "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-110447"
+        ],
+        "writeups": [
+          "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516",
+          "https://github.com/CollaboraOnline/richdocumentscode/issues/354"
         ]
       }
     },
@@ -2820,21 +3572,26 @@
       "title": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
       "summary": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.6066,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-16",
+        "published": "2026-10-15",
         "kev_added": "2026-10-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "BeyondTrust",
           "product": "Remote Support",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Beyondtrust",
+          "product": "Remote Support",
+          "versions": "<= 26.2.3"
         }
       ],
       "tags": [
@@ -2879,12 +3636,16 @@
           "https://www.beyondtrust.com/trust-center/security-advisories/bt26-05",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-102764"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-102764",
+          "https://www.beyondtrust.com/blog/entry/bt26-05"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-102764"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
-          "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/"
+          "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
+          "https://beyondtrustcorp.service-now.com/csm?id=csm_kb_article&sysparm_article=KB0024066"
         ]
       }
     },
@@ -3018,21 +3779,31 @@
       "title": "Ahsay AhsayCBS Command Injection Vulnerability",
       "summary": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.8812,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-14",
+        "published": "2026-10-04",
         "kev_added": "2026-10-14",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Ahsay",
           "product": "AhsayCBS",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Ahsay",
+          "product": "Cloud Backup Suite",
+          "versions": "< 9.15.2.70"
+        },
+        {
+          "vendor": "Ahsay",
+          "product": "Cloud Backup Suite",
+          "versions": ">= 10.1.0, < 10.3.4.45"
         }
       ],
       "tags": [
@@ -3047,11 +3818,19 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-105134"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-105134",
           "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
+        ],
+        "pocs": [
+          "https://www.huntress.com/blog/ahsaycbs-flaws-exploit",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105134"
+        ],
+        "writeups": [
+          "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
+          "https://vuldb.com/cve/CVE-2026-105134",
+          "https://vuldb.com/submit/942743",
+          "https://vuldb.com/vuln/413351",
+          "https://vuldb.com/vuln/413351/cti"
         ]
       }
     },
@@ -3060,21 +3839,31 @@
       "title": "Ahsay AhsayCBS Improper Authentication Vulnerability",
       "summary": "Ahsay AhsayCBS contains an improper authentication vulnerability that could allow a remote attacker to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function. This vulnerability can be chained with CVE-2026-105134.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.3,
         "epss_score": 0.8448,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-14",
+        "published": "2026-10-04",
         "kev_added": "2026-10-14",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Ahsay",
           "product": "AhsayCBS",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Ahsay",
+          "product": "Cloud Backup Suite",
+          "versions": "< 9.15.2.70"
+        },
+        {
+          "vendor": "Ahsay",
+          "product": "Cloud Backup Suite",
+          "versions": ">= 10.1.0, < 10.3.4.45"
         }
       ],
       "tags": [
@@ -3088,11 +3877,19 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-105133"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-105133",
           "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update"
+        ],
+        "pocs": [
+          "https://www.huntress.com/blog/ahsaycbs-flaws-exploit",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105133"
+        ],
+        "writeups": [
+          "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
+          "https://vuldb.com/cve/CVE-2026-105133",
+          "https://vuldb.com/submit/942688",
+          "https://vuldb.com/vuln/413350",
+          "https://vuldb.com/vuln/413350/cti"
         ]
       }
     },
@@ -3616,21 +4413,26 @@
       "title": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
       "summary": "ONLYOFFICE Docs contains a path traversal vulnerability that can occur when JWT is used, via a /.. sequence in an image upload parameter and could allow for remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8854,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-10-08",
+        "published": "2021-01-26",
         "kev_added": "2026-10-08",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "ONLYOFFICE",
           "product": "Docs",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Onlyoffice",
+          "product": "Document Server",
+          "versions": "< 5.6.3"
         }
       ],
       "tags": [
@@ -3646,7 +4448,11 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2021-3199"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/moehw/poc_exploits/tree/master/CVE-2021-3199/poc_uploadImageFile.py",
+          "https://github.com/nola-milkin/poc_exploits/blob/master/CVE-2021-3199/poc_uploadImageFile.py",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-3199"
+        ],
         "writeups": [
           "https://github.com/ONLYOFFICE/DocumentServer/blob/903fe5ab7a275bd69c3c3346af2d21cf87ebeabf/CHANGELOG.md#563"
         ]
@@ -3739,7 +4545,7 @@
       "title": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
       "summary": "Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP request.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.6399,
         "is_kev": true,
         "priority_tier": "critical"
@@ -3747,13 +4553,43 @@
       "dates": {
         "published": "2026-09-30",
         "kev_added": "2026-09-30",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Cisco",
           "product": "Catalyst SD-WAN Manager",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": "< 20.9.10.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": ">= 20.12, < 20.12.8.2"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": ">= 20.15, < 20.15.6.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": ">= 20.18, < 20.18.4.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": ">= 26.1, < 26.1.2.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst Sd-Wan Manager",
+          "versions": "26.2"
         }
       ],
       "tags": [
@@ -3770,7 +4606,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-76504"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-76504"
+        ],
         "writeups": []
       }
     },
@@ -3779,7 +4617,7 @@
       "title": "Citrix NetScaler Improper Input Validation Vulnerability",
       "summary": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8413,
         "is_kev": true,
         "priority_tier": "critical"
@@ -3787,19 +4625,50 @@
       "dates": {
         "published": "2026-09-27",
         "kev_added": "2026-09-27",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Citrix",
           "product": "NetScaler",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1-64.23"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1.37.279"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1, < 14.1-73.37"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1-66.68, <= 14.1-73.37"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 13.1, < 13.1-64.23"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 14.1, < 14.1-73.37"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-119",
-        "high-epss"
+        "high-epss",
+        "CWE-20"
       ],
       "attributions": [],
       "articles": [
@@ -3826,7 +4695,9 @@
           "https://nvd.nist.gov/vuln/detail/CVE-2026-88772",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-88771"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-88771"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
           "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/"
@@ -3838,7 +4709,7 @@
       "title": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
       "summary": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.1,
         "epss_score": 0.7657,
         "is_kev": true,
         "priority_tier": "critical"
@@ -3846,13 +4717,43 @@
       "dates": {
         "published": "2026-09-27",
         "kev_added": "2026-09-27",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Citrix",
           "product": "NetScaler",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1-64.23"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1.37.279"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1, < 14.1-73.37"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1-66.68, <= 14.1-73.37"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 13.1, < 13.1-64.23"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 14.1, < 14.1-73.37"
         }
       ],
       "tags": [
@@ -3882,9 +4783,12 @@
           "https://support.citrix.com/external/article/CTX694799/steps-to-take-if-netscaler-adc-is-suspec.html",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-88772"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-88772",
+          "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697096&articleTitle=Citrix_NetScaler_ADC_and_Citrix_NetScaler_Gateway_Security_Bulletin_for_CVE_2026_88771_CVE_2026_88772_CVE_2026_88773_CVE_2026_88774_CVE_2026_88775_CVE_2026_88776_CVE_2026_88777_and_CVE_2026_88778"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-88772"
+        ],
         "writeups": [
           "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
           "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/"
@@ -4109,21 +5013,71 @@
       "title": "WSO2 Multiple Products Path Traversal Vulnerability",
       "summary": "WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.8012,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-24",
+        "published": "2026-08-06",
         "kev_added": "2026-09-24",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "WSO2",
           "product": "Multiple Products",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Control Plane",
+          "versions": ">= 4.5.0, < 4.5.0.58"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Control Plane",
+          "versions": ">= 4.6.0, < 4.6.0.22"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.1.0, < 4.1.0.257"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.2.0, < 4.2.0.197"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.3.0, < 4.3.0.108"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.4.0, < 4.4.0.72"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.5.0, < 4.5.0.57"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Api Manager",
+          "versions": ">= 4.6.0, < 4.6.0.21"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Traffic Manager",
+          "versions": ">= 4.5.0, < 4.5.0.56"
+        },
+        {
+          "vendor": "Wso2",
+          "product": "Universal Gateway",
+          "versions": ">= 4.5.0, < 4.5.0.57"
         }
       ],
       "tags": [
@@ -4140,7 +5094,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-5430"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-5430"
+        ],
         "writeups": []
       }
     },
@@ -4234,7 +5190,7 @@
       "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
       "summary": "F5 BIG-IP APM contains a heap-based buffer overflow vulnerability when access policy and an OAuth profile are configured on a virtual server. This vulnerability could allow an unauthenticated attacker to perform remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.6664,
         "is_kev": true,
         "priority_tier": "critical"
@@ -4242,13 +5198,28 @@
       "dates": {
         "published": "2026-09-22",
         "kev_added": "2026-09-22",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "F5",
           "product": "BIG-IP APM",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "F5",
+          "product": "Big-Ip Access Policy Manager",
+          "versions": ">= 17.0.0, <= 17.1.3"
+        },
+        {
+          "vendor": "F5",
+          "product": "Big-Ip Access Policy Manager",
+          "versions": ">= 17.5.0, <= 17.5.1"
+        },
+        {
+          "vendor": "F5",
+          "product": "Big-Ip Access Policy Manager",
+          "versions": "21.1.0"
         }
       ],
       "tags": [
@@ -4269,9 +5240,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-94127"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-94127",
+          "https://my.f5.com/manage/s/article/K000162605"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94127"
+        ],
         "writeups": [
           "https://my.f5.com/manage/s/article/K000162605",
           "https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/"
@@ -4323,7 +5297,7 @@
       "title": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
       "summary": "Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) contain an incorrect use of privileged APIs vulnerability that could allow an unauthenticated, remote attacker to gain unauthorized access to the affected device by bypassing the web-based management interface.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.7598,
         "is_kev": true,
         "priority_tier": "critical"
@@ -4331,13 +5305,53 @@
       "dates": {
         "published": "2026-09-16",
         "kev_added": "2026-09-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Cisco",
           "product": "Identity Services Engine",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine",
+          "versions": "3.1.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine",
+          "versions": "3.2.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine",
+          "versions": "3.3.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine",
+          "versions": "3.4.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine",
+          "versions": "3.5.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine Passive Identity Connector",
+          "versions": "3.1.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine Passive Identity Connector",
+          "versions": "3.2.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Identity Services Engine Passive Identity Connector",
+          "versions": "3.3.0"
         }
       ],
       "tags": [
@@ -4354,7 +5368,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-76460"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-76460"
+        ],
         "writeups": []
       }
     },
@@ -4515,21 +5531,36 @@
       "title": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
       "summary": "MikroTik RouterOS contains an improper neutralization of argument delimiters in a command vulnerability which allows an attacker to change the trusted RouterOS policy mask, leading to privilege escalation.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.887,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-10",
+        "published": "2026-09-05",
         "kev_added": "2026-09-10",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "MikroTik",
           "product": "RouterOS",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Mikrotik",
+          "product": "Routeros",
+          "versions": ">= 6.0, < 6.49.21"
+        },
+        {
+          "vendor": "Mikrotik",
+          "product": "Routeros",
+          "versions": ">= 7.0, < 7.23.4"
+        },
+        {
+          "vendor": "Mikrotik",
+          "product": "Routeros",
+          "versions": ">= 7.24, < 7.24.2"
         }
       ],
       "tags": [
@@ -4543,11 +5574,20 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-86060"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-86060",
+          "https://mikrotik.com/supportsec/september-2026-vulnerability/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://cert.pl/en/posts/2026/09/vulnerabilities-in-mikrotik-routeros-actively-exploited/",
+          "https://npratley.net/reversing-mikrotiks-silent-patch-the-routeros-7-23-4-fix-they-wouldnt-explain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86060"
+        ],
         "writeups": [
-          "https://mikrotik.com/supportsec/september-2026-vulnerability"
+          "https://mikrotik.com/supportsec/september-2026-vulnerability",
+          "https://cert.pl/en/posts/2026/09/mikrotik-routeros-cve",
+          "https://forum.mikrotik.com/t/6-49-21-long-term-is-released/272802",
+          "https://forum.mikrotik.com/t/7-23-4-long-term-is-released/272801",
+          "https://forum.mikrotik.com/t/7-24-2-stable-is-released/272800"
         ]
       }
     },
@@ -4556,21 +5596,61 @@
       "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain an authentication Bypass using an alternate path or channel vulnerability that could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.8866,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-09",
+        "published": "2026-03-04",
         "kev_added": "2026-09-09",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Cisco",
           "product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.0"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.0.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.1.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.2"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.2.1"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Secure Firewall Management Center",
+          "versions": "7.0.4"
         }
       ],
       "tags": [
@@ -4587,7 +5667,11 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-20079"
         ],
-        "pocs": [],
+        "pocs": [
+          "http://seclists.org/fulldisclosure/2026/Aug/80",
+          "https://blog.talosintelligence.com/fmc-ongoing-exploitation/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20079"
+        ],
         "writeups": []
       }
     },
@@ -4596,21 +5680,51 @@
       "title": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Citrix NetScaler ADC and NetScaler Gateway contain an authentication-bypass vulnerability involving an alternate path or channel. When the NetScaler appliance is configured as an AAA virtual server or as a Gateway (SSL VPN, ICA Proxy, CVPN, or RDP Proxy), an unauthenticated remote threat actor may be able to bypass authentication.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7424,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-09",
+        "published": "2026-08-19",
         "kev_added": "2026-09-09",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Citrix",
           "product": "NetScaler",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1-37.277"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 13.1, < 13.1-63.21"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1, < 14.1-73.32"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Application Delivery Controller",
+          "versions": ">= 14.1-66.68, <= 14.1-73.32"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 13.1, < 13.1-63.21"
+        },
+        {
+          "vendor": "Citrix",
+          "product": "Netscaler Gateway",
+          "versions": ">= 14.1, < 14.1-73.32"
         }
       ],
       "tags": [
@@ -4625,9 +5739,12 @@
           "https://support.citrix.com/external/article/CTX696939/netscaler-adc-and-netscaler-gateway-secu.html",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-19490"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-19490",
+          "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696939"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-19490"
+        ],
         "writeups": []
       }
     },
@@ -4725,21 +5842,31 @@
       "title": "Google Chromium V8 Type Confusion Vulnerability",
       "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.8,
         "epss_score": 0.6,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-04",
+        "published": "2026-09-03",
         "kev_added": "2026-09-04",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Google",
           "product": "Chromium V8",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Google",
+          "product": "Chrome",
+          "versions": "< 152.0.7977.82"
+        },
+        {
+          "vendor": "Google",
+          "product": "V8",
+          "versions": "< 15.3.48"
         }
       ],
       "tags": [
@@ -4753,11 +5880,19 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-85046"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-85046",
+          "https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01882797386.html",
+          "https://github.com/v8/v8/commit/e0562d87ad9c17042b581582c99237d798572e67"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/Serotav/Writeups/blob/77556c57999805fa7815a114da51d91cf24fbea9/v8/When_Sorting_Leads_To_Confusion.md",
+          "https://serotav.github.io/Writeups/v8/when-sorting-leads-to-confusion/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-85046"
+        ],
         "writeups": [
-          "https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01882797386.html"
+          "https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01882797386.html",
+          "https://issues.chromium.org/issues/542403045",
+          "https://news.ycombinator.com/item?id=49570669"
         ]
       }
     },
@@ -4840,21 +5975,51 @@
       "title": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
       "summary": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.7875,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-02",
+        "published": "2026-09-01",
         "kev_added": "2026-09-02",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "SonicWall",
           "product": "SMA1000 Appliances",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma8200V",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma8200V",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
         }
       ],
       "tags": [
@@ -4872,7 +6037,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-83548"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-83548"
+        ],
         "writeups": []
       }
     },
@@ -4881,27 +6048,68 @@
       "title": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
       "summary": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 6.5,
         "epss_score": 0.7404,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-02",
+        "published": "2026-05-26",
         "kev_added": "2026-09-02",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Kludex",
           "product": "Starlette",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Encode",
+          "product": "Starlette",
+          "versions": ">= 0.8.3, < 1.0.1"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Ai Inference Server",
+          "versions": ">= 3.3.0, <= 3.3.5"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Ansible Automation Platform",
+          "versions": "2.6"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Ansible Automation Platform",
+          "versions": "2.7"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Migration Toolkit For Applications",
+          "versions": "< 8.2.0"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Openshift Ai",
+          "versions": ">= 3.3, < 3.3.5"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Openshift Ai",
+          "versions": ">= 3.4, < 3.4.2"
+        },
+        {
+          "vendor": "Redhat",
+          "product": "Openshift Lightspeed",
+          "versions": "All / unspecified"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-444",
-        "high-epss"
+        "high-epss",
+        "CWE-1289"
       ],
       "attributions": [],
       "articles": [],
@@ -4910,10 +6118,40 @@
           "https://github.com/Kludex/starlette/security/advisories/GHSA-86qp-5c8j-p5mr",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48710"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48710",
+          "https://badhost.org",
+          "https://github.com/Kludex/starlette/commit/764dab0dcfb9033d75442d7a359645c9f94648c6",
+          "https://github.com/pypa/advisory-database/tree/main/vulns/starlette/PYSEC-2026-161.yaml",
+          "https://ostif.org/disclosing-the-badhost-vulnerability-in-starlette",
+          "https://access.redhat.com/errata/RHSA-2026:22992",
+          "https://access.redhat.com/errata/RHSA-2026:22993",
+          "https://access.redhat.com/errata/RHSA-2026:23346",
+          "https://access.redhat.com/errata/RHSA-2026:24866",
+          "https://access.redhat.com/errata/RHSA-2026:26226",
+          "https://access.redhat.com/errata/RHSA-2026:30088",
+          "https://access.redhat.com/errata/RHSA-2026:30089",
+          "https://access.redhat.com/errata/RHSA-2026:34456",
+          "https://access.redhat.com/errata/RHSA-2026:34526",
+          "https://access.redhat.com/errata/RHSA-2026:34532",
+          "https://access.redhat.com/errata/RHSA-2026:37275",
+          "https://access.redhat.com/errata/RHSA-2026:43038",
+          "https://access.redhat.com/errata/RHSA-2026:44696",
+          "https://access.redhat.com/errata/RHSA-2026:51357",
+          "https://access.redhat.com/errata/RHSA-2026:60520",
+          "https://access.redhat.com/errata/RHSA-2026:63337",
+          "https://access.redhat.com/security/cve/CVE-2026-48710",
+          "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-48710.json"
         ],
-        "pocs": [],
-        "writeups": []
+        "pocs": [
+          "https://www.secwest.net/starlette",
+          "https://www.x41-dsec.de/lab/advisories/x41-2026-002-starlette",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48710",
+          "https://www.wiz.io/blog/ai-infrastructure-honeypot"
+        ],
+        "writeups": [
+          "https://bugzilla.redhat.com/show_bug.cgi?id=2481742",
+          "https:/www.microsoft.com/en-us/security/blog/2026/08/26/when-ai-infrastructure-becomes-target-securing-gateways-control-points"
+        ]
       }
     },
     {
@@ -4921,21 +6159,51 @@
       "title": "SonicWall SMA1000 Appliances OS Command Injection Vulnerability",
       "summary": "SonicWall SMA1000 Appliances contains an OS command injection vulnerability that could enable a remote authenticated attacker as administrator to execute arbitrary OS commands, resulting in remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.8,
         "epss_score": 0.631,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-09-02",
+        "published": "2026-09-01",
         "kev_added": "2026-09-02",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "SonicWall",
           "product": "SMA1000 Appliances",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma8200V",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma8200V",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": "< 12.4.3-03526"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": ">= 12.5.0, < 12.5.0-02952"
         }
       ],
       "tags": [
@@ -4952,7 +6220,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-83549"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-83549"
+        ],
         "writeups": []
       }
     },
@@ -5043,27 +6313,58 @@
       "title": "PaperCut NG/MF Missing Authentication for Critical Function Vulnerability",
       "summary": "PaperCut NG/MF contains a missing authentication for critical function vulnerability which allows an unauthenticated remote attacker to modify certain system configurations. This vulnerability can be chained with CVE-2026-82078.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8528,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-31",
+        "published": "2026-08-28",
         "kev_added": "2026-08-31",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "PaperCut",
           "product": "NG/MF",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 24.1.9"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 25.0.2, < 25.0.12"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.4"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 24.1.9"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 25.0.2, < 25.0.12"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.4"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-306",
-        "high-epss"
+        "high-epss",
+        "CWE-305"
       ],
       "attributions": [],
       "articles": [
@@ -5087,7 +6388,10 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-81578"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/rapid7/metasploit-framework/pull/21842",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-81578"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
           "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/"
@@ -5099,21 +6403,51 @@
       "title": "PaperCut NG/MF Unsafe Reflection Vulnerability",
       "summary": "PaperCut NG/MF contains an unsafe reflection vulnerability that allows an attacker to manipulate system configuration parameters and execute arbitrary Java bytecode residing on the application classpath under the security context of the PaperCut server process. This vulnerability can be chained with CVE-2026-81578.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.1,
         "epss_score": 0.6305,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-31",
+        "published": "2026-08-28",
         "kev_added": "2026-08-31",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "PaperCut",
           "product": "NG/MF",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 24.1.9"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 25.0.2, < 25.0.12"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.4"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 24.1.9"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 25.0.2, < 25.0.12"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.4"
         }
       ],
       "tags": [
@@ -5141,9 +6475,13 @@
           "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/?lid=2oneu2wt0ct4",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-82078"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-82078",
+          "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/rapid7/metasploit-framework/pull/21842",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-82078"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
           "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/"
@@ -5196,21 +6534,31 @@
       "title": "Ajax.NET Professional Deserialization of Untrusted Data Vulnerability",
       "summary": "Ajax.NET Professional (AjaxPro) contains a deserialization of untrusted data vulnerability that could allow for remote code execution via arbitrary .NET classes. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8258,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-26",
+        "published": "2021-12-03",
         "kev_added": "2026-08-26",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Ajax.NET Professional",
           "product": "Ajax.NET Professional",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Ajaxpro.2 Project",
+          "product": "Ajaxpro.2",
+          "versions": "All / unspecified"
+        },
+        {
+          "vendor": "Michaelschwarz",
+          "product": "Ajax.Net Professional",
+          "versions": "< 21.10.30.1"
         }
       ],
       "tags": [
@@ -5224,11 +6572,17 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2021-23758"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2021-23758",
           "https://github.com/michaelschwarz/Ajax.NET-Professional/commit/b0e63be5f0bb20dfce507cb8a1a9568f6e73de57"
+        ],
+        "pocs": [
+          "http://packetstormsecurity.com/files/175677/AjaxPro-Deserialization-Remote-Code-Execution.html",
+          "https://blog.talosintelligence.com/uat-10147-chinese-speaking-adversary-integrates-agentic-ai-into-post-compromise-operations/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-23758"
+        ],
+        "writeups": [
+          "https://github.com/michaelschwarz/Ajax.NET-Professional/commit/b0e63be5f0bb20dfce507cb8a1a9568f6e73de57",
+          "https://snyk.io/vuln/SNYK-DOTNET-AJAXPRO2-1925971"
         ]
       }
     },
@@ -5237,26 +6591,62 @@
       "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
       "summary": "Microsoft SQL Server contains a remote code execution vulnerability that could allow an attacker to execute code in the context of the SQL Server Database Engine service account.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.8,
         "epss_score": 0.5727,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-26",
+        "published": "2019-07-15",
         "kev_added": "2026-08-26",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "SQL Server",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server",
+          "versions": "2014"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2016",
+          "versions": ">= 13.0.4001.0, < 13.0.4259.0"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2016",
+          "versions": ">= 13.0.4411.0, < 13.0.4604.0"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2016",
+          "versions": ">= 13.0.5026.0, < 13.0.5101.9"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2016",
+          "versions": ">= 13.0.5149.0, < 13.0.5366.0"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2017",
+          "versions": ">= 14.0.1000.169, < 14.0.2027.2"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sql Server 2017",
+          "versions": ">= 14.0.3006.16, < 14.0.3192.2"
         }
       ],
       "tags": [
         "cisa-kev",
-        "high-epss"
+        "high-epss",
+        "CWE-20"
       ],
       "attributions": [],
       "articles": [],
@@ -5267,7 +6657,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2019-1068"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-1068"
+        ],
         "writeups": []
       }
     },
@@ -5328,21 +6720,51 @@
       "title": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
       "summary": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in contain an improper access control vulnerability that can result in unauthorized creation, deletion or modification access to critical data as well as unauthorized access to critical data or complete access to all Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in accessible data.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.7428,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-24",
+        "published": "2026-01-20",
         "kev_added": "2026-08-24",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Oracle",
           "product": "HTTP Server and Oracle Weblogic Server Proxy Plug-in",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Http Server",
+          "versions": "12.2.1.4.0"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Http Server",
+          "versions": "14.1.1.0.0"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Http Server",
+          "versions": "14.1.2.0.0"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Weblogic Server Proxy Plug-In",
+          "versions": "12.2.1.4.0"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Weblogic Server Proxy Plug-In",
+          "versions": "14.1.1.0.0"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "Weblogic Server Proxy Plug-In",
+          "versions": "14.1.2.0.0"
         }
       ],
       "tags": [
@@ -5356,11 +6778,17 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-21962"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-21962",
           "https://www.oracle.com/security-alerts/cpujan2026.html"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21962"
+        ],
+        "writeups": [
+          "https://www.oracle.com/security-alerts/cpujan2026.html",
+          "https://github.com/Ashwesker/Ashwesker-CVE-2026-21962/issues/1",
+          "https://web.archive.org/web/20260129165916/https://github.com/Ashwesker/Ashwesker-CVE-2026-21962/issues/1",
+          "https://x.com/0xacb/status/2015473216844620280"
         ]
       }
     },
@@ -5369,21 +6797,26 @@
       "title": "Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability",
       "summary": "Zimbra Collaboration Suite (ZCS) contains an OS command injection vulnerability which could allow an unauthenticated attacker to send specially crafted SMTP requests that may result in execution of arbitrary operating system commands as the Zimbra user.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.9,
         "epss_score": 0.7662,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-21",
+        "published": "2026-08-13",
         "kev_added": "2026-08-21",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Synacor",
           "product": "Zimbra Collaboration Suite (ZCS)",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Synacor",
+          "product": "Zimbra Collaboration Suite",
+          "versions": "< 10.1.20"
         }
       ],
       "tags": [
@@ -5400,9 +6833,13 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-73570"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-73570"
+        ],
         "writeups": [
-          "https://blog.zimbra.com/2026/07/patch-release-update-zimbra-10-1-20/"
+          "https://blog.zimbra.com/2026/07/patch-release-update-zimbra-10-1-20/",
+          "https://wiki.zimbra.com/wiki/Security_Center",
+          "https://moje.cert.pl/komunikaty/2026/145/aktywnie-wykorzystywana-podatnosc-w-zimbra-collaboration-suite/"
         ]
       }
     },
@@ -5452,21 +6889,41 @@
       "title": "Broadcom VMware vCenter Path Traversal Vulnerability",
       "summary": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8846,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-18",
+        "published": "2026-07-30",
         "kev_added": "2026-08-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Broadcom",
           "product": "VMware vCenter",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": "< 8.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": "8.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.0, < 9.0.2.0100"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.1, < 9.1.0.0300"
         }
       ],
       "tags": [
@@ -5484,7 +6941,11 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-59310"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://medium.com/@quirso_de/active-exploitation-of-cve-2026-59310-361-victim-ips-across-47-countries-9783187cc6ff",
+          "https://medium.com/@quirso_de/global-exploitation-of-cve-2026-59310-by-suspected-chinese-nexus-apt-related-cve-2026-59309-443a79e1466d",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-59310"
+        ],
         "writeups": []
       }
     },
@@ -5493,21 +6954,61 @@
       "title": "Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability",
       "summary": "Microsoft Internet Key Exchange (IKE) Service Extensions contains a double free vulnerability that could enable remote code execution.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7825,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-18",
+        "published": "2026-04-14",
         "kev_added": "2026-08-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "Internet Key Exchange (IKE) Service Extensions",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 1607",
+          "versions": "< 10.0.14393.9060"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 1809",
+          "versions": "< 10.0.17763.8644"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 21H2",
+          "versions": "< 10.0.19044.7184"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 10 22H2",
+          "versions": "< 10.0.19045.7184"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 23H2",
+          "versions": "< 10.0.22631.6936"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 24H2",
+          "versions": "< 10.0.26100.8246"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 25H2",
+          "versions": "< 10.0.26200.8246"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 26H1",
+          "versions": "< 10.0.28000.1836"
         }
       ],
       "tags": [
@@ -5522,10 +7023,15 @@
           "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-33824",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-33824"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-33824",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33824"
         ],
-        "pocs": [],
-        "writeups": []
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33824"
+        ],
+        "writeups": [
+          "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/"
+        ]
       }
     },
     {
@@ -5533,21 +7039,36 @@
       "title": "Microsoft SharePoint Weak Authentication Vulnerability",
       "summary": "Microsoft SharePoint contains a weak authentication vulnerability which allows an unauthorized attacker to bypass a security feature over a network.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.1,
         "epss_score": 0.6954,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-18",
+        "published": "2026-07-14",
         "kev_added": "2026-08-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "SharePoint",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "< 16.0.19725.20434"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2016"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2019"
         }
       ],
       "tags": [
@@ -5562,9 +7083,13 @@
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55040",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-55040"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-55040",
+          "https://www.rapid7.com/blog/post/ra-microsoft-sharepoint-jwt-token-authentication-bypass-cve-2026-55040/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/sfewer-r7/CVE-2026-55040",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-55040"
+        ],
         "writeups": []
       }
     },
@@ -5573,21 +7098,26 @@
       "title": "Ray-Project Ray Code Injection Vulnerability",
       "summary": "Ray-Project Ray contains a code injection vulnerability that could allow remote code execution. Developers using Ray as a development tool may be exposed to this vulnerability exploitable through Firefox and Safari.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.8,
         "epss_score": 0.6169,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-17",
+        "published": "2025-11-26",
         "kev_added": "2026-08-17",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Ray-Project",
           "product": "Ray",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Anyscale",
+          "product": "Ray",
+          "versions": "< 2.52.0"
         }
       ],
       "tags": [
@@ -5603,11 +7133,16 @@
           "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2025-62593"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2025-62593",
           "https://github.com/ray-project/ray/commit/70e7c72780bdec075dba6cad1afe0832772bfe09"
+        ],
+        "pocs": [
+          "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-62593"
+        ],
+        "writeups": [
+          "https://github.com/ray-project/ray/commit/70e7c72780bdec075dba6cad1afe0832772bfe09",
+          "https://www.bitsight.com/blog/rondodox-botnet-infrastructure-analysis"
         ]
       }
     },
@@ -5942,21 +7477,26 @@
       "title": "IBM Langflow Code Injection Vulnerability",
       "summary": "Langflow contains a code injection vulnerability that allows unauthenticated attackers to achieve full remote code execution on default Langflow deployments.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7088,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-08-04",
+        "published": "2026-07-17",
         "kev_added": "2026-08-04",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "IBM",
           "product": "Langflow",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Langflow",
+          "product": "Langflow",
+          "versions": ">= 1.0.0, < 1.10.1"
         }
       ],
       "tags": [
@@ -5970,9 +7510,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-9198"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-9198",
+          "https://www.ibm.com/support/pages/node/7278927"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-9198"
+        ],
         "writeups": [
           "https://www.ibm.com/support/pages/node/7278927"
         ]
@@ -6162,7 +7705,7 @@
       "title": "Check Point SmartConsole Improper Authentication Vulnerability",
       "summary": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7968,
         "is_kev": true,
         "priority_tier": "critical"
@@ -6170,13 +7713,53 @@
       "dates": {
         "published": "2026-07-22",
         "kev_added": "2026-07-22",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Check Point",
           "product": "SmartConsole",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Multi-Domain Security Management",
+          "versions": ">= r77.30, < r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Multi-Domain Security Management",
+          "versions": "r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Multi-Domain Security Management",
+          "versions": "r82"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Multi-Domain Security Management",
+          "versions": "r82.10"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Quantum Security Management",
+          "versions": ">= r77.30, < r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Quantum Security Management",
+          "versions": "r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Quantum Security Management",
+          "versions": "r82"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Quantum Security Management",
+          "versions": "r82.10"
         }
       ],
       "tags": [
@@ -6190,9 +7773,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-16232"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-16232",
+          "https://support.checkpoint.com/results/sk/sk185169"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-16232"
+        ],
         "writeups": [
           "https://support.checkpoint.com/results/sk/sk185169/"
         ]
@@ -6316,21 +7902,26 @@
       "title": "Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
       "summary": "Langflow contains an inclusion of functionality from untrusted control sphere vulnerability that allows remote attackers to execute arbitrary code on affected installations.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.6256,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-21",
+        "published": "2026-01-23",
         "kev_added": "2026-07-21",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Langflow",
           "product": "Langflow",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Langflow",
+          "product": "Langflow",
+          "versions": "<= 1.7.3"
         }
       ],
       "tags": [
@@ -6344,9 +7935,12 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-0770"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-0770",
+          "https://www.zerodayinitiative.com/advisories/ZDI-26-036/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0770"
+        ],
         "writeups": [
           "https://github.com/langflow-ai/langflow/releases/tag/v1.9.0"
         ]
@@ -6405,21 +7999,46 @@
       "title": "Fortinet FortiSandbox OS Command Injection Vulnerability",
       "summary": "Fortinet FortiSandbox, FortiSandbox Cloud, and FortiSandbox PaaS contain an OS command injection vulnerability that allows an unauthenticated attacker to execute unauthorized commands via specifically crafted HTTP requests.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.7667,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-16",
+        "published": "2026-06-09",
         "kev_added": "2026-07-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Fortinet",
           "product": "FortiSandbox",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortisandbox",
+          "versions": ">= 4.2.0, <= 4.2.8"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortisandbox",
+          "versions": ">= 4.4.0, < 4.4.9"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortisandbox",
+          "versions": ">= 5.0.0, < 5.0.6"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortisandbox Cloud",
+          "versions": ">= 5.0.4, < 5.0.6"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "Fortisandbox Paas",
+          "versions": ">= 5.0.4, < 5.0.6"
         }
       ],
       "tags": [
@@ -6436,7 +8055,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-25089"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-25089"
+        ],
         "writeups": []
       }
     },
@@ -6445,21 +8066,36 @@
       "title": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
       "summary": "Microsoft SharePoint contains a deserialization of untrusted data vulnerability that allows an unauthorized attacker to execute code over a network.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.6094,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-16",
+        "published": "2026-07-14",
         "kev_added": "2026-07-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "SharePoint",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "< 16.0.19725.20434"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2016"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2019"
         }
       ],
       "tags": [
@@ -6476,7 +8112,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-58644"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58644"
+        ],
         "writeups": []
       }
     },
@@ -6573,7 +8211,7 @@
       "title": "SonicWall SMA1000 Appliances Code Injection Vulnerability",
       "summary": "SonicWall SMA1000 Appliances contain a code injection vulnerability which in specific conditions could potentially enable a remote authenticated attacker as administrator to execute arbitrary OS commands.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.2,
         "epss_score": 0.8702,
         "is_kev": true,
         "priority_tier": "critical"
@@ -6581,13 +8219,58 @@
       "dates": {
         "published": "2026-07-14",
         "kev_added": "2026-07-14",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "SonicWall",
           "product": "SMA1000 Appliances",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.4.3-03245"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.4.3-03387"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.4.3-03434"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.5.0-02283"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.5.0-02624"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma6210 Firmware",
+          "versions": "12.5.0-02800"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": "12.4.3-03245"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma7210 Firmware",
+          "versions": "12.4.3-03387"
+        },
+        {
+          "vendor": "Sonicwall",
+          "product": "Sma8200V",
+          "versions": "12.4.3-03245"
         }
       ],
       "tags": [
@@ -6605,7 +8288,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-15410"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-15410"
+        ],
         "writeups": []
       }
     },
@@ -6614,7 +8299,7 @@
       "title": "Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability",
       "summary": "Microsoft SharePoint contains a missing authentication for critical function vulnerability that allows an unauthorized attacker to elevate privileges over a network.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.82,
         "is_kev": true,
         "priority_tier": "critical"
@@ -6622,13 +8307,28 @@
       "dates": {
         "published": "2026-07-14",
         "kev_added": "2026-07-14",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "SharePoint Server",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "< 16.0.19725.20434"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2016"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2019"
         }
       ],
       "tags": [
@@ -6667,9 +8367,12 @@
           "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-56164",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-56164"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-56164",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56164"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56164"
+        ],
         "writeups": [
           "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
         ]
@@ -6778,21 +8481,26 @@
       "title": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
       "summary": "Balbooa Forms contains an unrestricted upload of file with dangerous type vulnerability that allows an unauthenticated arbitrary file upload which could allow uploading of executable files leading to full RCE.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8142,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-10",
+        "published": "2026-07-09",
         "kev_added": "2026-07-10",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Balbooa",
           "product": "Forms",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Balbooa",
+          "product": "Forms",
+          "versions": "< 2.4.1"
         }
       ],
       "tags": [
@@ -6808,7 +8516,10 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-56291"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://mysites.guru/blog/balbooa-forms-unauthenticated-file-upload-flaw/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56291"
+        ],
         "writeups": [
           "https://www.balbooa.com/joomla-forms"
         ]
@@ -6873,21 +8584,26 @@
       "title": "JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability",
       "summary": "JoomShaper SP Page Builder contains an unrestricted upload of file with dangerous type vulnerability that allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8841,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-07",
+        "published": "2026-06-20",
         "kev_added": "2026-07-07",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "JoomShaper",
           "product": "SP Page Builder",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Ollyo",
+          "product": "Sp Page Builder",
+          "versions": "< 6.6.2"
         }
       ],
       "tags": [
@@ -6903,9 +8619,14 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-48908"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48908"
+        ],
         "writeups": [
-          "https://extensions.joomla.org/extension/sp-page-builder/"
+          "https://extensions.joomla.org/extension/sp-page-builder/",
+          "https://www.joomshaper.com/page-builder",
+          "https://mysites.guru/blog/sp-page-builder-zero-day-uploadcustomicon-rce/",
+          "https://www.joomshaper.com/forum/question/45152"
         ]
       }
     },
@@ -6914,27 +8635,33 @@
       "title": "Joomlack Page Builder Improper Access Control Vulnerability",
       "summary": "Joomlack Page Builder contains an improper access control vulnerability that could allow for remote code execution via unauthenticated arbitrary file upload.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8518,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-07",
+        "published": "2026-06-29",
         "kev_added": "2026-07-07",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Joomlack",
           "product": "Page Builder",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Joomlack",
+          "product": "Page Builder Ck",
+          "versions": "< 3.6.0"
         }
       ],
       "tags": [
         "cisa-kev",
         "CWE-284",
-        "high-epss"
+        "high-epss",
+        "CWE-434"
       ],
       "attributions": [],
       "articles": [],
@@ -6942,11 +8669,16 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-56290"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-56290",
+          "https://forum.joomlack.fr/index.php/page-builder-ck/21627-nouvelle-version-de-pbck-et-joomla-3"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://mysites.guru/blog/pagebuilderck-unauthenticated-file-upload-rce/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56290"
+        ],
         "writeups": [
-          "https://www.joomlack.fr/en/joomla-extensions/page-builder-ck"
+          "https://www.joomlack.fr/en/joomla-extensions/page-builder-ck",
+          "https://www.joomlack.fr/"
         ]
       }
     },
@@ -6955,21 +8687,26 @@
       "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
       "summary": "Langflow contains an authorization bypass through user-controlled key vulnerability which allows an authenticated attacker to execute any flow belonging to another user by specifying the victim's flow ID in the request.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.4,
         "epss_score": 0.6916,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-07",
+        "published": "2026-06-23",
         "kev_added": "2026-07-07",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Langflow",
           "product": "Langflow",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Langflow",
+          "product": "Langflow",
+          "versions": "< 1.9.1"
         }
       ],
       "tags": [
@@ -6984,9 +8721,15 @@
           "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-55255"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-55255",
+          "https://github.com/langflow-ai/langflow/commit/2c9f498d664a3c32698b57d7c5e752625291060e",
+          "https://github.com/langflow-ai/langflow/pull/12832"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2",
+          "https://webflow.sysdig.com/blog/understanding-langflow-cve-2026-55255-and-why-higher-cvss-vulnerabilities-arent-always-the-most-exploited",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-55255"
+        ],
         "writeups": []
       }
     },
@@ -6995,21 +8738,36 @@
       "title": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability",
       "summary": "Microsoft SharePoint Server contains a deserialization of untrusted data vulnerability which allows an authorized attacker to execute code over a network.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.8,
         "epss_score": 0.7891,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-07-01",
+        "published": "2026-05-22",
         "kev_added": "2026-07-01",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Microsoft",
           "product": "SharePoint Server",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "< 16.0.19725.20280"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2016"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2019"
         }
       ],
       "tags": [
@@ -7027,7 +8785,9 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-45659"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45659"
+        ],
         "writeups": []
       }
     },
@@ -7036,21 +8796,31 @@
       "title": "SimpleHelp Authentication Bypass Vulnerability",
       "summary": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow. When OIDC authentication is configured, identity tokens submitted during login are accepted without verifying their cryptographic signature. In a vulnerable configuration, a remote, unauthenticated attacker can submit a forged token containing arbitrary identity claims to obtain a fully authenticated technician session. In some configurations, this may also allow bypass of multi-factor authentication.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.8025,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-06-29",
+        "published": "2026-06-12",
         "kev_added": "2026-06-29",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "SimpleHelp",
           "product": "SimpleHelp",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Simple-Help",
+          "product": "Simplehelp",
+          "versions": "< 5.5.16"
+        },
+        {
+          "vendor": "Simple-Help",
+          "product": "Simplehelp",
+          "versions": "6.0"
         }
       ],
       "tags": [
@@ -7064,11 +8834,17 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48558"
-        ],
-        "pocs": [],
-        "writeups": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48558",
           "https://simple-help.com/security/simplehelp-security-update-2026-05"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48558"
+        ],
+        "writeups": [
+          "https://simple-help.com/security/simplehelp-security-update-2026-05",
+          "https://horizon3.ai/attack-research/disclosures/cve-2026-48558-simplehelp-authentication-bypass-iocs/",
+          "https://simple-help.com/release-news",
+          "https://blackpointcyber.com/blog/a-djinn-in-the-machine-taskweavers-node-js-intrusion-chain/"
         ]
       }
     },
@@ -7077,21 +8853,31 @@
       "title": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability",
       "summary": "Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) contain a server-side request forgery (SSRF) Vulnerability that could allow an unauthenticated, remote attacker to write files to the underlying operating system that could be used later to elevate to root.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 8.6,
         "epss_score": 0.8853,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-06-25",
+        "published": "2026-06-03",
         "kev_added": "2026-06-25",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Cisco",
           "product": "Unified Communications Manager",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Unified Communications Manager",
+          "versions": ">= 14.0, < 14su6"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Unified Communications Manager",
+          "versions": ">= 15.0, <= 15su4a"
         }
       ],
       "tags": [
@@ -7106,9 +8892,13 @@
           "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-cucm-ssrf-cXPnHcW.html",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-20230"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-20230",
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://denizhalil.com/2026/06/12/cve-2026-20230-cisco-unified-cm-ssrf/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20230"
+        ],
         "writeups": []
       }
     },
@@ -7555,21 +9345,181 @@
       "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
       "summary": "Ubiquiti UniFi OS contains a path traversal vulnerability which could allow a malicious actor with access to the network to access files on the underlying system that could be manipulated to access an underlying account.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 10.0,
         "epss_score": 0.8832,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-06-23",
+        "published": "2026-05-22",
         "kev_added": "2026-06-23",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Ubiquiti",
           "product": "UniFi OS",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Os Server",
+          "versions": "< 5.0.8"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloud Gateway Industrial Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Machine Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Machine Pro Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Machine Special Edition Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Machine Pro Max Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Enterprise Fortress Gateway Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Wall Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Router Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Router 7 Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Express 7 Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Network Video Recorder Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Network Video Recorder Pro Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Network Video Recorder Instant Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Enterprise Network Video Recorder Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloud Gateway Ultra Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloud Gateway Max Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloud Gateway Fiber Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Router 5G Max Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Enterprise Network Video Recorder Core Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloud Key Plus Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloudkey Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Cloudkey Enterprise Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Network Video Recorder G2 Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Network Video Recorder G2 Pro Firmware",
+          "versions": "< 5.1.12"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Dream Machine Beast Firmware",
+          "versions": "< 5.1.11"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unas 2 Firmware",
+          "versions": "< 5.1.10"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unas 4 Firmware",
+          "versions": "< 5.1.10"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unas Pro Firmware",
+          "versions": "< 5.1.10"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unas Pro 4 Firmware",
+          "versions": "< 5.1.10"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unas Pro 8 Firmware",
+          "versions": "< 5.1.10"
+        },
+        {
+          "vendor": "Ui",
+          "product": "Unifi Express Firmware",
+          "versions": "< 4.0.14"
         }
       ],
       "tags": [
@@ -7586,7 +9536,10 @@
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-34909"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34909",
+          "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
+        ],
         "writeups": []
       }
     },
@@ -7657,21 +9610,26 @@
       "title": "Widget Factory Joomla Content Editor Improper Access Control Vulnerability",
       "summary": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for upload and execution of PHP code via the creation of new editor profiles for unauthenticated users.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.8,
         "epss_score": 0.8544,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-06-16",
+        "published": "2026-06-05",
         "kev_added": "2026-06-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Widget Factory",
           "product": "Joomla Content Editor",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Widgetfactorylimited",
+          "product": "Jce",
+          "versions": "< 2.9.99.5"
         }
       ],
       "tags": [
@@ -7685,12 +9643,16 @@
         "advisories": [
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48907"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48907",
+          "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48907"
+        ],
         "writeups": [
           "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites",
-          "https://www.joomlacontenteditor.net/support/changelog/editor"
+          "https://www.joomlacontenteditor.net/support/changelog/editor",
+          "https://www.joomlacontenteditor.net/"
         ]
       }
     },
@@ -7927,7 +9889,7 @@
       "title": "Check Point Security Gateway Improper Authentication Vulnerability",
       "summary": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 9.3,
         "epss_score": 0.8535,
         "is_kev": true,
         "priority_tier": "critical"
@@ -7935,13 +9897,53 @@
       "dates": {
         "published": "2026-06-08",
         "kev_added": "2026-06-08",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "Check Point",
           "product": "Security Gateway",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": ">= r80.40, < r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r82"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r82.10"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": ">= r80.20.00, < r81.10.17"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": "r81.10.17"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": ">= r80.20.00, < r82.00.10"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": "r82.00.10"
         }
       ],
       "tags": [
@@ -7961,9 +9963,13 @@
       ],
       "references": {
         "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-50751"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-50751",
+          "https://support.checkpoint.com/results/sk/sk185033",
+          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50751"
+        ],
         "writeups": [
           "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
           "https://support.checkpoint.com/results/sk/sk185033?_gl=1*1wqeqhc*_gcl_au*MTI1MzE5MjI2LjE3ODA5MzQ1NTM",
@@ -7976,21 +9982,31 @@
       "title": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
       "summary": "SolarWinds Serv-U contains an uncontrolled resource consumption vulnerability that allows specially crafted POST requests using the Content-Encoding: deflate header to crash the Serv-U service without authentication.",
       "severity": {
-        "cvss_score": null,
+        "cvss_score": 7.5,
         "epss_score": 0.8727,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
-        "published": "2026-06-05",
+        "published": "2026-06-04",
         "kev_added": "2026-06-05",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T08:49:45Z"
       },
       "affected": [
         {
           "vendor": "SolarWinds",
           "product": "Serv-U",
           "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Solarwinds",
+          "product": "Serv-U",
+          "versions": "< 15.5.4"
+        },
+        {
+          "vendor": "Solarwinds",
+          "product": "Serv-U",
+          "versions": "15.5.4"
         }
       ],
       "tags": [
@@ -8003,11 +10019,15 @@
       "references": {
         "advisories": [
           "https://www.solarwinds.com/trust-center/security-advisories/cve-2026-28318",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-28318"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-28318",
+          "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28318"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-28318"
+        ],
         "writeups": [
-          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm#link7"
+          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm#link7",
+          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm"
         ]
       }
     },
