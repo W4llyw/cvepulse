@@ -2753,7 +2753,7 @@
       "title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
       "summary": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.7645,
         "is_kev": true,
         "priority_tier": "critical"
@@ -2834,7 +2834,7 @@
       "summary": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 1.0,
+        "epss_score": 1,
         "is_kev": true,
         "priority_tier": "critical"
       },
@@ -3124,7 +3124,7 @@
       "summary": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 1.0,
+        "epss_score": 1,
         "is_kev": true,
         "priority_tier": "critical"
       },
@@ -3302,7 +3302,7 @@
       "summary": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
       "severity": {
         "cvss_score": 8.1,
-        "epss_score": 1.0,
+        "epss_score": 1,
         "is_kev": true,
         "priority_tier": "critical"
       },
@@ -3784,7 +3784,7 @@
       "title": "Ahsay AhsayCBS Command Injection Vulnerability",
       "summary": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.8812,
         "is_kev": true,
         "priority_tier": "critical"
@@ -4155,7 +4155,7 @@
       "title": "ProFTPD Improper Access Control Vulnerability",
       "summary": "ProFTPD contains an improper access control vulnerability that could allow remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.995,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5018,7 +5018,7 @@
       "title": "WSO2 Multiple Products Path Traversal Vulnerability",
       "summary": "WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.8012,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5302,7 +5302,7 @@
       "title": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
       "summary": "Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) contain an incorrect use of privileged APIs vulnerability that could allow an unauthenticated, remote attacker to gain unauthorized access to the affected device by bypassing the web-based management interface.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.7598,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5423,7 +5423,7 @@
       "title": "GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability",
       "summary": "GitLab Community Edition and Enterprise Edition contains a path traversal vulnerability that allows an unauthenticated user to read arbitrary files due to an improper path confinement and missing authentication enforcement in the repository commits API.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9736,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5601,7 +5601,7 @@
       "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain an authentication Bypass using an alternate path or channel vulnerability that could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.8866,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5758,7 +5758,7 @@
       "title": "Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability",
       "summary": "Adobe Commerce and Magento Open Source contain an improper neutralization of special elements used in a template engine vulnerability that could allow an attacker to execute arbitrary code.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9959,
         "is_kev": true,
         "priority_tier": "critical"
@@ -5980,7 +5980,7 @@
       "title": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
       "summary": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.7875,
         "is_kev": true,
         "priority_tier": "critical"
@@ -6725,7 +6725,7 @@
       "title": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability",
       "summary": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in contain an improper access control vulnerability that can result in unauthorized creation, deletion or modification access to critical data as well as unauthorized access to critical data or complete access to all Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in accessible data.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.7428,
         "is_kev": true,
         "priority_tier": "critical"
@@ -7156,7 +7156,7 @@
       "title": "Metabase SQL Injection Vulnerability",
       "summary": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored credentials for the connected databases, read any data accessible through those connections, and export data.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9927,
         "is_kev": true,
         "priority_tier": "critical"
@@ -8128,7 +8128,7 @@
       "title": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
       "summary": "SonicWall SMA1000 Appliances contain a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to potentially cause the appliance to make requests to unintended location.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9148,
         "is_kev": true,
         "priority_tier": "critical"
@@ -8536,7 +8536,7 @@
       "title": "Adobe ColdFusion Path Traversal Vulnerability",
       "summary": "Adobe ColdFusion contains a path traversal vulnerability that could lead to arbitrary code execution in the context of the current user.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.999,
         "is_kev": true,
         "priority_tier": "critical"
@@ -8802,7 +8802,7 @@
       "title": "SimpleHelp Authentication Bypass Vulnerability",
       "summary": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow. When OIDC authentication is configured, identity tokens submitted during login are accepted without verifying their cryptographic signature. In a vulnerable configuration, a remote, unauthenticated attacker can submit a forged token containing arbitrary identity claims to obtain a fully authenticated technician session. In some configurations, this may also allow bypass of multi-factor authentication.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.8025,
         "is_kev": true,
         "priority_tier": "critical"
@@ -8955,7 +8955,7 @@
       "title": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
       "summary": "Ubiquiti UniFi OS contains an improper input validation vulnerability which could allow a malicious actor with access to the network to conduct command injection.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9003,
         "is_kev": true,
         "priority_tier": "critical"
@@ -9153,7 +9153,7 @@
       "title": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
       "summary": "Ubiquiti UniFi OS contains an improper access control vulnerability which could allow a malicious actor with access to the network to make unauthorized changes to the system.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.889,
         "is_kev": true,
         "priority_tier": "critical"
@@ -9351,7 +9351,7 @@
       "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
       "summary": "Ubiquiti UniFi OS contains a path traversal vulnerability which could allow a malicious actor with access to the network to access files on the underlying system that could be manipulated to access an underlying account.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.8832,
         "is_kev": true,
         "priority_tier": "critical"
@@ -9751,7 +9751,7 @@
       "title": "Ivanti Sentry OS Command Injection Vulnerability",
       "summary": "Ivanti Sentry (formerly known as MobileIron Sentry) contains an OS command injection vulnerability which could allow a remote unauthenticated user to achieve root-level remote code execution. This vulnerability can be successfully exploited in cases where the Sentry appliance is in an unmanaged state with its endpoints externally reachable. The use of mTLS with EPMM or restricted HTTPS access through Neurons for MDM makes interfaces inaccessible to external actors.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.9992,
         "is_kev": true,
         "priority_tier": "critical"
@@ -16359,7 +16359,7 @@
       "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on adm...",
       "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.0098,
         "is_kev": false,
         "priority_tier": "high"
@@ -16407,7 +16407,7 @@
       "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP ...",
       "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP cannot be disabled, and the factory values are reapplied on a factory reset, allowing an attacker with network access to authenticate using the known values.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.0096,
         "is_kev": false,
         "priority_tier": "high"
@@ -16455,7 +16455,7 @@
       "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firm...",
       "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device.",
       "severity": {
-        "cvss_score": 10.0,
+        "cvss_score": 10,
         "epss_score": 0.0057,
         "is_kev": false,
         "priority_tier": "high"
@@ -17875,7 +17875,6 @@
       ],
       "tags": [
         "research-feed",
-        "watchlist",
         "linux-kernel",
         "lpe",
         "CWE-787"
@@ -17917,7 +17916,7 @@
       "title": "Zimbra Collaboration Suite Authenticated Server-Side Request Forgery via Data Source Test Request",
       "summary": "An authenticated server-side request forgery vulnerability in the data-source testing functionality of Zimbra Collaboration Suite (ZCS) allows an ordinary user with account options enabled to probe otherwise unreachable services. TestDataSourceRequest accepts attacker-selected hosts and ports without restricting internal destinations. The CalDAV client also follows attacker-controlled absolute principal URLs and HTTP redirects without validating the new destination, exposing connection and HTTP-status information about loopback and private-network services. No victim interaction is required. ZCS 10.1.16 and 10.1.20 are affected.",
       "severity": {
-        "cvss_score": 5.0,
+        "cvss_score": 5,
         "epss_score": 0.0041,
         "is_kev": false,
         "priority_tier": "medium"

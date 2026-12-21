@@ -1401,7 +1401,11 @@ def build_live_records(
             tags.extend(watchlist_entry.get("tags") or [])
         tags.extend(nvd.get("tags", []))
         tags.extend(cve_org.get("tags", []))
-        tags.extend(cached.get("tags", []))
+        tags.extend(
+            t
+            for t in cached.get("tags", [])
+            if t not in ("watchlist", "research-feed", "high-epss")
+        )
         tags = dedupe_preserve(tags)
 
         # Attributions
