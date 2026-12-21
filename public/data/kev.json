@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:50:37Z",
+  "generated_at": "2026-12-21T14:20:12Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -7,7 +7,7 @@
     "MITRE ATT&CK",
     "MISP Galaxy",
     "Security Research Feeds",
-    "NVD API 2.0"
+    "CVE.org"
   ],
   "vulnerabilities": [
     {
@@ -366,7 +366,7 @@
       "dates": {
         "published": "2026-12-08",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -703,7 +703,8 @@
       "tags": [
         "cisa-kev",
         "CWE-125",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -759,7 +760,7 @@
       "dates": {
         "published": "2026-12-09",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -791,7 +792,8 @@
       "tags": [
         "cisa-kev",
         "CWE-22",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -839,7 +841,7 @@
       "dates": {
         "published": "2026-11-26",
         "kev_added": "2026-12-15",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -886,7 +888,8 @@
       "tags": [
         "cisa-kev",
         "CWE-287",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -1022,7 +1025,7 @@
       "dates": {
         "published": "2026-12-10",
         "kev_added": "2026-12-10",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -1359,7 +1362,8 @@
       "tags": [
         "cisa-kev",
         "CWE-41",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -1463,7 +1467,7 @@
       "dates": {
         "published": "2026-12-08",
         "kev_added": "2026-12-09",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -1796,7 +1800,8 @@
         "cisa-kev",
         "ransomware",
         "CWE-94",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -3580,7 +3585,7 @@
       "dates": {
         "published": "2026-10-15",
         "kev_added": "2026-10-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -3606,7 +3611,7 @@
           "type": "group",
           "source": "Reported by Google TI / Mandiant",
           "source_id": null,
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/"
         },
         {
           "name": "UNC6201",
@@ -8307,7 +8312,7 @@
       "dates": {
         "published": "2026-07-14",
         "kev_added": "2026-07-14",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -8334,7 +8339,8 @@
       "tags": [
         "cisa-kev",
         "CWE-306",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [
         {
@@ -10044,7 +10050,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10055,7 +10061,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10091,7 +10098,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10102,7 +10109,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10138,7 +10146,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10149,7 +10157,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10185,7 +10194,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10196,7 +10205,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10240,7 +10250,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10251,7 +10261,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-434"
+        "CWE-434",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10287,7 +10298,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10298,7 +10309,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-89"
+        "CWE-89",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10334,7 +10346,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10345,7 +10357,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-1188"
+        "CWE-1188",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10381,7 +10394,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10392,7 +10405,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-798"
+        "CWE-798",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10428,7 +10442,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10439,7 +10453,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-863"
+        "CWE-863",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10475,7 +10490,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10486,7 +10501,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-426"
+        "CWE-426",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10522,7 +10538,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10534,7 +10550,8 @@
       "tags": [
         "cisa-kev",
         "CWE-78",
-        "CWE-306"
+        "CWE-306",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10571,7 +10588,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-20T17:17:35Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10582,7 +10599,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-184"
+        "CWE-184",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10627,7 +10645,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-20T17:17:35Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10638,7 +10656,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-862"
+        "CWE-862",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10915,7 +10934,7 @@
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -10926,7 +10945,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-122"
+        "CWE-122",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11415,7 +11435,7 @@
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -11426,7 +11446,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-347"
+        "CWE-347",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [

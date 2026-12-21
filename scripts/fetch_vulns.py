@@ -16,7 +16,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
@@ -32,6 +32,7 @@ CISA_KEV_URL = (
 )
 EPSS_API_URL = "https://api.first.org/data/v1/epss"
 NVD_API_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
+CVE_ORG_API_URL = "https://cveawg.mitre.org/api/cve"
 MITRE_ATTACK_STIX_URL = (
     "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/"
     "enterprise-attack/enterprise-attack.json"
@@ -51,6 +52,7 @@ RESEARCH_RSS_FEEDS: Tuple[Tuple[str, str], ...] = (
     ("Cisco Talos", "https://blog.talosintelligence.com/rss/"),
     ("Rapid7", "https://www.rapid7.com/blog/rss/"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
+    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
 )
 
 USER_AGENT = "CVEPulse/1.0 (+https://github.com/cvepulse)"
@@ -415,6 +417,181 @@ def fetch_nvd_cve(
     }
 
 
+def extract_cve_org_cvss(containers: Dict[str, Any]) -> Optional[float]:
+    metric_lists: List[Dict[str, Any]] = []
+    cna = containers.get("cna") or {}
+    if isinstance(cna, dict) and isinstance(cna.get("metrics"), list):
+        metric_lists.extend(m for m in cna["metrics"] if isinstance(m, dict))
+    for adp in containers.get("adp") or []:
+        if isinstance(adp, dict) and isinstance(adp.get("metrics"), list):
+            metric_lists.extend(m for m in adp["metrics"] if isinstance(m, dict))
+
+    for key in ("cvssV3_1", "cvssV3_0", "cvssV4_0", "cvssV2_0"):
+        for metric in metric_lists:
+            cvss = metric.get(key)
+            if isinstance(cvss, dict) and cvss.get("baseScore") is not None:
+                try:
+                    return round(float(cvss["baseScore"]), 1)
+                except (TypeError, ValueError):
+                    continue
+    return None
+
+
+def fetch_cve_org_cve(
+    session: "requests.Session",
+    cve_id: str,
+    timeout: int = 20,
+) -> Optional[Dict[str, Any]]:
+    """Fetch official CVE JSON 5.0 metadata from CVE.org (no API key required)."""
+    resp = session.get(f"{CVE_ORG_API_URL}/{cve_id}", timeout=timeout)
+    if resp.status_code == 404:
+        return None
+    resp.raise_for_status()
+    payload = resp.json()
+    if not isinstance(payload, dict):
+        return None
+
+    meta = payload.get("cveMetadata") or {}
+    containers = payload.get("containers") or {}
+    cna = containers.get("cna") or {}
+    if not isinstance(cna, dict):
+        return None
+
+    title = str(cna.get("title") or "").strip()
+    descriptions = cna.get("descriptions") or []
+    en_desc = next(
+        (
+            str(d.get("value", "")).strip()
+            for d in descriptions
+            if isinstance(d, dict) and str(d.get("lang", "")).lower().startswith("en") and d.get("value")
+        ),
+        str(descriptions[0].get("value", "")).strip()
+        if descriptions and isinstance(descriptions[0], dict)
+        else "",
+    )
+
+    cvss_score = extract_cve_org_cvss(containers)
+    published = parse_date_ymd(meta.get("datePublished"))
+
+    tags: List[str] = []
+    problem_groups = list(cna.get("problemTypes") or [])
+    for adp in containers.get("adp") or []:
+        if isinstance(adp, dict):
+            problem_groups.extend(adp.get("problemTypes") or [])
+    for pt in problem_groups:
+        if not isinstance(pt, dict):
+            continue
+        for desc in pt.get("descriptions") or []:
+            if not isinstance(desc, dict):
+                continue
+            cwe_id = str(desc.get("cweId") or "").strip()
+            if cwe_id.upper().startswith("CWE-"):
+                tags.append(cwe_id.upper())
+
+    affected: List[Dict[str, str]] = []
+    seen_aff = set()
+    for item in cna.get("affected") or []:
+        if not isinstance(item, dict):
+            continue
+        vendor = str(item.get("vendor") or "").strip()
+        product = str(item.get("product") or "").strip()
+        if not vendor and not product:
+            continue
+        if vendor.lower() == "n/a":
+            vendor = ""
+        if product.lower() == "n/a":
+            product = ""
+        if not vendor and not product:
+            continue
+
+        version_strs: List[str] = []
+        for ver in item.get("versions") or []:
+            if not isinstance(ver, dict):
+                continue
+            if str(ver.get("status", "affected")).lower() != "affected":
+                continue
+            base = str(ver.get("version") or "").strip()
+            less_than = str(ver.get("lessThan") or "").strip()
+            less_eq = str(ver.get("lessThanOrEqual") or "").strip()
+            if less_than:
+                version_strs.append(f"{base} < {less_than}" if base and base != "0" else f"< {less_than}")
+            elif less_eq:
+                version_strs.append(f"{base} <= {less_eq}" if base and base != "0" else f"<= {less_eq}")
+            elif base and base.lower() not in ("n/a", "unspecified", "unknown"):
+                version_strs.append(base)
+        versions = ", ".join(dedupe_preserve(version_strs)[:4]) or "See vendor advisory"
+        key = (vendor.lower(), product.lower(), versions.lower())
+        if key not in seen_aff:
+            seen_aff.add(key)
+            affected.append(
+                {
+                    "vendor": vendor or "Unknown",
+                    "product": product or "Unknown",
+                    "versions": versions,
+                }
+            )
+        if len(affected) >= 8:
+            break
+
+    refs: Dict[str, List[str]] = {"advisories": [], "pocs": [], "writeups": []}
+    raw_refs = list(cna.get("references") or [])
+    for adp in containers.get("adp") or []:
+        if isinstance(adp, dict):
+            raw_refs.extend(adp.get("references") or [])
+    for ref in raw_refs:
+        if not isinstance(ref, dict):
+            continue
+        url = str(ref.get("url") or "").strip()
+        if not url:
+            continue
+        bucket = classify_reference(url, ref.get("tags") or [])
+        refs[bucket].append(url)
+
+    return {
+        "title": title,
+        "summary": en_desc,
+        "cvss_score": cvss_score,
+        "published": published,
+        "tags": dedupe_preserve(tags),
+        "affected": affected,
+        "references": {k: dedupe_preserve(v) for k, v in refs.items()},
+    }
+
+
+def load_watchlist(path: Path) -> Dict[str, Dict[str, Any]]:
+    """Load manually pinned CVE IDs and optional metadata overrides from watchlist.json."""
+    if not path.exists():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"Warning: could not parse {path}: {exc}", file=sys.stderr)
+        return {}
+
+    entries = raw.get("cves", raw) if isinstance(raw, dict) else raw
+    if not isinstance(entries, list):
+        return {}
+
+    out: Dict[str, Dict[str, Any]] = {}
+    for item in entries:
+        if isinstance(item, str):
+            cid = normalize_cve_id(item)
+            if CVE_ID_RE.match(cid):
+                out[cid] = {"cve_id": cid}
+        elif isinstance(item, dict):
+            cid = normalize_cve_id(str(item.get("cve_id", "")))
+            if not CVE_ID_RE.match(cid):
+                continue
+            out[cid] = {
+                "cve_id": cid,
+                "title": str(item.get("title") or "").strip() or None,
+                "summary": str(item.get("summary") or "").strip() or None,
+                "tags": dedupe_preserve(str(t) for t in (item.get("tags") or []) if t),
+                "affected": item.get("affected") if isinstance(item.get("affected"), list) else [],
+            }
+    return out
+
+
 def load_custom_attributions(
     path: Path,
 ) -> Dict[str, List[Dict[str, Any]]]:
@@ -586,16 +763,12 @@ def fetch_misp_galaxy_attributions(
     return results
 
 
-def fetch_research_articles_and_actors(
+def fetch_research_feed_items(
     session: "requests.Session",
-    target_cves: Set[str],
     timeout: int = 15,
-) -> Tuple[Dict[str, List[Dict[str, Any]]], Dict[str, List[Dict[str, Any]]]]:
-    """Fetch deep-dive research articles and focused campaign actor mentions from RSS feeds."""
-    articles_by_cve: Dict[str, List[Dict[str, Any]]] = {}
-    actors_by_cve: Dict[str, List[Dict[str, Any]]] = {}
-    if not target_cves:
-        return articles_by_cve, actors_by_cve
+) -> List[Dict[str, Any]]:
+    """Fetch and parse all CVE-referencing items from curated security research RSS/Atom feeds."""
+    parsed_items: List[Dict[str, Any]] = []
 
     for source_name, feed_url in RESEARCH_RSS_FEEDS:
         try:
@@ -640,54 +813,138 @@ def fetch_research_articles_and_actors(
                 continue
 
             combined_text = f"{title} {desc}"
-            found_cves = sorted({m.upper() for m in CVE_FIND_RE.findall(combined_text)} & target_cves)
+            found_cves = sorted(
+                {
+                    normalize_cve_id(m)
+                    for m in CVE_FIND_RE.findall(combined_text)
+                    if CVE_ID_RE.match(normalize_cve_id(m))
+                }
+            )
             if not found_cves:
                 continue
 
-            pub_date = parse_date_ymd(pub_raw)
-            article_obj = {
-                "title": title,
-                "source": source_name,
-                "url": link,
-                "published": pub_date,
-            }
-            for cid in found_cves:
-                articles_by_cve.setdefault(cid, []).append(article_obj)
+            parsed_items.append(
+                {
+                    "title": title,
+                    "source": source_name,
+                    "url": link,
+                    "published": parse_date_ymd(pub_raw),
+                    "cves": found_cves,
+                    "combined_text": combined_text,
+                }
+            )
 
-            # High-precision actor extraction: only on focused reports citing <= 3 CVEs
-            if len(found_cves) <= 3:
-                actor_matches = dedupe_preserve(REPORTED_ACTOR_RE.findall(combined_text))
-                for actor_name in actor_matches:
-                    actor_type = (
-                        "ransomware"
-                        if actor_name.lower()
-                        in {
-                            "blackcat",
-                            "alphv",
-                            "lockbit",
-                            "cl0p",
-                            "clop",
-                            "akira",
-                            "ransomhub",
-                            "qilin",
-                            "bianlian",
-                            "medusa",
-                            "black basta",
-                            "inc ransom",
-                            "dragonforce",
-                        }
-                        else "group"
-                    )
-                    actor_obj = {
-                        "name": actor_name,
-                        "aliases": [],
-                        "type": actor_type,
-                        "source": f"Reported by {source_name}",
-                        "source_id": None,
-                        "url": link,
+    return parsed_items
+
+
+def discover_cves_from_research_items(
+    feed_items: Sequence[Dict[str, Any]],
+    limit: int = 50,
+    max_age_days: int = 30,
+    max_cves_per_item: int = 10,
+    max_per_source: int = 15,
+) -> List[str]:
+    """Promote recent, focused CVE mentions from security research RSS feeds into the tracked set."""
+    if limit <= 0:
+        return []
+
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
+    candidate_meta: Dict[str, Tuple[str, Set[str]]] = {}
+
+    # Sort items newest-first so per-source caps always keep the freshest CVEs from each feed
+    sorted_items = sorted(
+        feed_items,
+        key=lambda it: (it.get("published") or "0000-00-00", it.get("title") or ""),
+        reverse=True,
+    )
+    source_counts: Dict[str, int] = {}
+
+    for item in sorted_items:
+        cves = item.get("cves") or []
+        if not cves or len(cves) > max_cves_per_item:
+            continue
+        pub_date = item.get("published")
+        if pub_date and pub_date < cutoff:
+            continue
+        sort_date = pub_date or cutoff
+        source = str(item.get("source") or "")
+        for cid in cves:
+            if cid not in candidate_meta and max_per_source > 0 and source:
+                if source_counts.get(source, 0) >= max_per_source:
+                    continue
+                source_counts[source] = source_counts.get(source, 0) + 1
+            prev_date, prev_sources = candidate_meta.get(cid, ("0000-00-00", set()))
+            new_sources = set(prev_sources)
+            if source:
+                new_sources.add(source)
+            candidate_meta[cid] = (max(prev_date, sort_date), new_sources)
+
+    ranked = sorted(
+        candidate_meta.items(),
+        key=lambda kv: (kv[1][0], len(kv[1][1]), kv[0]),
+        reverse=True,
+    )
+    return [cid for cid, _ in ranked[:limit]]
+
+
+def extract_research_articles_and_actors(
+    feed_items: Sequence[Dict[str, Any]],
+    target_cves: Set[str],
+) -> Tuple[Dict[str, List[Dict[str, Any]]], Dict[str, List[Dict[str, Any]]]]:
+    """Match parsed research RSS items and focused actor mentions against target CVEs."""
+    articles_by_cve: Dict[str, List[Dict[str, Any]]] = {}
+    actors_by_cve: Dict[str, List[Dict[str, Any]]] = {}
+    if not target_cves:
+        return articles_by_cve, actors_by_cve
+
+    for item in feed_items:
+        found_cves = sorted(set(item.get("cves") or []) & target_cves)
+        if not found_cves:
+            continue
+
+        article_obj = {
+            "title": item["title"],
+            "source": item["source"],
+            "url": item["url"],
+            "published": item["published"],
+        }
+        for cid in found_cves:
+            articles_by_cve.setdefault(cid, []).append(article_obj)
+
+        # High-precision actor extraction: only on focused reports citing <= 3 CVEs
+        if len(item.get("cves") or []) <= 3:
+            actor_matches = dedupe_preserve(REPORTED_ACTOR_RE.findall(item["combined_text"]))
+            for actor_name in actor_matches:
+                actor_type = (
+                    "ransomware"
+                    if actor_name.lower()
+                    in {
+                        "blackcat",
+                        "alphv",
+                        "lockbit",
+                        "cl0p",
+                        "clop",
+                        "akira",
+                        "ransomhub",
+                        "qilin",
+                        "bianlian",
+                        "medusa",
+                        "black basta",
+                        "inc ransom",
+                        "dragonforce",
                     }
-                    for cid in found_cves:
-                        actors_by_cve.setdefault(cid, []).append(actor_obj)
+                    else "group"
+                )
+                actor_obj = {
+                    "name": actor_name,
+                    "aliases": [],
+                    "type": actor_type,
+                    "source": f"Reported by {item['source']}",
+                    "source_id": None,
+                    "url": item["url"],
+                }
+                for cid in found_cves:
+                    actors_by_cve.setdefault(cid, []).append(actor_obj)
 
     return articles_by_cve, actors_by_cve
 
@@ -850,6 +1107,9 @@ def build_live_records(
     nvd_limit: int,
     output_dir: Path,
     skip_mitre: bool = False,
+    rss_limit: int = 50,
+    rss_days: int = 30,
+    watchlist_path: Optional[Path] = None,
 ) -> Tuple[List[Dict[str, Any]], List[str]]:
     session = build_session()
     now_iso = utc_now_iso()
@@ -870,17 +1130,49 @@ def build_live_records(
         if cid and CVE_ID_RE.match(cid):
             kev_map[cid] = entry
 
-    print(f"Fetching EPSS scores for {len(kev_map)} KEV CVEs...", file=sys.stderr)
-    epss_map = fetch_epss_for_cves(session, list(kev_map.keys()))
-
     print(f"Fetching top {epss_limit} high-EPSS CVEs...", file=sys.stderr)
     high_epss_map = fetch_high_epss_cves(session, limit=epss_limit, min_epss=0.5)
+
+    # Load manual watchlist (Option 3)
+    resolved_watchlist_path = (
+        watchlist_path
+        if watchlist_path is not None
+        else Path(__file__).resolve().parent / "watchlist.json"
+    )
+    watchlist_map = load_watchlist(resolved_watchlist_path)
+    if watchlist_map:
+        print(f"Loaded {len(watchlist_map)} watchlist CVE(s) from {resolved_watchlist_path.name}.", file=sys.stderr)
+
+    # Fetch research RSS feeds once for both CVE discovery (Option 1) and article/actor enrichment
+    print("Fetching security research RSS feeds...", file=sys.stderr)
+    research_items = fetch_research_feed_items(session)
+    rss_discovered_ids = discover_cves_from_research_items(
+        research_items,
+        limit=rss_limit,
+        max_age_days=rss_days,
+    )
+    rss_discovered_set = set(rss_discovered_ids)
+    if rss_discovered_ids:
+        print(
+            f"Discovered {len(rss_discovered_ids)} recent CVE(s) from security research feeds.",
+            file=sys.stderr,
+        )
+
+    all_cve_ids = dedupe_preserve(
+        list(kev_map.keys())
+        + list(high_epss_map.keys())
+        + list(watchlist_map.keys())
+        + rss_discovered_ids
+    )
+    target_cve_set = set(all_cve_ids)
+
+    # Fetch EPSS scores for all tracked CVEs not already populated by high_epss_map
+    epss_lookup_ids = [cid for cid in all_cve_ids if cid not in high_epss_map]
+    print(f"Fetching EPSS scores for {len(epss_lookup_ids)} tracked CVEs...", file=sys.stderr)
+    epss_map = fetch_epss_for_cves(session, epss_lookup_ids)
     for cid, epss_info in high_epss_map.items():
         if cid not in epss_map:
             epss_map[cid] = epss_info
-
-    all_cve_ids = dedupe_preserve(list(kev_map.keys()) + list(high_epss_map.keys()))
-    target_cve_set = set(all_cve_ids)
 
     # Threat actor attributions & deep-dive research articles (best-effort, resilient)
     custom_attr_path = Path(__file__).resolve().parent / "custom_attributions.json"
@@ -906,8 +1198,10 @@ def build_live_records(
     except Exception as exc:
         print(f"Warning: MISP Galaxy enrichment skipped: {exc}", file=sys.stderr)
 
-    print("Fetching security research deep-dive articles...", file=sys.stderr)
-    articles_map, rss_actor_map = fetch_research_articles_and_actors(session, target_cve_set)
+    articles_map, rss_actor_map = extract_research_articles_and_actors(
+        research_items,
+        target_cve_set,
+    )
     if articles_map:
         sources.append("Security Research Feeds")
 
@@ -915,16 +1209,15 @@ def build_live_records(
     nvd_map: Dict[str, Dict[str, Any]] = {}
     if nvd_api_key and nvd_limit > 0:
         sources.append("NVD API 2.0")
-        # Prioritize non-KEV CVEs (which lack titles/summaries without NVD) and newest KEVs
+        # Prioritize watchlist, RSS-discovered, and non-KEV CVEs (which lack titles/summaries without NVD), then newest KEVs
         candidates = [
             cid
             for cid in all_cve_ids
             if cid not in cache or cache[cid].get("severity", {}).get("cvss_score") is None
         ]
-        # Put non-KEV high-EPSS first so they get full metadata, then recent KEVs
         candidates.sort(
             key=lambda cid: (
-                0 if cid not in kev_map else 1,
+                0 if cid in watchlist_map else (1 if cid in rss_discovered_set and cid not in kev_map else (2 if cid not in kev_map else 3)),
                 -(epss_map.get(cid, {}).get("epss_score") or 0.0),
             )
         )
@@ -942,39 +1235,110 @@ def build_live_records(
     elif not nvd_api_key:
         print("NVD_API_KEY not set; skipping NVD API enrichment.", file=sys.stderr)
 
+    # Free official CVE.org fallback for non-KEV CVEs still missing summary/CVSS/affected metadata
+    cve_org_map: Dict[str, Dict[str, Any]] = {}
+    cve_org_candidates = [
+        cid
+        for cid in all_cve_ids
+        if cid not in kev_map
+        and (
+            not (nvd_map.get(cid, {}).get("summary") or cache.get(cid, {}).get("summary"))
+            or (
+                nvd_map.get(cid, {}).get("cvss_score") is None
+                and cache.get(cid, {}).get("severity", {}).get("cvss_score") is None
+            )
+        )
+    ]
+    cve_org_candidates.sort(
+        key=lambda cid: (0 if cid in watchlist_map else (1 if cid in rss_discovered_set else 2), cid)
+    )
+    if cve_org_candidates and nvd_limit > 0:
+        to_lookup = cve_org_candidates[:nvd_limit]
+        print(f"Enriching {len(to_lookup)} non-KEV CVEs via CVE.org API...", file=sys.stderr)
+        for idx, cid in enumerate(to_lookup):
+            try:
+                org_info = fetch_cve_org_cve(session, cid)
+                if org_info:
+                    cve_org_map[cid] = org_info
+            except Exception as exc:
+                print(f"Warning: CVE.org lookup failed for {cid}: {exc}", file=sys.stderr)
+            if idx + 1 < len(to_lookup):
+                time.sleep(0.2)
+        if cve_org_map:
+            sources.append("CVE.org")
+
     records: List[Dict[str, Any]] = []
     for cid in all_cve_ids:
         kev = kev_map.get(cid)
         epss = epss_map.get(cid, {})
         nvd = nvd_map.get(cid, {})
+        cve_org = cve_org_map.get(cid, {})
+        watchlist_entry = watchlist_map.get(cid, {})
         cached = cache.get(cid, {})
 
         is_kev = kev is not None
+        is_watchlist = cid in watchlist_map
+        is_rss_discovered = cid in rss_discovered_set
         epss_score = epss.get("epss_score")
         cvss_score = nvd.get("cvss_score")
+        if cvss_score is None:
+            cvss_score = cve_org.get("cvss_score")
         if cvss_score is None:
             cvss_score = cached.get("severity", {}).get("cvss_score")
 
         priority_tier = compute_priority_tier(is_kev, epss_score, cvss_score)
 
+        # Merge articles early so RSS-discovered CVEs can fall back to the top headline if needed
+        articles = merge_articles(
+            articles_map.get(cid, []),
+            cached.get("articles", []),
+        )
+
         # Title & summary
         if kev:
-            title = str(kev.get("vulnerabilityName") or cid).strip()
-            summary = str(kev.get("shortDescription") or nvd.get("summary") or "").strip()
+            title = str(watchlist_entry.get("title") or kev.get("vulnerabilityName") or cid).strip()
+            summary = str(
+                watchlist_entry.get("summary")
+                or kev.get("shortDescription")
+                or nvd.get("summary")
+                or cve_org.get("summary")
+                or ""
+            ).strip()
             if summary.startswith('"') and summary.count('"') == 1:
                 summary = summary.lstrip('"').strip()
         else:
-            nvd_summary = str(nvd.get("summary") or cached.get("summary") or "").strip()
-            if nvd_summary:
-                first_sentence = nvd_summary.split(". ")[0].strip()
+            meta_summary = str(
+                watchlist_entry.get("summary")
+                or nvd.get("summary")
+                or cve_org.get("summary")
+                or cached.get("summary")
+                or ""
+            ).strip()
+            override_title = str(watchlist_entry.get("title") or "").strip()
+            cve_org_title = str(cve_org.get("title") or "").strip()
+            top_article_title = str(articles[0]["title"]).strip() if articles else ""
+
+            if override_title:
+                title = override_title
+            elif cve_org_title:
+                title = cve_org_title[:120].rstrip(".") + ("..." if len(cve_org_title) > 120 else "")
+            elif meta_summary:
+                first_sentence = meta_summary.split(". ")[0].strip()
                 title = (
                     first_sentence[:110].rstrip(".") + ("..." if len(first_sentence) > 110 else "")
                     if first_sentence
-                    else f"{cid} High-EPSS Vulnerability"
+                    else (top_article_title or f"{cid} Vulnerability")
                 )
-                summary = nvd_summary
-            else:
+            elif top_article_title:
+                title = top_article_title[:120].rstrip(".") + ("..." if len(top_article_title) > 120 else "")
+            elif cid in high_epss_map:
                 title = f"{cid} High Exploitation Probability (EPSS)"
+            else:
+                title = f"{cid} Watchlist Vulnerability" if is_watchlist else f"{cid} Tracked Advisory"
+
+            if meta_summary:
+                summary = meta_summary
+            elif cid in high_epss_map:
                 pct_str = (
                     f"{round(epss_score * 100, 1)}%"
                     if epss_score is not None
@@ -985,13 +1349,20 @@ def build_live_records(
                     f"exploitation probability. Set NVD_API_KEY to enrich with full NVD "
                     f"description, CVSS score, and CPE details."
                 )
+            elif articles:
+                summary = f"Highlighted in {articles[0]['source']}: {articles[0]['title']}"
+            else:
+                summary = f"Tracked via manual watchlist ({cid})."
 
         # Dates
         kev_added = parse_date_ymd(kev.get("dateAdded")) if kev else None
+        article_pub = articles[0].get("published") if articles else None
         published = (
             nvd.get("published")
+            or cve_org.get("published")
             or parse_date_ymd(cached.get("dates", {}).get("published"))
             or kev_added
+            or article_pub
         )
 
         # Affected products
@@ -1008,8 +1379,8 @@ def build_live_records(
                     }
                 )
         affected = merge_affected(
-            kev_affected,
-            nvd.get("affected") or cached.get("affected") or [],
+            kev_affected + list(watchlist_entry.get("affected") or []),
+            (nvd.get("affected") or cve_org.get("affected") or cached.get("affected") or []),
         )
 
         # Tags
@@ -1023,21 +1394,23 @@ def build_live_records(
                     tags.append(cwe.strip())
         if epss_score is not None and epss_score >= 0.5:
             tags.append("high-epss")
+        if is_rss_discovered:
+            tags.append("research-feed")
+        if is_watchlist:
+            tags.append("watchlist")
+            tags.extend(watchlist_entry.get("tags") or [])
         tags.extend(nvd.get("tags", []))
+        tags.extend(cve_org.get("tags", []))
         tags.extend(cached.get("tags", []))
         tags = dedupe_preserve(tags)
 
-        # Attributions & deep-dive research articles
+        # Attributions
         attributions = merge_attributions(
             mitre_attr_map.get(cid, []),
             custom_attr_map.get(cid, []),
             misp_attr_map.get(cid, []),
             rss_actor_map.get(cid, []),
             cached.get("attributions", []),
-        )
-        articles = merge_articles(
-            articles_map.get(cid, []),
-            cached.get("articles", []),
         )
 
         # References
@@ -1054,6 +1427,7 @@ def build_live_records(
             kev_refs,
             article_refs,
             nvd.get("references", {}),
+            cve_org.get("references", {}),
             cached.get("references", {}),
             cve_id=cid,
         )
@@ -1775,6 +2149,24 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         help="Maximum CVEs to enrich via NVD API per run when NVD_API_KEY is set (default: 60)",
     )
     parser.add_argument(
+        "--rss-limit",
+        type=int,
+        default=50,
+        help="Maximum additional recent CVEs discovered from security research RSS feeds (0 = disable, default: 50)",
+    )
+    parser.add_argument(
+        "--rss-days",
+        type=int,
+        default=30,
+        help="Maximum article age in days for RSS CVE discovery (default: 30)",
+    )
+    parser.add_argument(
+        "--watchlist",
+        type=Path,
+        default=Path(__file__).resolve().parent / "watchlist.json",
+        help="Path to manual CVE watchlist JSON (default: scripts/watchlist.json)",
+    )
+    parser.add_argument(
         "--sample",
         action="store_true",
         help="Generate realistic sample data without making network requests.",
@@ -1811,6 +2203,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             nvd_limit=args.nvd_limit,
             output_dir=args.output_dir,
             skip_mitre=args.skip_mitre,
+            rss_limit=args.rss_limit,
+            rss_days=args.rss_days,
+            watchlist_path=args.watchlist,
         )
     except Exception as exc:
         if args.fallback_sample:

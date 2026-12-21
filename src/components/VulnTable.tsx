@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
+import { ArrowDown, ArrowUp, ArrowUpDown, Bookmark } from 'lucide-react';
 import type { SortDirection, SortField, Vulnerability } from '../types';
 import {
   cvssToTier,
@@ -21,6 +21,8 @@ interface VulnTableProps {
   selectedCveId: string | null;
   selectedTags: string[];
   onToggleTag: (tag: string) => void;
+  watchedIds: Set<string>;
+  onToggleWatchlist: (cveId: string) => void;
 }
 
 function epssTextClass(score: number | null): string {
@@ -97,6 +99,8 @@ export function VulnTable({
   selectedCveId,
   selectedTags,
   onToggleTag,
+  watchedIds,
+  onToggleWatchlist,
 }: VulnTableProps) {
   if (vulnerabilities.length === 0) {
     return (
@@ -207,6 +211,35 @@ export function VulnTable({
                       <span className="font-mono text-xs font-semibold text-cyan-300">
                         {vuln.cve_id}
                       </span>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onToggleWatchlist(vuln.cve_id);
+                        }}
+                        title={
+                          watchedIds.has(vuln.cve_id)
+                            ? `Remove ${vuln.cve_id} from watchlist`
+                            : `Add ${vuln.cve_id} to watchlist`
+                        }
+                        aria-label={
+                          watchedIds.has(vuln.cve_id)
+                            ? `Remove ${vuln.cve_id} from watchlist`
+                            : `Add ${vuln.cve_id} to watchlist`
+                        }
+                        aria-pressed={watchedIds.has(vuln.cve_id)}
+                        className={`rounded p-0.5 transition ${
+                          watchedIds.has(vuln.cve_id)
+                            ? 'text-cyan-300 hover:text-white'
+                            : 'text-[#415063] hover:text-[#c9d4e0]'
+                        }`}
+                      >
+                        <Bookmark
+                          className={`h-3.5 w-3.5 ${
+                            watchedIds.has(vuln.cve_id) ? 'fill-current' : ''
+                          }`}
+                        />
+                      </button>
                     </div>
                     <span
                       className={`ml-4 mt-0.5 block font-mono text-[11px] capitalize ${SEVERITY_TEXT_CLASS[tier]}`}
@@ -240,9 +273,9 @@ export function VulnTable({
                               }}
                               className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] transition ${
                                 isActive
-                                  ? 'border-emerald-400/70 bg-emerald-500/20 text-emerald-100'
+                                  ? 'border-[#34d399] bg-[#082d22] font-medium text-[#ffffff]'
                                   : isRansomware
-                                    ? 'border-red-500/35 bg-red-500/15 font-medium text-red-300 hover:border-red-400/60'
+                                    ? 'border-[#ef4444]/45 bg-[#2e1216] font-medium text-[#fecaca] hover:border-[#f87171]'
                                     : 'border-[#1c2633] bg-[#0e141d] text-[#8b99ab] hover:border-[#2c3b4f] hover:text-[#e6edf3]'
                               }`}
                             >

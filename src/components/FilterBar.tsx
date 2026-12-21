@@ -1,7 +1,21 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, ChevronDown, RotateCcw, Search, Tag, X } from 'lucide-react';
-import type { FilterState } from '../types';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import {
+  Bookmark,
+  Check,
+  ChevronDown,
+  Copy,
+  Loader2,
+  Plus,
+  RotateCcw,
+  Search,
+  Tag,
+  Trash2,
+  X,
+} from 'lucide-react';
+import type { FilterState, Vulnerability } from '../types';
+import { copyToClipboard } from '../utils/format';
 import { getTagDescription, type TagFacet } from '../utils/tags';
+import { buildWatchlistExportJson } from '../utils/watchlist';
 
 interface FilterBarProps {
   query: string;
@@ -12,6 +26,10 @@ interface FilterBarProps {
   selectedTags: string[];
   onToggleTag: (tag: string) => void;
   onClearTags: () => void;
+  watchedVulnerabilities: Vulnerability[];
+  onAddWatchlistCve: (cveId: string) => Promise<{ ok: boolean; message: string }>;
+  onRemoveWatchlistCve: (cveId: string) => void;
+  onSelectVuln: (vuln: Vulnerability) => void;
   onReset: () => void;
   filteredCount: number;
   totalCount: number;
@@ -25,22 +43,27 @@ const CHIPS: Array<{
   {
     key: 'kevOnly',
     label: 'KEV only',
-    activeClass: 'border-amber-500/60 bg-amber-500/15 text-amber-200',
+    activeClass: 'border-[#f59e0b] bg-[#2f1f06] text-[#ffffff]',
+  },
+  {
+    key: 'watchlistOnly',
+    label: 'Watchlist',
+    activeClass: 'border-[#22d3ee] bg-[#072a36] text-[#ffffff]',
   },
   {
     key: 'critical',
     label: 'Critical',
-    activeClass: 'border-purple-500/60 bg-purple-500/15 text-purple-200',
+    activeClass: 'border-[#c084fc] bg-[#25153b] text-[#ffffff]',
   },
   {
     key: 'high',
     label: 'High',
-    activeClass: 'border-red-500/60 bg-red-500/15 text-red-200',
+    activeClass: 'border-[#f87171] bg-[#331317] text-[#ffffff]',
   },
   {
     key: 'highEpss',
     label: 'EPSS ≥ 0.5',
-    activeClass: 'border-cyan-500/60 bg-cyan-500/15 text-cyan-200',
+    activeClass: 'border-[#22d3ee] bg-[#072a36] text-[#ffffff]',
   },
 ];
 
@@ -53,6 +76,10 @@ export function FilterBar({
   selectedTags,
   onToggleTag,
   onClearTags,
+  watchedVulnerabilities,
+  onAddWatchlistCve,
+  onRemoveWatchlistCve,
+  onSelectVuln,
   onReset,
   filteredCount,
   totalCount,
@@ -60,8 +87,18 @@ export function FilterBar({
   const inputRef = useRef<HTMLInputElement>(null);
   const tagMenuRef = useRef<HTMLDivElement>(null);
   const tagSearchRef = useRef<HTMLInputElement>(null);
+  const watchlistMenuRef = useRef<HTMLDivElement>(null);
+  const watchlistInputRef = useRef<HTMLInputElement>(null);
   const [tagMenuOpen, setTagMenuOpen] = useState(false);
   const [tagSearch, setTagSearch] = useState('');
+  const [watchlistMenuOpen, setWatchlistMenuOpen] = useState(false);
+  const [watchlistInput, setWatchlistInput] = useState('');
+  const [watchlistBusy, setWatchlistBusy] = useState(false);
+  const [watchlistStatus, setWatchlistStatus] = useState<{
+    ok: boolean;
+    message: string;
+  } | null>(null);
+  const [copiedWatchlist, setCopiedWatchlist] = useState(false);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -72,13 +109,14 @@ export function FilterBar({
       ) {
         event.preventDefault();
         inputRef.current?.focus();
-      } else if (event.key === 'Escape' && tagMenuOpen) {
-        setTagMenuOpen(false);
+      } else if (event.key === 'Escape') {
+        if (tagMenuOpen) setTagMenuOpen(false);
+        if (watchlistMenuOpen) setWatchlistMenuOpen(false);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [tagMenuOpen]);
+  }, [tagMenuOpen, watchlistMenuOpen]);
 
   useEffect(() => {
     if (!tagMenuOpen) return;
@@ -91,6 +129,43 @@ export function FilterBar({
     document.addEventListener('mousedown', handleClickOutside);
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [tagMenuOpen]);
+
+  useEffect(() => {
+    if (!watchlistMenuOpen) return;
+    watchlistInputRef.current?.focus();
+    const handleClickOutside = (event: MouseEvent) => {
+      if (
+        watchlistMenuRef.current &&
+        !watchlistMenuRef.current.contains(event.target as Node)
+      ) {
+        setWatchlistMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [watchlistMenuOpen]);
+
+  const handleWatchlistSubmit = async (event: FormEvent) => {
+    event.preventDefault();
+    if (!watchlistInput.trim() || watchlistBusy) return;
+    setWatchlistBusy(true);
+    setWatchlistStatus(null);
+    const result = await onAddWatchlistCve(watchlistInput);
+    setWatchlistBusy(false);
+    setWatchlistStatus(result);
+    if (result.ok) {
+      setWatchlistInput('');
+    }
+  };
+
+  const handleCopyWatchlistJson = async () => {
+    const json = buildWatchlistExportJson(watchedVulnerabilities.map((v) => v.cve_id));
+    const ok = await copyToClipboard(json);
+    if (ok) {
+      setCopiedWatchlist(true);
+      window.setTimeout(() => setCopiedWatchlist(false), 1800);
+    }
+  };
 
   const filteredTagOptions = useMemo(() => {
     const q = tagSearch.trim().toLowerCase();
@@ -107,6 +182,7 @@ export function FilterBar({
   const hasActiveFilters =
     query.trim().length > 0 ||
     filters.kevOnly ||
+    filters.watchlistOnly ||
     filters.critical ||
     filters.high ||
     filters.highEpss ||
@@ -162,13 +238,22 @@ export function FilterBar({
                 type="button"
                 aria-pressed={active}
                 onClick={() => onToggleFilter(chip.key)}
-                className={`rounded-lg border px-2.5 py-1 font-mono text-xs font-medium transition ${
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-xs font-medium transition ${
                   active
                     ? chip.activeClass
                     : 'border-[#1c2633] bg-[#0a0e14] text-[#8b99ab] hover:border-[#2c3b4f] hover:text-[#e6edf3]'
                 }`}
               >
-                {chip.label}
+                <span className={active ? 'text-[#ffffff]' : undefined}>{chip.label}</span>
+                {chip.key === 'watchlistOnly' && watchedVulnerabilities.length > 0 && (
+                  <span
+                    className={`rounded px-1 font-mono text-[10px] tabular-nums ${
+                      active ? 'bg-[#164e63] text-[#ffffff]' : 'bg-[#121b26] text-cyan-300'
+                    }`}
+                  >
+                    {watchedVulnerabilities.length}
+                  </span>
+                )}
               </button>
             );
           })}
@@ -182,14 +267,16 @@ export function FilterBar({
               onClick={() => setTagMenuOpen((open) => !open)}
               className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-xs font-medium transition ${
                 selectedTags.length > 0 || tagMenuOpen
-                  ? 'border-emerald-500/60 bg-emerald-500/15 text-emerald-200'
+                  ? 'border-[#34d399] bg-[#082d22] text-[#ffffff]'
                   : 'border-[#1c2633] bg-[#0a0e14] text-[#8b99ab] hover:border-[#2c3b4f] hover:text-[#e6edf3]'
               }`}
             >
               <Tag className="h-3 w-3" />
-              <span>Tags</span>
+              <span className={selectedTags.length > 0 || tagMenuOpen ? 'text-[#ffffff]' : undefined}>
+                Tags
+              </span>
               {selectedTags.length > 0 ? (
-                <span className="rounded bg-emerald-500/30 px-1 font-mono text-[10px] text-emerald-100 tabular-nums">
+                <span className="rounded bg-[#115e46] px-1 font-mono text-[10px] text-[#ffffff] tabular-nums">
                   {selectedTags.length}
                 </span>
               ) : (
@@ -246,7 +333,7 @@ export function FilterBar({
                               onClick={() => onToggleTag(facet.tag)}
                               className={`flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-xs transition ${
                                 isSelected
-                                  ? 'bg-emerald-500/15 text-emerald-100'
+                                  ? 'bg-[#082d22] text-[#ffffff]'
                                   : 'text-[#c9d4e0] hover:bg-[#121b26] hover:text-[#e6edf3]'
                               }`}
                             >
@@ -254,24 +341,36 @@ export function FilterBar({
                                 <span
                                   className={`flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded border ${
                                     isSelected
-                                      ? 'border-emerald-400 bg-emerald-500 text-[#05070a]'
+                                      ? 'border-[#34d399] bg-[#10b981] text-[#05070a]'
                                       : 'border-[#2c3b4f] bg-[#05070a]'
                                   }`}
                                 >
                                   {isSelected && <Check className="h-2.5 w-2.5 stroke-[3]" />}
                                 </span>
                                 <div className="min-w-0">
-                                  <span className="font-mono font-medium">
+                                  <span
+                                    className={`font-mono font-medium ${
+                                      isSelected ? 'text-[#ffffff]' : ''
+                                    }`}
+                                  >
                                     {facet.tag}
                                   </span>
                                   {facet.description && (
-                                    <span className="ml-1.5 truncate text-[11px] text-[#8b99ab]">
+                                    <span
+                                      className={`ml-1.5 truncate text-[11px] ${
+                                        isSelected ? 'text-[#d1fae5]' : 'text-[#8b99ab]'
+                                      }`}
+                                    >
                                       · {facet.description}
                                     </span>
                                   )}
                                 </div>
                               </div>
-                              <span className="shrink-0 font-mono text-[11px] text-[#5c6b7d] tabular-nums">
+                              <span
+                                className={`shrink-0 font-mono text-[11px] tabular-nums ${
+                                  isSelected ? 'text-[#ffffff]' : 'text-[#5c6b7d]'
+                                }`}
+                              >
                                 {facet.count}
                               </span>
                             </button>
@@ -300,6 +399,149 @@ export function FilterBar({
             )}
           </div>
 
+          {/* Manage Watchlist Dropdown (Add / Remove CVEs) */}
+          <div ref={watchlistMenuRef} className="relative">
+            <button
+              type="button"
+              aria-expanded={watchlistMenuOpen}
+              onClick={() => {
+                setWatchlistMenuOpen((open) => !open);
+                setWatchlistStatus(null);
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-xs font-medium transition ${
+                watchlistMenuOpen
+                  ? 'border-[#22d3ee] bg-[#072a36] text-[#ffffff]'
+                  : 'border-[#1c2633] bg-[#0a0e14] text-[#8b99ab] hover:border-[#2c3b4f] hover:text-[#e6edf3]'
+              }`}
+            >
+              <Bookmark className="h-3 w-3" />
+              <span className={watchlistMenuOpen ? 'text-[#ffffff]' : undefined}>
+                Edit Watchlist
+              </span>
+              <ChevronDown
+                className={`h-3 w-3 transition-transform ${watchlistMenuOpen ? 'rotate-180' : ''}`}
+              />
+            </button>
+
+            {watchlistMenuOpen && (
+              <div className="absolute left-0 z-30 mt-1.5 w-88 max-w-[calc(100vw-2rem)] overflow-hidden rounded-xl border border-[#263344] bg-[#0a0e14] shadow-2xl">
+                <form
+                  onSubmit={(e) => void handleWatchlistSubmit(e)}
+                  className="border-b border-[#1c2633] p-2.5"
+                >
+                  <label
+                    htmlFor="watchlist-add-input"
+                    className="mb-1.5 block font-mono text-[11px] font-medium text-[#8b99ab]"
+                  >
+                    Add any CVE ID (live lookup via CVE.org + EPSS)
+                  </label>
+                  <div className="flex items-center gap-1.5">
+                    <input
+                      id="watchlist-add-input"
+                      ref={watchlistInputRef}
+                      type="text"
+                      value={watchlistInput}
+                      onChange={(e) => setWatchlistInput(e.target.value)}
+                      placeholder="e.g. CVE-2026-145930"
+                      disabled={watchlistBusy}
+                      className="min-w-0 flex-1 rounded-lg border border-[#1c2633] bg-[#05070a] px-2.5 py-1.5 font-mono text-xs text-[#e6edf3] placeholder:text-[#5c6b7d] focus:border-cyan-400/60 focus:outline-none disabled:opacity-60"
+                    />
+                    <button
+                      type="submit"
+                      disabled={watchlistBusy || !watchlistInput.trim()}
+                      className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[#22d3ee] bg-[#072a36] px-2.5 py-1.5 font-mono text-xs font-medium text-[#ffffff] transition hover:bg-[#0c3c4c] disabled:cursor-not-allowed disabled:opacity-50"
+                    >
+                      {watchlistBusy ? (
+                        <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                      ) : (
+                        <Plus className="h-3.5 w-3.5" />
+                      )}
+                      <span>Add</span>
+                    </button>
+                  </div>
+                  {watchlistStatus && (
+                    <p
+                      className={`mt-1.5 font-mono text-[11px] ${
+                        watchlistStatus.ok ? 'text-emerald-300' : 'text-red-300'
+                      }`}
+                    >
+                      {watchlistStatus.message}
+                    </p>
+                  )}
+                </form>
+
+                <div className="max-h-60 overflow-y-auto p-1.5">
+                  {watchedVulnerabilities.length === 0 ? (
+                    <p className="px-2.5 py-4 text-center text-xs text-[#5c6b7d]">
+                      No CVEs on your watchlist yet. Add a CVE ID above or click the bookmark icon
+                      on any row.
+                    </p>
+                  ) : (
+                    <ul className="space-y-0.5">
+                      {watchedVulnerabilities.map((vuln) => (
+                        <li
+                          key={vuln.cve_id}
+                          className="flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 transition hover:bg-[#121b26]"
+                        >
+                          <button
+                            type="button"
+                            onClick={() => {
+                              onSelectVuln(vuln);
+                              setWatchlistMenuOpen(false);
+                            }}
+                            className="min-w-0 flex-1 text-left"
+                          >
+                            <span className="block font-mono text-xs font-semibold text-cyan-300">
+                              {vuln.cve_id}
+                            </span>
+                            <span className="block truncate text-[11px] text-[#8b99ab]">
+                              {vuln.title}
+                            </span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => onRemoveWatchlistCve(vuln.cve_id)}
+                            title={`Remove ${vuln.cve_id} from watchlist`}
+                            aria-label={`Remove ${vuln.cve_id} from watchlist`}
+                            className="shrink-0 rounded-md p-1 text-[#8b99ab] transition hover:bg-red-500/20 hover:text-white"
+                          >
+                            <Trash2 className="h-3.5 w-3.5" />
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                {watchedVulnerabilities.length > 0 && (
+                  <div className="flex items-center justify-between border-t border-[#1c2633] bg-[#070a0f] px-3 py-1.5 text-[11px]">
+                    <span className="font-mono text-[#8b99ab]">
+                      Saved in browser
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => void handleCopyWatchlistJson()}
+                      title="Copy as scripts/watchlist.json to track globally in repo"
+                      className="inline-flex items-center gap-1 font-mono font-medium text-cyan-300 transition hover:text-white"
+                    >
+                      {copiedWatchlist ? (
+                        <>
+                          <Check className="h-3 w-3 text-emerald-400" />
+                          <span className="text-emerald-300">Copied JSON</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3 w-3" />
+                          <span>Copy watchlist.json</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+
           {/* Active Selected Tag Pills */}
           {selectedTags.map((tag) => (
             <button
@@ -307,10 +549,10 @@ export function FilterBar({
               type="button"
               onClick={() => onToggleTag(tag)}
               title={getTagDescription(tag) ?? `Remove ${tag} filter`}
-              className="inline-flex items-center gap-1 rounded-lg border border-emerald-500/50 bg-emerald-500/15 px-2 py-1 font-mono text-[11px] font-medium text-emerald-200 transition hover:border-emerald-400 hover:bg-emerald-500/25"
+              className="inline-flex items-center gap-1 rounded-lg border border-[#34d399] bg-[#082d22] px-2 py-1 font-mono text-[11px] font-medium text-[#ffffff] transition hover:bg-[#0d4232]"
             >
-              <span>#{tag}</span>
-              <X className="h-3 w-3 text-emerald-300" />
+              <span className="text-[#ffffff]">#{tag}</span>
+              <X className="h-3 w-3 text-[#ffffff]" />
             </button>
           ))}
 

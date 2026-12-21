@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import {
   BookOpen,
+  Bookmark,
   Check,
   Code2,
   Copy,
@@ -28,6 +29,8 @@ interface DetailDrawerProps {
   onClose: () => void;
   selectedTags: string[];
   onToggleTag: (tag: string) => void;
+  isWatched: boolean;
+  onToggleWatchlist: (cveId: string) => void;
 }
 
 function ReferenceGroup({
@@ -67,6 +70,8 @@ export function DetailDrawer({
   onClose,
   selectedTags,
   onToggleTag,
+  isWatched,
+  onToggleWatchlist,
 }: DetailDrawerProps) {
   const [copiedMode, setCopiedMode] = useState<'json' | 'prompt' | null>(null);
 
@@ -161,14 +166,32 @@ export function DetailDrawer({
             </h2>
           </div>
 
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close vulnerability details"
-            className="rounded-lg p-1.5 text-[#8b99ab] transition hover:bg-[#121b26] hover:text-[#e6edf3]"
-          >
-            <X className="h-5 w-5" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => onToggleWatchlist(vuln.cve_id)}
+              aria-pressed={isWatched}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 font-mono text-xs font-medium transition ${
+                isWatched
+                  ? 'border-[#22d3ee] bg-[#072a36] text-[#ffffff] hover:bg-[#0c3c4c]'
+                  : 'border-[#263344] bg-[#0a0e14] text-[#c9d4e0] hover:border-[#22d3ee] hover:text-[#ffffff]'
+              }`}
+            >
+              <Bookmark className={`h-3.5 w-3.5 ${isWatched ? 'fill-current' : ''}`} />
+              <span className={isWatched ? 'text-[#ffffff]' : undefined}>
+                {isWatched ? 'Watching' : 'Watch'}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Close vulnerability details"
+              className="rounded-lg p-1.5 text-[#8b99ab] transition hover:bg-[#121b26] hover:text-[#e6edf3]"
+            >
+              <X className="h-5 w-5" />
+            </button>
+          </div>
         </header>
 
         {/* Scrollable Content */}
@@ -329,13 +352,17 @@ export function DetailDrawer({
                       title={desc ? `${tag}: ${desc}` : `Toggle filter for ${tag}`}
                       className={`inline-flex items-center gap-1 rounded-lg border px-2 py-0.5 font-mono text-[11px] transition ${
                         active
-                          ? 'border-emerald-400/70 bg-emerald-500/20 text-emerald-100'
+                          ? 'border-[#34d399] bg-[#082d22] font-medium text-[#ffffff]'
                           : 'border-[#1c2633] bg-[#0a0e14] text-[#c9d4e0] hover:border-[#2c3b4f] hover:text-[#e6edf3]'
                       }`}
                     >
-                      <span>{tag}</span>
+                      <span className={active ? 'text-[#ffffff]' : undefined}>{tag}</span>
                       {desc && (
-                        <span className="font-sans text-[10px] text-[#8b99ab]">
+                        <span
+                          className={`font-sans text-[10px] ${
+                            active ? 'text-[#d1fae5]' : 'text-[#8b99ab]'
+                          }`}
+                        >
                           · {desc}
                         </span>
                       )}

@@ -1,0 +1,10 @@
+{
+  "_comment": "Optional manually pinned CVE IDs tracked by CVEPulse even before they appear in CISA KEV or high-EPSS feeds. Entries may be a CVE ID string or an object with optional title, summary, tags, and affected overrides.",
+  "cves": [
+    {
+      "cve_id": "CVE-2026-145930",
+      "title": "Linux Kernel kTLS Page-Cache Overwrite Local Privilege Escalation (Dirty Wrap)",
+      "tags": ["linux-kernel", "lpe"]
+    }
+  ]
+}

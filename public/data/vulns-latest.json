@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T08:50:37Z",
-  "count": 272,
+  "generated_at": "2026-12-21T14:20:12Z",
+  "count": 299,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
     "MITRE ATT&CK",
     "MISP Galaxy",
     "Security Research Feeds",
-    "NVD API 2.0"
+    "CVE.org"
   ],
   "vulnerabilities": [
     {
@@ -366,7 +366,7 @@
       "dates": {
         "published": "2026-12-08",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -703,7 +703,8 @@
       "tags": [
         "cisa-kev",
         "CWE-125",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -759,7 +760,7 @@
       "dates": {
         "published": "2026-12-09",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -791,7 +792,8 @@
       "tags": [
         "cisa-kev",
         "CWE-22",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -839,7 +841,7 @@
       "dates": {
         "published": "2026-11-26",
         "kev_added": "2026-12-15",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -886,7 +888,8 @@
       "tags": [
         "cisa-kev",
         "CWE-287",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -1022,7 +1025,7 @@
       "dates": {
         "published": "2026-12-10",
         "kev_added": "2026-12-10",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -1359,7 +1362,8 @@
       "tags": [
         "cisa-kev",
         "CWE-41",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -1463,7 +1467,7 @@
       "dates": {
         "published": "2026-12-08",
         "kev_added": "2026-12-09",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -1796,7 +1800,8 @@
         "cisa-kev",
         "ransomware",
         "CWE-94",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -3580,7 +3585,7 @@
       "dates": {
         "published": "2026-10-15",
         "kev_added": "2026-10-16",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -3606,7 +3611,7 @@
           "type": "group",
           "source": "Reported by Google TI / Mandiant",
           "source_id": null,
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/"
         },
         {
           "name": "UNC6201",
@@ -8307,7 +8312,7 @@
       "dates": {
         "published": "2026-07-14",
         "kev_added": "2026-07-14",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -8334,7 +8339,8 @@
       "tags": [
         "cisa-kev",
         "CWE-306",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [
         {
@@ -10803,7 +10809,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10814,7 +10820,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10850,7 +10857,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10861,7 +10868,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10897,7 +10905,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10908,7 +10916,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10944,7 +10953,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -10955,7 +10964,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78"
+        "CWE-78",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -10999,7 +11009,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11010,7 +11020,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-434"
+        "CWE-434",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11046,7 +11057,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11057,7 +11068,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-89"
+        "CWE-89",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11093,7 +11105,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11104,7 +11116,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-1188"
+        "CWE-1188",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11140,7 +11153,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11151,7 +11164,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-798"
+        "CWE-798",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11187,7 +11201,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11198,7 +11212,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-863"
+        "CWE-863",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11234,7 +11249,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11245,7 +11260,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-426"
+        "CWE-426",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11281,7 +11297,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11293,7 +11309,8 @@
       "tags": [
         "cisa-kev",
         "CWE-78",
-        "CWE-306"
+        "CWE-306",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11330,7 +11347,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-20T17:17:35Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11341,7 +11358,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-184"
+        "CWE-184",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11386,7 +11404,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-20T17:17:35Z"
+        "last_updated": "2026-12-21T14:19:06Z"
       },
       "affected": [
         {
@@ -11397,7 +11415,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-862"
+        "CWE-862",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -11674,7 +11693,7 @@
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -11685,7 +11704,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-122"
+        "CWE-122",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -12174,7 +12194,7 @@
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-19T18:33:20Z"
+        "last_updated": "2026-12-21T14:20:06Z"
       },
       "affected": [
         {
@@ -12185,7 +12205,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-347"
+        "CWE-347",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -16286,6 +16307,666 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149936",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper authentication, acce...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper authentication, accepting an empty SNMP community string with write access when a write-community slot is left unset, which could allow an unauthenticated attacker with network access to the SNMP service to perform write operations, including control of port power. Configuring the non-empty community strings does not resolve the issue, and SNMP cannot be disabled in affected versions.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.0099,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "< 3.2.0"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-306"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149936"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149932",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on adm...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.0098,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "< 3.2.0"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-306"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149932"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149934",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP ...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP cannot be disabled, and the factory values are reapplied on a factory reset, allowing an attacker with network access to authenticate using the known values.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.0096,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "< 3.2.0"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-798"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149934"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149933",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firm...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.0057,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "< 3.2.0"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-347"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149933"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149935",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to cross-site request forgery, p...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to cross-site request forgery, performing state-changing administrative actions without verifying that the request originated from the device's own interface, which could allow an attacker to cause an authenticated administrator's browser to execute actions such as device reset, reboot, relay toggling, or log clearing without the administrator's knowledge.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0037,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "< 3.2.0"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-352"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149935"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152654",
+      "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an...",
+      "summary": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0192,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:19:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "SonicWall",
+          "product": "SMA1000",
+          "versions": "12.4.3-03670 (platform-hotfix) and older versions"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-288"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+          "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform",
+      "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0158,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "versions": "< Yokohama Patch 13 Hot Fix 5a, < Zurich Patch 10 Hot Fix 4b, < Zurich Patch 12, < Zurich Patch 12a"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-470"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149556",
+      "title": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA devic...",
+      "summary": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0048,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "VMware",
+          "product": "VMware ESX",
+          "versions": "9.1.x.x < ESXi-9.1.2.0-25946735, 9.0.x.x < ESXi-9.0.2.0200-25953133, 8.0 < ESXi80U3m-25926933"
+        },
+        {
+          "vendor": "VMware",
+          "product": "VMware Workstation",
+          "versions": "26H1 < 26H2"
+        },
+        {
+          "vendor": "VMware",
+          "product": "VMware Fusion",
+          "versions": "26H1 < 26H2"
+        },
+        {
+          "vendor": "VMware",
+          "product": "VMware Cloud Foundation (ESX)",
+          "versions": "5.x < 5.2.5"
+        },
+        {
+          "vendor": "VMware",
+          "product": "VMware Telco Cloud Platform (ESX)",
+          "versions": "5.0.x, 5.1.x"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-119"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151084",
+      "title": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when c...",
+      "summary": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0119,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-13",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [],
+      "tags": [
+        "research-feed",
+        "CWE-95"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-151084"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+          "https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/diff/EXIFTOOL/Image-ExifTool-13.66#lib/Image/ExifTool.pm",
+          "https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes",
+          "http://www.openwall.com/lists/oss-security/2026/12/13/3"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93646",
+      "title": "Zimbra Collaboration Suite OnlyOffice DocBuilder Authorization Bypass via Editor Session Token",
+      "summary": "An authorization vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows an editor-session JSON Web Token to authorize an arbitrary DocBuilder script. The service accepts the editor token under a shared signing key without checking that it grants access to DocBuilder. An ordinary mailbox user can obtain such a token from an accessible document, and an unauthenticated attacker can obtain one from an existing supported public Briefcase document. The exposed native file APIs permit access to files available to the Unix zimbra account and, on the affected bundled converter layout, arbitrary command execution as that account without victim interaction. ZCS 10.1.16 through 10.1.20 are affected. ZCS 10.1.21 blocks the demonstrated public DocBuilder route and hardens the converter directory, but does not change the underlying token-authorization logic.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0215,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-03",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "10.1.16 <= 10.1.20"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-863"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "published": "2026-12-10"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93646"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
+          "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-123633",
+      "title": "NGINX ngx_http_v2_module vulnerability",
+      "summary": "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\n\n\n\nImpact:\n\n\n\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "severity": {
+        "cvss_score": 8.1,
+        "epss_score": 0.2426,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-11-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "F5",
+          "product": "NGINX Open Source",
+          "versions": "1.31.0 < 1.31.9, 1.30.0 < 1.30.7, 1.19.7 < *"
+        },
+        {
+          "vendor": "F5",
+          "product": "NGINX Plus",
+          "versions": "37.1.0.1 < 37.2.0.1, 37.0.0.1 < 37.0.7.1, R33 < *"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-416"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+          "source": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+          "published": "2026-11-24"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-123633",
+          "https://my.f5.com/manage/s/article/K000163928",
+          "https://ubuntu.com/security/CVE-2026-123633",
+          "https://github.com/advisories/GHSA-7xxj-p8w5-434q",
+          "https://access.redhat.com/security/cve/cve-2026-123633"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+          "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+          "https://news.ycombinator.com/item?id=50547374",
+          "https://github.com/nginx/nginx/commit/0c87dd1db413e440a4e3ef7ee8acc518509e8809",
+          "https://github.com/openresty/openresty/issues/1165",
+          "https://github.com/nginx/nginx/issues/2002",
+          "https://nginx.org/en/CHANGES",
+          "https://github.com/chainguard-forks/ingress-nginx/pull/68",
+          "https://xint.io/blog/nginx2root-remote-code-execution",
+          "https://nginx2root.com",
+          "https://github.com/Azure/aks-app-routing-operator/issues/623",
+          "https://cert-portal.siemens.com/productcert/html/ssa-104023.html",
+          "https://cert-portal.siemens.com/productcert/html/ssa-935812.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93643",
+      "title": "When OnlyOffice/Document Editing is available, an unauthenticated remote attacker with access to an existing s...",
+      "summary": "When OnlyOffice/Document Editing is available, an unauthenticated remote attacker with access to an existing supported public Briefcase document can abuse unsigned save fields to perform path-traversal writes and execute commands as zimbra.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0096,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-09-25",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "10.1.16 <= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-22",
+        "CWE-863"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "published": "2026-12-10"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93643",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93647",
+      "title": "An unauthenticated calendar sender can place active markup in a COUNTER message's RFC From address",
+      "summary": "An unauthenticated calendar sender can place active markup in a COUNTER message's RFC From address. Selecting the message in Zimbra Classic triggers stored XSS, allowing the attacker to access mailbox data and act as the victim.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0023,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-09-25",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "< 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-79"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+          "published": "2026-12-02"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93647",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-64638",
       "title": "WordPress is vulnerable to a pre-auth reflected XSS vulnerability on the login screen.\r\n\r\nVia a specially craf...",
       "summary": "WordPress is vulnerable to a pre-auth reflected XSS vulnerability on the login screen.\r\n\r\nVia a specially crafted malicious third-party website hosted by an attacker, it is possible for this to be escalated to an RCE vulnerability with conditions outside of the attackers control. This requires successful social engineering of and explicit interaction by the target victim.\r\n\r\nThis issue affects all versions of WordPress. Version 7.0.3 has been released, containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.\r\n\r\nDiscovered and responsibly disclosed by [the team at pwn.ai](https://pwn.ai/).",
@@ -16910,6 +17591,731 @@
           "https://docs.github.com/en/enterprise-server@3.18/admin/release-notes#3.18.7",
           "https://docs.github.com/en/enterprise-server@3.19/admin/release-notes#3.19.4",
           "https://www.wiz.io/blog/github-rce-vulnerability-cve-2026-3854"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149937",
+      "title": "TPDIN-SC48-20 V3 switch board firmware versions 3.0.8 through 3.1.1 are vulnerable to use of a hard-coded cryp...",
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions 3.0.8 through 3.1.1 are vulnerable to use of a hard-coded cryptographic key, serving HTTPS with the wolfSSL sample certificate and private key that are identical across all units and publicly distributed, which could allow an attacker able to intercept HTTPS traffic to a device to impersonate it and capture submitted credentials.",
+      "severity": {
+        "cvss_score": 6.8,
+        "epss_score": 0.0048,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Tycon Systems",
+          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
+          "versions": "3.0.8 <= 3.1.1"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-321"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Tycon Systems TPDIN-SC48-20",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149937"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
+          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-131529",
+      "title": "Cisco Secure Adaptive Security Appliance Software and Cisco Secure Firewall Threat Defense Software Invalid VPN Username...",
+      "summary": "A vulnerability in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack a pending VPN session of another user.\r\n\r\nThis vulnerability is due to an insufficient string comparison. An attacker could exploit this vulnerability by sending crafted HTTP traffic to an affected device. A successful exploit could allow the attacker to hijack a pending VPN session of another user.",
+      "severity": {
+        "cvss_score": 5.3,
+        "epss_score": 0.014,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+          "versions": "9.16.1, 9.16.1.28, 9.16.2, 9.16.2.3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Threat Defense (FTD) Software",
+          "versions": "7.0.0, 7.0.0.1, 7.0.1, 7.0.1.1"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-187"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-131529",
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-131525",
+      "title": "Cisco Secure Firewall ASA Software and Secure FTD Software Remote Access SSL VPN Authentication Bypass Vulnerability",
+      "summary": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.\r\n\r\nThis vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A successful exploit could allow the attacker to reuse the remote access VPN authentication handle and connect with no authentication.",
+      "severity": {
+        "cvss_score": 7.4,
+        "epss_score": 0.0112,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+          "versions": "9.16.1, 9.16.1.28, 9.16.2, 9.16.2.3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Threat Defense (FTD) Software",
+          "versions": "7.0.0, 7.0.0.1, 7.0.1, 7.0.1.1"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-1259"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-131525",
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-131526",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN Logi...",
+      "summary": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to cancel the in-progress multifactor authentication or password challenge login of another user.\r\n\r\nThis vulnerability is due to predictable fields in the authentication request. An attacker could exploit this vulnerability by starting a malicious remote access SSL VPN login for reconnaissance purposes. A successful exploit could allow the attacker to predict login authentication fields and cancel future login requests, resulting in a denial of service (DoS) condition for the targeted user.",
+      "severity": {
+        "cvss_score": 6.8,
+        "epss_score": 0.0094,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+          "versions": "9.16.1, 9.16.1.28, 9.16.2, 9.16.2.3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Threat Defense (FTD) Software",
+          "versions": "7.0.0, 7.0.0.1, 7.0.1, 7.0.1.1"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-1294"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-131526",
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-131527",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote SSL VPN Login Highj...",
+      "summary": "A vulnerability in the remote access SSL VPN login process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to hijack an in-progress login attempt by another user and successfully connect with no password.\r\n\r\nThis vulnerability is due to incorrect generation and validation of the login request. An attacker could exploit this vulnerability by generating a login request that refers to a previously staged remote access SSL VPN authentication handle. A successful exploit could allow the attacker to hijack the connection of another user without authentication.",
+      "severity": {
+        "cvss_score": 6.8,
+        "epss_score": 0.0092,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+          "versions": "9.16.1, 9.16.1.28, 9.16.2, 9.16.2.3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Firewall Threat Defense (FTD) Software",
+          "versions": "7.0.0, 7.0.0.1, 7.0.1, 7.0.1.1"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-1294"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-131527",
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145930",
+      "title": "Linux Kernel kTLS Page-Cache Overwrite Local Privilege Escalation (Dirty Wrap)",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.",
+      "severity": {
+        "cvss_score": 7.8,
+        "epss_score": 0.0061,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Linux",
+          "product": "Linux",
+          "versions": "d829e9c4112b52f4f00195900fd4c685f61365ab < 6d1faf94e3126a07d23a9de37452ec41a5944988, d829e9c4112b52f4f00195900fd4c685f61365ab < 755292ce52d3f58ca2b120a6ced0b5148aeeb3d2, d829e9c4112b52f4f00195900fd4c685f61365ab < 97ae4cfa3f287c2e5ed151a3e3de77f79bab975d, d829e9c4112b52f4f00195900fd4c685f61365ab < 77c9d3270972304ee0b961fd1f83a99b53999b2c"
+        },
+        {
+          "vendor": "Linux",
+          "product": "Linux",
+          "versions": "4.20"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "watchlist",
+        "linux-kernel",
+        "lpe",
+        "CWE-787"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
+        ],
+        "pocs": [
+          "https://agus.red/DirtyWrap#fix"
+        ],
+        "writeups": [
+          "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988",
+          "https://git.kernel.org/stable/c/755292ce52d3f58ca2b120a6ced0b5148aeeb3d2",
+          "https://git.kernel.org/stable/c/97ae4cfa3f287c2e5ed151a3e3de77f79bab975d",
+          "https://git.kernel.org/stable/c/77c9d3270972304ee0b961fd1f83a99b53999b2c",
+          "https://git.kernel.org/stable/c/8e14e50420794e31475a25531b0fd63a87fabf3e",
+          "https://git.kernel.org/stable/c/80a141905909ae1f46938180e7fb8c7291363c9a",
+          "http://www.openwall.com/lists/oss-security/2026/12/16/3",
+          "http://www.openwall.com/lists/oss-security/2026/12/16/7",
+          "http://www.openwall.com/lists/oss-security/2026/12/16/17",
+          "http://www.openwall.com/lists/oss-security/2026/12/17/2",
+          "http://www.openwall.com/lists/oss-security/2026/12/17/3"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93632",
+      "title": "Zimbra Collaboration Suite Authenticated Server-Side Request Forgery via Data Source Test Request",
+      "summary": "An authenticated server-side request forgery vulnerability in the data-source testing functionality of Zimbra Collaboration Suite (ZCS) allows an ordinary user with account options enabled to probe otherwise unreachable services. TestDataSourceRequest accepts attacker-selected hosts and ports without restricting internal destinations. The CalDAV client also follows attacker-controlled absolute principal URLs and HTTP redirects without validating the new destination, exposing connection and HTTP-status information about loopback and private-network services. No victim interaction is required. ZCS 10.1.16 and 10.1.20 are affected.",
+      "severity": {
+        "cvss_score": 5.0,
+        "epss_score": 0.0041,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-10",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "10.1.16 <= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-918"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "published": "2026-12-10"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93632"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135312",
+      "title": "Windows Narrator Elevation of Privilege Vulnerability",
+      "summary": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
+      "severity": {
+        "cvss_score": 6.8,
+        "epss_score": 0.0083,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-08",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 Version 24H2",
+          "versions": "10.0.26100.0 < 10.0.26100.10248"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 Version 25H2",
+          "versions": "10.0.26200.0 < 10.0.26200.10248"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 version 26H1",
+          "versions": "10.0.28000.0 < 10.0.28000.3779"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows 11 Version 26H2",
+          "versions": "10.0.26300.0 < 10.0.26300.10248"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows Server 2025",
+          "versions": "10.0.26100.0 < 10.0.26100.34029"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Windows Server 2025 (Server Core installation)",
+          "versions": "10.0.26100.0 < 10.0.26100.34029"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-288"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Patch Tuesday - December 2026",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+          "published": "2026-12-08"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-135312",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93644",
+      "title": "Zimbra Collaboration Suite OnlyOffice Integration Server-Side Request Forgery via DownloadAs Source URL",
+      "summary": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows a holder of an editor token to retrieve information from HTTP services reachable by the document server. The downloadas handler accepts an unsigned, attacker-selected source URL for the savefromorigin operation, and the bundled request policy permits private, loopback and metadata destinations. An ordinary mailbox user can obtain a token from an accessible document; an unauthenticated attacker can obtain one from an existing supported public Briefcase document. The attacker can retrieve convertible response content through the public printfile handler without victim interaction. The request is an HTTP GET and does not provide arbitrary request headers or a request body. Depending on the reachable services, the disclosed content can include internal service information or credentials exposed by an unauthenticated endpoint. ZCS 10.1.16 through 10.1.21 are affected.",
+      "severity": {
+        "cvss_score": 5.3,
+        "epss_score": 0.0049,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-03",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "10.1.16 <= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-918",
+        "CWE-863"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "published": "2026-12-10"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93644"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
+          "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93645",
+      "title": "A local privilege escalation vulnerability in the statistics-monitoring components of Zimbra Collaboration Sui...",
+      "summary": "A local privilege escalation vulnerability in the statistics-monitoring components of Zimbra Collaboration Suite (ZCS) allows the Unix zimbra account to execute arbitrary commands as root. The installed passwordless sudo policy permits unrestricted arguments to zmstat-fd. Its log-rotation code inserts an attacker-selected pathname into a shell command without escaping shell metacharacters. An unprivileged stop operation can also remove the existing monitor's PID file after misinterpreting a permission failure, allowing the vulnerable root invocation while the installed monitor continues running. Exploitation requires local command execution as zimbra and no interaction by another user. ZCS 10.1.0 through 10.1.21 are affected.",
+      "severity": {
+        "cvss_score": 7.8,
+        "epss_score": 0.0031,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-12-03",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite (ZCS)",
+          "versions": "10.1.0 <= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-78"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93645"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
+          "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-50056",
+      "title": "A local privilege escalation vulnerability in the zmmailboxdmgr launcher of Zimbra Collaboration Suite (ZCS) a...",
+      "summary": "A local privilege escalation vulnerability in the zmmailboxdmgr launcher of Zimbra Collaboration Suite (ZCS) allows the Unix zimbra account to execute arbitrary commands as root. The passwordless sudo interface accepts JVM arguments that are not adequately restricted. An attacker can postpone Jetty's privilege drop, register an OnOutOfMemoryError command and force heap exhaustion during startup, causing the command to execute while the JVM still runs as root. Exploitation requires local command execution as zimbra on a mailbox server and interrupts mailboxd during the malicious restart. ZCS 10.1.16 and 10.1.21 are affected.",
+      "severity": {
+        "cvss_score": 7.8,
+        "epss_score": 0.0052,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-10-23",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite",
+          "versions": "<= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-88"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-50056",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-50057",
+      "title": "A local privilege escalation vulnerability in the Zimbra Collaboration Suite (ZCS) MTA package allows the Unix...",
+      "summary": "A local privilege escalation vulnerability in the Zimbra Collaboration Suite (ZCS) MTA package allows the Unix zimbra account to execute arbitrary commands as root. The installed sudo policy permits passwordless root execution of Postfix administration commands without restricting their arguments. An attacker can select a zimbra-controlled daemon_directory in the Postfix configuration and invoke postfix set-permissions, causing Postfix to execute the attacker's post-install program as root. The Postfix configuration directory is also writable by zimbra, so restricting postconf alone does not remove the execution path. Exploitation requires local command execution as zimbra on an MTA node. ZCS 10.1.16 and 10.1.21 are affected.",
+      "severity": {
+        "cvss_score": 7.8,
+        "epss_score": 0.0043,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-10-23",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite",
+          "versions": "<= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-732"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-50057",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93640",
+      "title": "A local privilege escalation vulnerability in the optional dnscache package of Zimbra Collaboration Suite (ZCS...",
+      "summary": "A local privilege escalation vulnerability in the optional dnscache package of Zimbra Collaboration Suite (ZCS) allows the Unix zimbra account to access files with root privileges. The passwordless sudo policy permits arbitrary arguments to zmunbound, whose wrapper forwards them to Unbound without restricting the configuration path. An attacker can supply a configuration that retains root privileges and disables the chroot. Include directives expose root-readable file contents through parser errors, while an attacker-selected logfile path creates a root-owned file or appends Unbound log records to an existing file. This can disclose password hashes and private keys and corrupt privileged configuration files, preventing affected services from starting with the modified configuration. The affected configuration is present in ZCS 10.1.16 and 10.1.21 dnscache packages.",
+      "severity": {
+        "cvss_score": 7.8,
+        "epss_score": 0.0017,
+        "is_kev": false,
+        "priority_tier": "medium"
+      },
+      "dates": {
+        "published": "2026-10-23",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:20:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Zimbra Collaboration Suite",
+          "versions": "<= 10.1.21"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-732"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-93640",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-73571",
+      "title": "An authorization bypass vulnerability exists in Zimbra Collaboration (ZCS) before 10.1.17 due to improper auth...",
+      "summary": "An authorization bypass vulnerability exists in Zimbra Collaboration (ZCS) before 10.1.17 due to improper authorization validation in delegated email sending functionality. An authenticated attacker can send specially crafted SOAP requests to impersonate another user and send emails without possessing the required delegation or send-as permissions. This occurs in the SaveDraftRequest SOAP handler.",
+      "severity": {
+        "cvss_score": 3.1,
+        "epss_score": 0.0088,
+        "is_kev": false,
+        "priority_tier": "low"
+      },
+      "dates": {
+        "published": "2026-08-13",
+        "kev_added": null,
+        "last_updated": "2026-12-21T14:19:06Z"
+      },
+      "affected": [
+        {
+          "vendor": "Zimbra",
+          "product": "Collaboration",
+          "versions": "< 10.1.17"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-863"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+          "published": "2026-12-02"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-73571",
+          "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+          "https://wiki.zimbra.com/wiki/Security_Center"
         ]
       }
     }

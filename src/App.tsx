@@ -18,9 +18,17 @@ import {
   isFeedFresh,
 } from './utils/format';
 import { getTagDescription, type TagFacet } from './utils/tags';
+import {
+  fetchLiveCveRecord,
+  loadWatchlistState,
+  normalizeCveId,
+  saveWatchlistState,
+  type StoredWatchlistState,
+} from './utils/watchlist';
 
 const INITIAL_FILTERS: FilterState = {
   kevOnly: false,
+  watchlistOnly: false,
   critical: false,
   high: false,
   highEpss: false,
@@ -80,7 +88,14 @@ export default function App() {
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [sortField, setSortField] = useState<SortField>('cve_id');
   const [sortDirection, setSortDirection] = useState<SortDirection>('desc');
-  const [selectedVuln, setSelectedVuln] = useState<Vulnerability | null>(null);
+  const [selectedCveId, setSelectedCveId] = useState<string | null>(null);
+  const [watchlistState, setWatchlistState] = useState<StoredWatchlistState>(() =>
+    loadWatchlistState()
+  );
+
+  useEffect(() => {
+    saveWatchlistState(watchlistState);
+  }, [watchlistState]);
 
   const loadFeed = useCallback(async () => {
     setLoading(true);
@@ -114,26 +129,159 @@ export default function App() {
     void loadFeed();
   }, [loadFeed]);
 
+  const staticWatchlistIds = useMemo(() => {
+    const set = new Set<string>();
+    for (const v of vulnerabilities) {
+      if (v.tags.includes('watchlist')) {
+        set.add(v.cve_id);
+      }
+    }
+    return set;
+  }, [vulnerabilities]);
+
+  const watchedIds = useMemo(() => {
+    const dismissed = new Set(watchlistState.dismissed);
+    const set = new Set<string>();
+    for (const cid of staticWatchlistIds) {
+      if (!dismissed.has(cid)) set.add(cid);
+    }
+    for (const cid of watchlistState.ids) {
+      set.add(cid);
+    }
+    return set;
+  }, [staticWatchlistIds, watchlistState.dismissed, watchlistState.ids]);
+
+  const allVulnerabilities = useMemo(() => {
+    const staticIds = new Set<string>();
+    const merged: Vulnerability[] = vulnerabilities.map((v) => {
+      staticIds.add(v.cve_id);
+      const isWatched = watchedIds.has(v.cve_id);
+      const hasTag = v.tags.includes('watchlist');
+      if (isWatched && !hasTag) {
+        return { ...v, tags: ['watchlist', ...v.tags] };
+      }
+      if (!isWatched && hasTag) {
+        return { ...v, tags: v.tags.filter((t) => t !== 'watchlist') };
+      }
+      return v;
+    });
+
+    for (const cid of watchedIds) {
+      if (staticIds.has(cid)) continue;
+      const custom = watchlistState.customRecords[cid];
+      if (custom) {
+        const tags = custom.tags.includes('watchlist')
+          ? custom.tags
+          : ['watchlist', ...custom.tags];
+        merged.push({ ...custom, tags });
+      }
+    }
+    return merged;
+  }, [vulnerabilities, watchedIds, watchlistState.customRecords]);
+
+  const selectedVuln = useMemo(
+    () =>
+      selectedCveId
+        ? allVulnerabilities.find((v) => v.cve_id === selectedCveId) ?? null
+        : null,
+    [allVulnerabilities, selectedCveId]
+  );
+
+  const watchedVulnerabilities = useMemo(() => {
+    return allVulnerabilities
+      .filter((v) => watchedIds.has(v.cve_id))
+      .sort((a, b) => -compareCveIds(a.cve_id, b.cve_id));
+  }, [allVulnerabilities, watchedIds]);
+
+  const handleToggleWatchlist = useCallback(
+    (rawId: string) => {
+      const cid = rawId.trim().toUpperCase();
+      setWatchlistState((prev) => {
+        const isStatic = staticWatchlistIds.has(cid);
+        const currentlyWatched =
+          prev.ids.includes(cid) || (isStatic && !prev.dismissed.includes(cid));
+
+        if (currentlyWatched) {
+          return {
+            ...prev,
+            ids: prev.ids.filter((id) => id !== cid),
+            dismissed: isStatic
+              ? Array.from(new Set([...prev.dismissed, cid]))
+              : prev.dismissed,
+          };
+        }
+
+        return {
+          ...prev,
+          ids: Array.from(new Set([...prev.ids, cid])),
+          dismissed: prev.dismissed.filter((id) => id !== cid),
+        };
+      });
+    },
+    [staticWatchlistIds]
+  );
+
+  const handleAddWatchlistCve = useCallback(
+    async (rawInput: string): Promise<{ ok: boolean; message: string }> => {
+      const cid = normalizeCveId(rawInput);
+      if (!cid) {
+        return { ok: false, message: 'Enter a valid CVE ID (e.g. CVE-2026-145930).' };
+      }
+
+      if (watchedIds.has(cid)) {
+        return { ok: true, message: `${cid} is already on your watchlist.` };
+      }
+
+      const inStatic = vulnerabilities.some((v) => v.cve_id === cid);
+      const inCustom = Boolean(watchlistState.customRecords[cid]);
+
+      if (inStatic || inCustom) {
+        setWatchlistState((prev) => ({
+          ...prev,
+          ids: Array.from(new Set([...prev.ids, cid])),
+          dismissed: prev.dismissed.filter((id) => id !== cid),
+        }));
+        return { ok: true, message: `Added ${cid} to your watchlist.` };
+      }
+
+      try {
+        const record = await fetchLiveCveRecord(cid);
+        setWatchlistState((prev) => ({
+          ids: Array.from(new Set([...prev.ids, cid])),
+          dismissed: prev.dismissed.filter((id) => id !== cid),
+          customRecords: { ...prev.customRecords, [cid]: record },
+        }));
+        return { ok: true, message: `Fetched ${cid} from CVE.org and added to watchlist.` };
+      } catch (err) {
+        return {
+          ok: false,
+          message: err instanceof Error ? err.message : `Could not fetch ${cid}.`,
+        };
+      }
+    },
+    [vulnerabilities, watchedIds, watchlistState.customRecords]
+  );
+
   const stats = useMemo(() => {
     let kevCount = 0;
     let criticalCount = 0;
     let highCount = 0;
-    for (const v of vulnerabilities) {
+    for (const v of allVulnerabilities) {
       if (v.severity.is_kev) kevCount += 1;
       if (v.severity.priority_tier === 'critical') criticalCount += 1;
       else if (v.severity.priority_tier === 'high') highCount += 1;
     }
     return {
-      total: vulnerabilities.length,
+      total: allVulnerabilities.length,
       kevCount,
       criticalCount,
       highCount,
     };
-  }, [vulnerabilities]);
+  }, [allVulnerabilities]);
 
   const availableTags = useMemo<TagFacet[]>(() => {
     const counts = new Map<string, number>();
-    for (const v of vulnerabilities) {
+    for (const v of allVulnerabilities) {
       for (const tag of v.tags) {
         counts.set(tag, (counts.get(tag) ?? 0) + 1);
       }
@@ -148,7 +296,7 @@ export default function App() {
         if (b.count !== a.count) return b.count - a.count;
         return a.tag.localeCompare(b.tag);
       });
-  }, [vulnerabilities]);
+  }, [allVulnerabilities]);
 
   const handleToggleFilter = (key: keyof FilterState) => {
     setFilters((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -189,8 +337,9 @@ export default function App() {
   };
 
   const visibleVulnerabilities = useMemo(() => {
-    const filtered = vulnerabilities.filter((vuln) => {
+    const filtered = allVulnerabilities.filter((vuln) => {
       if (filters.kevOnly && !vuln.severity.is_kev) return false;
+      if (filters.watchlistOnly && !watchedIds.has(vuln.cve_id)) return false;
       if (filters.highEpss && (vuln.severity.epss_score ?? -1) < 0.5) return false;
 
       if (filters.critical || filters.high) {
@@ -249,7 +398,7 @@ export default function App() {
           return 0;
       }
     });
-  }, [vulnerabilities, filters, selectedTags, query, sortField, sortDirection]);
+  }, [allVulnerabilities, watchedIds, filters, selectedTags, query, sortField, sortDirection]);
 
   const fresh = isFeedFresh(lastUpdated);
   const updatedMeta = formatUpdatedTimestamp(lastUpdated);
@@ -372,6 +521,10 @@ export default function App() {
           selectedTags={selectedTags}
           onToggleTag={handleToggleTag}
           onClearTags={handleClearTags}
+          watchedVulnerabilities={watchedVulnerabilities}
+          onAddWatchlistCve={handleAddWatchlistCve}
+          onRemoveWatchlistCve={handleToggleWatchlist}
+          onSelectVuln={(v) => setSelectedCveId(v.cve_id)}
           onReset={handleResetFilters}
           filteredCount={visibleVulnerabilities.length}
           totalCount={stats.total}
@@ -406,10 +559,12 @@ export default function App() {
             sortField={sortField}
             sortDirection={sortDirection}
             onSort={handleSort}
-            onSelect={setSelectedVuln}
-            selectedCveId={selectedVuln?.cve_id ?? null}
+            onSelect={(v) => setSelectedCveId(v.cve_id)}
+            selectedCveId={selectedCveId}
             selectedTags={selectedTags}
             onToggleTag={handleToggleTag}
+            watchedIds={watchedIds}
+            onToggleWatchlist={handleToggleWatchlist}
           />
         )}
 
@@ -439,9 +594,11 @@ export default function App() {
 
       <DetailDrawer
         vuln={selectedVuln}
-        onClose={() => setSelectedVuln(null)}
+        onClose={() => setSelectedCveId(null)}
         selectedTags={selectedTags}
         onToggleTag={handleToggleTag}
+        isWatched={selectedVuln ? watchedIds.has(selectedVuln.cve_id) : false}
+        onToggleWatchlist={handleToggleWatchlist}
       />
     </div>
   );

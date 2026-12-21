@@ -46,7 +46,11 @@ export const CWE_LABELS: Record<string, string> = {
 export const TAG_LABELS: Record<string, string> = {
   'cisa-kev': 'In CISA Known Exploited Vulnerabilities',
   'high-epss': 'EPSS exploitation probability ≥ 50%',
+  'research-feed': 'Highlighted by security research & advisory feeds',
+  watchlist: 'Manually pinned in watchlist',
   ransomware: 'Known ransomware campaign use',
+  'linux-kernel': 'Linux kernel vulnerability',
+  lpe: 'Local Privilege Escalation',
   ...CWE_LABELS,
 };
 

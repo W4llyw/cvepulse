@@ -75,6 +75,7 @@ export type SortDirection = 'asc' | 'desc';
 
 export interface FilterState {
   kevOnly: boolean;
+  watchlistOnly: boolean;
   critical: boolean;
   high: boolean;
   highEpss: boolean;
