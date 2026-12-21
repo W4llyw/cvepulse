@@ -12,6 +12,7 @@ import type {
   Vulnerability,
 } from './types';
 import {
+  compareCveIds,
   formatUpdatedTimestamp,
   getPrimaryVendorProduct,
   isFeedFresh,
@@ -77,7 +78,7 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
-  const [sortField, setSortField] = useState<SortField>('default');
+  const [sortField, setSortField] = useState<SortField>('cve_id');
   const [sortDirection, setSortDirection] = useState<SortDirection>('desc');
   const [selectedVuln, setSelectedVuln] = useState<Vulnerability | null>(null);
 
@@ -167,7 +168,7 @@ export default function App() {
     setQuery('');
     setFilters(INITIAL_FILTERS);
     setSelectedTags([]);
-    setSortField('default');
+    setSortField('cve_id');
     setSortDirection('desc');
   };
 
@@ -177,9 +178,13 @@ export default function App() {
       return;
     }
     setSortField(field);
-    // Numeric/date/status fields default to descending; text defaults to ascending
+    // Numeric/date/status/CVE ID fields default to descending; text defaults to ascending
     const defaultDesc =
-      field === 'cvss' || field === 'epss' || field === 'kev' || field === 'published';
+      field === 'cve_id' ||
+      field === 'cvss' ||
+      field === 'epss' ||
+      field === 'kev' ||
+      field === 'published';
     setSortDirection(defaultDesc ? 'desc' : 'asc');
   };
 
@@ -212,7 +217,7 @@ export default function App() {
     return [...filtered].sort((a, b) => {
       switch (sortField) {
         case 'cve_id':
-          return a.cve_id.localeCompare(b.cve_id) * dir;
+          return compareCveIds(a.cve_id, b.cve_id) * dir;
         case 'title':
           return a.title.localeCompare(b.title) * dir;
         case 'vendor': {

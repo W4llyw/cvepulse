@@ -66,6 +66,19 @@ export function formatDate(value: string | null): string {
   return value;
 }
 
+const CVE_ID_PARTS_RE = /^CVE-(\d{4})-(\d+)$/i;
+
+export function compareCveIds(a: string, b: string): number {
+  const matchA = CVE_ID_PARTS_RE.exec(a.trim());
+  const matchB = CVE_ID_PARTS_RE.exec(b.trim());
+  if (matchA && matchB) {
+    const yearDiff = Number(matchA[1]) - Number(matchB[1]);
+    if (yearDiff !== 0) return yearDiff;
+    return Number(matchA[2]) - Number(matchB[2]);
+  }
+  return a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
+}
+
 export function formatUpdatedTimestamp(iso: string | null): {
   primary: string;
   relative: string;

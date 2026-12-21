@@ -53,4 +53,5 @@ npm run preview
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
 4. *(Optional)* In your GitHub repository settings (**Settings → Secrets and variables → Actions**), add `NVD_API_KEY` to enable NVD API enrichment during scheduled refreshes.
-5. Enable GitHub Actions write permissions if needed (**Settings → Actions → General → Workflow permissions → Read and write permissions**). Every commit to `public/data/` will automatically trigger a fresh Cloudflare Pages deployment.
+5. Enable GitHub Actions write permissions if needed (**Settings → Actions → General → Workflow permissions → Read and write permissions**).
+6. In Cloudflare Dashboard (**Workers & Pages → cvepulse → Settings → Builds → Deploy hooks**), create a Deploy Hook for branch `main` and save its URL as a GitHub Actions secret named `CF_DEPLOY_HOOK_URL`. Because GitHub Actions pushes using `GITHUB_TOKEN` do not trigger Cloudflare Pages automatically, the workflow calls this hook whenever new data is committed.
