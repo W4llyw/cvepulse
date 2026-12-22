@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:32:29Z",
+  "generated_at": "2026-12-22T23:00:46Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -10,6 +10,67 @@
     "NVD API 2.0"
   ],
   "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0158,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": "2026-12-22",
+        "last_updated": "2026-12-22T23:00:37Z"
+      },
+      "affected": [
+        {
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "versions": "< Yokohama Patch 13 Hot Fix 5a, < Zurich Patch 10 Hot Fix 4b, < Zurich Patch 12, < Zurich Patch 12a"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-470",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+          "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+          "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        ]
+      }
+    },
     {
       "cve_id": "CVE-2026-146888",
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -12961,149 +13022,58 @@
       }
     },
     {
-      "cve_id": "CVE-2026-50751",
-      "title": "Check Point Security Gateway Improper Authentication Vulnerability",
-      "summary": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.",
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
       "severity": {
-        "cvss_score": 9.3,
-        "epss_score": 0.8535,
+        "cvss_score": 7.0,
+        "epss_score": 0.0036,
         "is_kev": true,
-        "priority_tier": "critical"
+        "priority_tier": "high"
       },
       "dates": {
-        "published": "2026-06-08",
-        "kev_added": "2026-06-08",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "published": "2026-12-21",
+        "kev_added": "2026-12-22",
+        "last_updated": "2026-12-22T23:00:37Z"
       },
       "affected": [
         {
-          "vendor": "Check Point",
-          "product": "Security Gateway",
+          "vendor": "Apple",
+          "product": "iOS and iPadOS",
           "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": ">= r80.40, < r81.20"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r81.20"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r82"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r82.10"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": ">= r80.20.00, < r81.10.17"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": "r81.10.17"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": ">= r80.20.00, < r82.00.10"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": "r82.00.10"
         }
       ],
       "tags": [
         "cisa-kev",
-        "ransomware",
-        "CWE-287",
-        "high-epss"
+        "CWE-89",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)",
-          "source": "watchTowr Labs",
-          "url": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
-          "published": "2026-06-12"
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "published": "2026-12-22"
         }
       ],
       "references": {
         "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-50751",
-          "https://support.checkpoint.com/results/sk/sk185033",
-          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/"
+          "https://support.apple.com/en-us/150281",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+          "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50751"
-        ],
+        "pocs": [],
         "writeups": [
-          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
-          "https://support.checkpoint.com/results/sk/sk185033?_gl=1*1wqeqhc*_gcl_au*MTI1MzE5MjI2LjE3ODA5MzQ1NTM",
-          "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-28318",
-      "title": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
-      "summary": "SolarWinds Serv-U contains an uncontrolled resource consumption vulnerability that allows specially crafted POST requests using the Content-Encoding: deflate header to crash the Serv-U service without authentication.",
-      "severity": {
-        "cvss_score": 7.5,
-        "epss_score": 0.8727,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-04",
-        "kev_added": "2026-06-05",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "SolarWinds",
-          "product": "Serv-U",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Solarwinds",
-          "product": "Serv-U",
-          "versions": "< 15.5.4"
-        },
-        {
-          "vendor": "Solarwinds",
-          "product": "Serv-U",
-          "versions": "15.5.4"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-400",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.solarwinds.com/trust-center/security-advisories/cve-2026-28318",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-28318",
-          "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28318"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-28318"
-        ],
-        "writeups": [
-          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm#link7",
-          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm"
+          "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
         ]
       }
     },

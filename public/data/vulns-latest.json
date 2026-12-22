@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:32:29Z",
-  "count": 298,
+  "generated_at": "2026-12-22T23:00:46Z",
+  "count": 293,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -10,6 +10,67 @@
     "NVD API 2.0"
   ],
   "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0158,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": "2026-12-22",
+        "last_updated": "2026-12-22T23:00:37Z"
+      },
+      "affected": [
+        {
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "versions": "< Yokohama Patch 13 Hot Fix 5a, < Zurich Patch 10 Hot Fix 4b, < Zurich Patch 12, < Zurich Patch 12a"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-470",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+          "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+          "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        ]
+      }
+    },
     {
       "cve_id": "CVE-2026-146888",
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -12961,153 +13022,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-50751",
-      "title": "Check Point Security Gateway Improper Authentication Vulnerability",
-      "summary": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.",
-      "severity": {
-        "cvss_score": 9.3,
-        "epss_score": 0.8535,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-08",
-        "kev_added": "2026-06-08",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Check Point",
-          "product": "Security Gateway",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": ">= r80.40, < r81.20"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r81.20"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r82"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Os",
-          "versions": "r82.10"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": ">= r80.20.00, < r81.10.17"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": "r81.10.17"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": ">= r80.20.00, < r82.00.10"
-        },
-        {
-          "vendor": "Checkpoint",
-          "product": "Gaia Embedded",
-          "versions": "r82.00.10"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "ransomware",
-        "CWE-287",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)",
-          "source": "watchTowr Labs",
-          "url": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
-          "published": "2026-06-12"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-50751",
-          "https://support.checkpoint.com/results/sk/sk185033",
-          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50751"
-        ],
-        "writeups": [
-          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
-          "https://support.checkpoint.com/results/sk/sk185033?_gl=1*1wqeqhc*_gcl_au*MTI1MzE5MjI2LjE3ODA5MzQ1NTM",
-          "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-28318",
-      "title": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
-      "summary": "SolarWinds Serv-U contains an uncontrolled resource consumption vulnerability that allows specially crafted POST requests using the Content-Encoding: deflate header to crash the Serv-U service without authentication.",
-      "severity": {
-        "cvss_score": 7.5,
-        "epss_score": 0.8727,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-04",
-        "kev_added": "2026-06-05",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "SolarWinds",
-          "product": "Serv-U",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Solarwinds",
-          "product": "Serv-U",
-          "versions": "< 15.5.4"
-        },
-        {
-          "vendor": "Solarwinds",
-          "product": "Serv-U",
-          "versions": "15.5.4"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-400",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.solarwinds.com/trust-center/security-advisories/cve-2026-28318",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-28318",
-          "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28318"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-28318"
-        ],
-        "writeups": [
-          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm#link7",
-          "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_15-5-4-hotfix-1_release_notes.htm"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-98432",
       "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an...",
       "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an RCU grace period\n\ntcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the\nchild socket (newinet->inet_opt) without copying it.\n\nAnother cpu can concurrently process a retransmitted SYN for the same\nrequest socket, and send a SYNACK from tcp_check_req().\ntcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt\nunder rcu_read_lock() only, and ip_build_and_send_pkt() and\nip_options_build() then read opt->optlen twice.\n\nNote that the SYNACK timer itself is not an issue: it holds a\nreference on its request socket, and inet_csk_reqsk_queue_drop()\ncalls timer_delete_sync() before the child can be freed.\n\nSince commit 079096f103fa (\"tcp/dccp: install syn_recv requests\ninto ehash table\"), request sockets are processed without holding\nthe listener lock, so nothing prevents the child socket from being\nfreed while the SYNACK is still being built. TCP child sockets do\nnot have SOCK_RCU_FREE, and inet_sock_destruct() frees inet_opt\nwith a plain kfree(), leading to a use-after-free in\nip_options_build().\n\nA similar issue exists with request socket migration\n(net.ipv4.tcp_migrate_req=1, or a BPF_SK_REUSEPORT_SELECT_OR_MIGRATE\nprogram). reqsk_timer_handler() clones the request socket with\ninet_reqsk_clone(), so that the old request socket and its clone\nshare the same ireq_opt, then reqsk_migrate_reset() clears the\npointer in the old one. Another cpu holding a reference on the old\nrequest socket can still be using these options (sending a SYNACK,\nor creating a child in tcp_v4_syn_recv_sock()) when the clone is\nfreed, and tcp_v4_reqsk_destructor() also uses a plain kfree().\n\nReaders already use RCU, and other paths replacing inet_opt\n(do_ip_setsockopt(), cipso_v4_sock_setattr()...) already use\nkfree_rcu(). Use kfree_rcu() in inet_sock_destruct() and\ntcp_v4_reqsk_destructor() as well.\n\nIPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()\nduplicates the options. tcp_v6_reqsk_destructor() has the same\nmigration issue with ipv6_opt, which is only set by CALIPSO. This\nwill be addressed in a separate patch.",
@@ -13259,6 +13173,99 @@
         "pocs": [],
         "writeups": [
           "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3137947"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-50751",
+      "title": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that coul...",
+      "summary": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.8535,
+        "is_kev": false,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-06-08",
+        "kev_added": null,
+        "last_updated": "2026-12-22T23:00:37Z"
+      },
+      "affected": [
+        {
+          "vendor": "Check Point",
+          "product": "Security Gateway",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": ">= r80.40, < r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r81.20"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r82"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Os",
+          "versions": "r82.10"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": ">= r80.20.00, < r81.10.17"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": "r81.10.17"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": ">= r80.20.00, < r82.00.10"
+        },
+        {
+          "vendor": "Checkpoint",
+          "product": "Gaia Embedded",
+          "versions": "r82.00.10"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "ransomware",
+        "CWE-287"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)",
+          "source": "watchTowr Labs",
+          "url": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
+          "published": "2026-06-12"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-50751",
+          "https://support.checkpoint.com/results/sk/sk185033",
+          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50751"
+        ],
+        "writeups": [
+          "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
+          "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+          "https://support.checkpoint.com/results/sk/sk185033?_gl=1*1wqeqhc*_gcl_au*MTI1MzE5MjI2LjE3ODA5MzQ1NTM"
         ]
       }
     },
@@ -13864,6 +13871,62 @@
           "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-35616"
         ],
         "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "severity": {
+        "cvss_score": 7.0,
+        "epss_score": 0.0036,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-21",
+        "kev_added": "2026-12-22",
+        "last_updated": "2026-12-22T23:00:37Z"
+      },
+      "affected": [
+        {
+          "vendor": "Apple",
+          "product": "iOS and iPadOS",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-89",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "published": "2026-12-22"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://support.apple.com/en-us/150281",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+          "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+        ]
       }
     },
     {
@@ -20059,50 +20122,86 @@
       }
     },
     {
-      "cve_id": "CVE-2026-149936",
-      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper authentication, acce...",
-      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper authentication, accepting an empty SNMP community string with write access when a write-community slot is left unset, which could allow an unauthenticated attacker with network access to the SNMP service to perform write operations, including control of port power. Configuring the non-empty community strings does not resolve the issue, and SNMP cannot be disabled in affected versions.",
+      "cve_id": "CVE-2026-113805",
+      "title": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nex...",
+      "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.",
       "severity": {
-        "cvss_score": 9.1,
-        "epss_score": 0.0099,
+        "cvss_score": 9.3,
+        "epss_score": null,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
-        "published": "2026-12-18",
+        "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-21T14:20:06Z"
+        "last_updated": "2026-12-22T23:00:37Z"
       },
-      "affected": [
-        {
-          "vendor": "Tycon Systems",
-          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
-          "versions": "< 3.2.0"
-        }
-      ],
+      "affected": [],
       "tags": [
         "research-feed",
-        "CWE-306"
+        "CWE-502"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "Tycon Systems TPDIN-SC48-20",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "published": "2026-12-17"
+          "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+          "published": "2026-12-22"
         }
       ],
       "references": {
         "advisories": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-149936"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-113805"
         ],
-        "pocs": [],
+        "pocs": [
+          "https://github.com/jcarpenter-r7/ScanWorkX-PoCs/blob/387329d039fe7f12ff821bd3350da24308ca0a0e/deserialization.py"
+        ],
         "writeups": [
-          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
-          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113806",
+      "title": "Improper restriction of the destination file path in the DropLabel handler (NetworkListener.Listener.DropLabel...",
+      "summary": "Improper restriction of the destination file path in the DropLabel handler (NetworkListener.Listener.DropLabelFile) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to create or overwrite arbitrary text files at any location writable by the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 specifying the path in the DropLabel element and the file contents in the Contents element. The written content is text only, not byte-exact binary.",
+      "severity": {
+        "cvss_score": 8.7,
+        "epss_score": null,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-22",
+        "kev_added": null,
+        "last_updated": "2026-12-22T23:00:37Z"
+      },
+      "affected": [],
+      "tags": [
+        "research-feed",
+        "CWE-73"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+          "published": "2026-12-22"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-113806"
+        ],
+        "pocs": [
+          "https://github.com/jcarpenter-r7/ScanWorkX-PoCs/blob/387329d039fe7f12ff821bd3350da24308ca0a0e/file_write.py"
+        ],
+        "writeups": [
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
         ]
       }
     },
@@ -20345,52 +20444,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform",
-      "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-      "severity": {
-        "cvss_score": 9.3,
-        "epss_score": 0.0158,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-17",
-        "kev_added": null,
-        "last_updated": "2026-12-21T14:20:06Z"
-      },
-      "affected": [
-        {
-          "vendor": "ServiceNow",
-          "product": "ServiceNow AI Platform",
-          "versions": "< Yokohama Patch 13 Hot Fix 5a, < Zurich Patch 10 Hot Fix 4b, < Zurich Patch 12, < Zurich Patch 12a"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-470"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "published": "2026-12-18"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-149556",
       "title": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA devic...",
       "summary": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
@@ -20453,53 +20506,6 @@
         "pocs": [],
         "writeups": [
           "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-93646",
-      "title": "An authorization vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows an edi...",
-      "summary": "An authorization vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows an editor-session JSON Web Token to authorize an arbitrary DocBuilder script. The service accepts the editor token under a shared signing key without checking that it grants access to DocBuilder. An ordinary mailbox user can obtain such a token from an accessible document, and an unauthenticated attacker can obtain one from an existing supported public Briefcase document. The exposed native file APIs permit access to files available to the Unix zimbra account and, on the affected bundled converter layout, arbitrary command execution as that account without victim interaction. ZCS 10.1.16 through 10.1.20 are affected. ZCS 10.1.21 blocks the demonstrated public DocBuilder route and hardens the converter directory, but does not change the underlying token-authorization logic.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0215,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-03",
-        "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Zimbra",
-          "product": "Zimbra Collaboration Suite (ZCS)",
-          "versions": "10.1.16 <= 10.1.20"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-863"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
-          "source": "Rapid7",
-          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "published": "2026-12-10"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-93646"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
-          "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
         ]
       }
     },
@@ -21239,90 +21245,44 @@
       }
     },
     {
-      "cve_id": "CVE-2026-145459",
-      "title": "The issue was addressed by restricting folders where SQLite databases are processed during backup",
-      "summary": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+      "cve_id": "CVE-2026-113807",
+      "title": "Improper limitation of a pathname in the GetIconFiles handler (NetworkListener.Listener.GetIconFiles) in Nextw...",
+      "summary": "Improper limitation of a pathname in the GetIconFiles handler (NetworkListener.Listener.GetIconFiles) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to list the file names in any directory readable by the ScanWorkX service account, and to determine whether a given directory exists, via a crafted length-prefixed XML request to TCP port 20001 specifying the target directory in the GetIconFiles element. Only top-level file names are returned, with no subdirectories, recursion or file contents.",
       "severity": {
-        "cvss_score": 7.0,
-        "epss_score": 0.0036,
+        "cvss_score": 6.9,
+        "epss_score": null,
         "is_kev": false,
         "priority_tier": "medium"
       },
       "dates": {
-        "published": "2026-12-21",
+        "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-22T23:00:37Z"
       },
       "affected": [],
       "tags": [
         "research-feed",
-        "CWE-89"
+        "CWE-22"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+          "source": "Rapid7",
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
           "published": "2026-12-22"
         }
       ],
       "references": {
         "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-          "https://support.apple.com/en-us/150281"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-113807"
         ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-149937",
-      "title": "TPDIN-SC48-20 V3 switch board firmware versions 3.0.8 through 3.1.1 are vulnerable to use of a hard-coded cryp...",
-      "summary": "TPDIN-SC48-20 V3 switch board firmware versions 3.0.8 through 3.1.1 are vulnerable to use of a hard-coded cryptographic key, serving HTTPS with the wolfSSL sample certificate and private key that are identical across all units and publicly distributed, which could allow an attacker able to intercept HTTPS traffic to a device to impersonate it and capture submitted credentials.",
-      "severity": {
-        "cvss_score": 6.8,
-        "epss_score": 0.0048,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-18",
-        "kev_added": null,
-        "last_updated": "2026-12-21T14:20:06Z"
-      },
-      "affected": [
-        {
-          "vendor": "Tycon Systems",
-          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
-          "versions": "3.0.8 <= 3.1.1"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-321"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Tycon Systems TPDIN-SC48-20",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "published": "2026-12-17"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-149937"
+        "pocs": [
+          "https://github.com/jcarpenter-r7/ScanWorkX-PoCs/blob/387329d039fe7f12ff821bd3350da24308ca0a0e/dir_list.py"
         ],
-        "pocs": [],
         "writeups": [
-          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
-          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+          "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
         ]
       }
     },
@@ -21527,236 +21487,6 @@
         "pocs": [],
         "writeups": [
           "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-145930",
-      "title": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning p...",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.",
-      "severity": {
-        "cvss_score": 7.8,
-        "epss_score": 0.0061,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-16",
-        "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Linux",
-          "product": "Linux",
-          "versions": "d829e9c4112b52f4f00195900fd4c685f61365ab < 6d1faf94e3126a07d23a9de37452ec41a5944988, d829e9c4112b52f4f00195900fd4c685f61365ab < 755292ce52d3f58ca2b120a6ced0b5148aeeb3d2, d829e9c4112b52f4f00195900fd4c685f61365ab < 97ae4cfa3f287c2e5ed151a3e3de77f79bab975d, d829e9c4112b52f4f00195900fd4c685f61365ab < 77c9d3270972304ee0b961fd1f83a99b53999b2c"
-        },
-        {
-          "vendor": "Linux",
-          "product": "Linux",
-          "versions": "4.20"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "linux-kernel",
-        "lpe",
-        "CWE-787"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-          "published": "2026-12-16"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
-        ],
-        "pocs": [
-          "https://agus.red/DirtyWrap#fix"
-        ],
-        "writeups": [
-          "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-          "https://git.kernel.org/stable/c/6d1faf94e3126a07d23a9de37452ec41a5944988",
-          "https://git.kernel.org/stable/c/755292ce52d3f58ca2b120a6ced0b5148aeeb3d2",
-          "https://git.kernel.org/stable/c/97ae4cfa3f287c2e5ed151a3e3de77f79bab975d",
-          "https://git.kernel.org/stable/c/77c9d3270972304ee0b961fd1f83a99b53999b2c",
-          "https://git.kernel.org/stable/c/8e14e50420794e31475a25531b0fd63a87fabf3e",
-          "https://git.kernel.org/stable/c/80a141905909ae1f46938180e7fb8c7291363c9a",
-          "http://www.openwall.com/lists/oss-security/2026/12/16/3",
-          "http://www.openwall.com/lists/oss-security/2026/12/16/7",
-          "http://www.openwall.com/lists/oss-security/2026/12/16/17",
-          "http://www.openwall.com/lists/oss-security/2026/12/17/2",
-          "http://www.openwall.com/lists/oss-security/2026/12/17/3"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-93632",
-      "title": "An authenticated server-side request forgery vulnerability in the data-source testing functionality of Zimbra ...",
-      "summary": "An authenticated server-side request forgery vulnerability in the data-source testing functionality of Zimbra Collaboration Suite (ZCS) allows an ordinary user with account options enabled to probe otherwise unreachable services. TestDataSourceRequest accepts attacker-selected hosts and ports without restricting internal destinations. The CalDAV client also follows attacker-controlled absolute principal URLs and HTTP redirects without validating the new destination, exposing connection and HTTP-status information about loopback and private-network services. No victim interaction is required. ZCS 10.1.16 and 10.1.20 are affected.",
-      "severity": {
-        "cvss_score": 5.0,
-        "epss_score": 0.0041,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-10",
-        "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Zimbra",
-          "product": "Zimbra Collaboration Suite (ZCS)",
-          "versions": "10.1.16 <= 10.1.21"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-918"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
-          "source": "Rapid7",
-          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "published": "2026-12-10"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-93632"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-135312",
-      "title": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker t...",
-      "summary": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
-      "severity": {
-        "cvss_score": 6.8,
-        "epss_score": 0.0083,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-08",
-        "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Microsoft",
-          "product": "Windows 11 Version 24H2",
-          "versions": "10.0.26100.0 < 10.0.26100.10248"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Windows 11 Version 25H2",
-          "versions": "10.0.26200.0 < 10.0.26200.10248"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Windows 11 version 26H1",
-          "versions": "10.0.28000.0 < 10.0.28000.3779"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Windows 11 Version 26H2",
-          "versions": "10.0.26300.0 < 10.0.26300.10248"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Windows Server 2025",
-          "versions": "10.0.26100.0 < 10.0.26100.34029"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Windows Server 2025 (Server Core installation)",
-          "versions": "10.0.26100.0 < 10.0.26100.34029"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-288"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Patch Tuesday - December 2026",
-          "source": "Rapid7",
-          "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
-          "published": "2026-12-08"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-135312",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-93644",
-      "title": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) ...",
-      "summary": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows a holder of an editor token to retrieve information from HTTP services reachable by the document server. The downloadas handler accepts an unsigned, attacker-selected source URL for the savefromorigin operation, and the bundled request policy permits private, loopback and metadata destinations. An ordinary mailbox user can obtain a token from an accessible document; an unauthenticated attacker can obtain one from an existing supported public Briefcase document. The attacker can retrieve convertible response content through the public printfile handler without victim interaction. The request is an HTTP GET and does not provide arbitrary request headers or a request body. Depending on the reachable services, the disclosed content can include internal service information or credentials exposed by an unauthenticated endpoint. ZCS 10.1.16 through 10.1.21 are affected.",
-      "severity": {
-        "cvss_score": 5.3,
-        "epss_score": 0.0049,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-03",
-        "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Zimbra",
-          "product": "Zimbra Collaboration Suite (ZCS)",
-          "versions": "10.1.16 <= 10.1.21"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-918",
-        "CWE-863"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
-          "source": "Rapid7",
-          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "published": "2026-12-10"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-93644"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
-          "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
-          "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
         ]
       }
     },
