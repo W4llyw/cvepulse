@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:50:19Z",
+  "generated_at": "2026-12-22T17:32:29Z",
   "count": 298,
   "sources": [
     "CISA KEV",
@@ -16,14 +16,14 @@
       "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
       "severity": {
         "cvss_score": 9.0,
-        "epss_score": 0.0408,
+        "epss_score": 0.0384,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -79,14 +79,14 @@
       "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
       "severity": {
         "cvss_score": 9.9,
-        "epss_score": 0.0209,
+        "epss_score": 0.0245,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -139,14 +139,14 @@
       "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0177,
+        "epss_score": 0.0174,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -189,97 +189,19 @@
       }
     },
     {
-      "cve_id": "CVE-2026-151754",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0278,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-12-16",
-        "kev_added": "2026-12-17",
-        "last_updated": "2026-12-22T02:07:47Z"
-      },
-      "affected": [
-        {
-          "vendor": "Barracuda Networks",
-          "product": "Email Security Gateway (ESG)",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 300 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 400 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 600 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 800 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 900 Firmware",
-          "versions": "< 9.4.0.033"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-78",
-        "CWE-306"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-17"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-          "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "https://trust.barracuda.com/security/cve-2026-151754"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
-        ],
-        "writeups": [
-          "https://trust.barracuda.com/security/cve-2026-151754",
-          "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0059.md"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-133146",
       "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0271,
+        "epss_score": 0.0287,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -362,6 +284,84 @@
           "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
           "https://product-downloads.pingidentity.com/browse/am/all/productId:am",
           "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0278,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": "2026-12-17",
+        "last_updated": "2026-12-22T02:07:47Z"
+      },
+      "affected": [
+        {
+          "vendor": "Barracuda Networks",
+          "product": "Email Security Gateway (ESG)",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 300 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 400 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 600 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 800 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 900 Firmware",
+          "versions": "< 9.4.0.033"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-78",
+        "CWE-306"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+          "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "https://trust.barracuda.com/security/cve-2026-151754"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
+        ],
+        "writeups": [
+          "https://trust.barracuda.com/security/cve-2026-151754",
+          "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0059.md"
         ]
       }
     },
@@ -3265,6 +3265,88 @@
       }
     },
     {
+      "cve_id": "CVE-2026-120705",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "severity": {
+        "cvss_score": 8.6,
+        "epss_score": 0.7181,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-11-30",
+        "kev_added": "2026-11-27",
+        "last_updated": "2026-12-22T17:32:25Z"
+      },
+      "affected": [
+        {
+          "vendor": "OSGeo",
+          "product": "GeoServer",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geoserver",
+          "versions": "< 2.27.7"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geoserver",
+          "versions": ">= 2.28.0, < 2.28.6"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geoserver",
+          "versions": ">= 3.0.0, < 3.0.2"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geotools",
+          "versions": "< 33.7"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geotools",
+          "versions": ">= 34.0, < 34.6"
+        },
+        {
+          "vendor": "Osgeo",
+          "product": "Geotools",
+          "versions": ">= 35.0, < 35.2"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-91",
+        "CWE-611",
+        "CWE-918",
+        "high-epss"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+          "https://github.com/geoserver/geoserver/pull/9928",
+          "https://osgeo-org.atlassian.net/jira/browse/GEOS-12199"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705"
+        ],
+        "writeups": [
+          "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
+          "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
+          "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
+          "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
+          "https://osgeo-org.atlassian.net/jira/browse/GEOT-7938"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-136716",
       "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
       "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
@@ -5981,7 +6063,7 @@
       "dates": {
         "published": "2026-10-13",
         "kev_added": "2026-10-13",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -6023,6 +6105,9 @@
       "articles": [],
       "references": {
         "advisories": [
+          "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-104935",
           "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935"
         ],
@@ -8549,7 +8634,7 @@
     {
       "cve_id": "CVE-2026-48710",
       "title": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
-      "summary": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
+      "summary": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chained with CVE-2026-42271.",
       "severity": {
         "cvss_score": 6.5,
         "epss_score": 0.7404,
@@ -8559,7 +8644,7 @@
       "dates": {
         "published": "2026-05-26",
         "kev_added": "2026-09-02",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -13787,14 +13872,14 @@
       "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
       "severity": {
         "cvss_score": 8.8,
-        "epss_score": 0.035,
+        "epss_score": 0.0346,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -13847,14 +13932,14 @@
       "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.034,
+        "epss_score": 0.0316,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -13902,14 +13987,14 @@
       "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
       "severity": {
         "cvss_score": 8.8,
-        "epss_score": 0.0329,
+        "epss_score": 0.0313,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -13957,14 +14042,14 @@
       "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.0165,
+        "epss_score": 0.0149,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -14012,14 +14097,14 @@
       "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
       "severity": {
         "cvss_score": 6.5,
-        "epss_score": 0.0157,
+        "epss_score": 0.0138,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -14064,17 +14149,17 @@
     {
       "cve_id": "CVE-2026-152070",
       "title": "Acronis Backup Improper Authorization Vulnerability",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "severity": {
         "cvss_score": 8.8,
-        "epss_score": 0.0112,
+        "epss_score": 0.01,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -14127,14 +14212,14 @@
       "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
       "severity": {
         "cvss_score": 7.8,
-        "epss_score": 0.0064,
+        "epss_score": 0.0057,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -15404,87 +15489,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-120705",
-      "title": "OSGeo GeoServer XML Injection Vulnerability",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "severity": {
-        "cvss_score": 8.6,
-        "epss_score": 0.3969,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-11-30",
-        "kev_added": "2026-11-27",
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "OSGeo",
-          "product": "GeoServer",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geoserver",
-          "versions": "< 2.27.7"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geoserver",
-          "versions": ">= 2.28.0, < 2.28.6"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geoserver",
-          "versions": ">= 3.0.0, < 3.0.2"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geotools",
-          "versions": "< 33.7"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geotools",
-          "versions": ">= 34.0, < 34.6"
-        },
-        {
-          "vendor": "Osgeo",
-          "product": "Geotools",
-          "versions": ">= 35.0, < 35.2"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-91",
-        "CWE-611",
-        "CWE-918"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-          "https://github.com/geoserver/geoserver/pull/9928",
-          "https://osgeo-org.atlassian.net/jira/browse/GEOS-12199"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705"
-        ],
-        "writeups": [
-          "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
-          "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-          "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-          "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-          "https://osgeo-org.atlassian.net/jira/browse/GEOT-7938"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-129243",
       "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
       "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
@@ -15944,14 +15948,14 @@
       "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
       "severity": {
         "cvss_score": 6.5,
-        "epss_score": 0.0124,
+        "epss_score": 0.0138,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2025-11-11",
         "kev_added": "2026-11-20",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -16142,7 +16146,7 @@
       "dates": {
         "published": "2026-11-10",
         "kev_added": "2026-11-10",
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -16175,6 +16179,8 @@
       "references": {
         "advisories": [
           "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124194"
         ],
@@ -17414,7 +17420,7 @@
       "dates": {
         "published": "2026-10-13",
         "kev_added": "2026-10-13",
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
@@ -17472,6 +17478,8 @@
       "references": {
         "advisories": [
           "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-96951",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-96951",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96951"
         ],
@@ -21236,14 +21244,14 @@
       "summary": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
       "severity": {
         "cvss_score": 7.0,
-        "epss_score": null,
+        "epss_score": 0.0036,
         "is_kev": false,
         "priority_tier": "medium"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": null,
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [],
       "tags": [
@@ -21375,14 +21383,14 @@
       "summary": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.\r\n\r\nThis vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A successful exploit could allow the attacker to reuse the remote access VPN authentication handle and connect with no authentication.",
       "severity": {
         "cvss_score": 7.4,
-        "epss_score": 0.0112,
+        "epss_score": 0.0114,
         "is_kev": false,
         "priority_tier": "medium"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-22T17:32:25Z"
       },
       "affected": [
         {
