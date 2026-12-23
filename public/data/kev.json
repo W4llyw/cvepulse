@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:40:48Z",
+  "generated_at": "2026-12-23T19:56:40Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -11,19 +11,129 @@
   ],
   "vulnerabilities": [
     {
+      "cve_id": "CVE-2026-125615",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.2641,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-01",
+        "kev_added": "2026-12-23",
+        "last_updated": "2026-12-23T19:56:33Z"
+      },
+      "affected": [
+        {
+          "vendor": "Six Apart",
+          "product": "Movable Type",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-78",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-23"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+          "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+        ],
+        "writeups": [
+          "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+          "https://jvn.jp/en/jp/JVN47533099/",
+          "https://jvn.jp/en/jp/JVN73624238/",
+          "https://movabletype.org/news/2026/12/mt-932-released.html",
+          "https://www.powercms.jp/news/cve-2026-125615.html",
+          "https://www.powercms.jp/news/release-fix-202612.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.0082,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-21",
+        "kev_added": "2026-12-23",
+        "last_updated": "2026-12-23T19:56:33Z"
+      },
+      "affected": [
+        {
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-306",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-23"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+          "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "https://www.quantum.com/en/service-support/security-bulletins/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441"
+        ],
+        "writeups": [
+          "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+          "https://www.squarebox.com/download/ServerReleaseNotes.html",
+          "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-138442",
       "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
       "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
       "severity": {
         "cvss_score": 9.3,
-        "epss_score": 0.0158,
+        "epss_score": 0.0284,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-22T23:00:37Z"
+        "last_updated": "2026-12-23T19:56:33Z"
       },
       "affected": [
         {
@@ -12944,79 +13054,109 @@
       }
     },
     {
-      "cve_id": "CVE-2026-42271",
-      "title": "BerriAI LiteLLM Command Injection Vulnerability",
-      "summary": "BerriAI LiteLLM contains a command injection vulnerability that could allow any authenticated user, including holders of low-privilege internal-user keys, to run arbitrary commands on the host.",
+      "cve_id": "CVE-2026-144980",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
       "severity": {
-        "cvss_score": 8.8,
-        "epss_score": 0.945,
+        "cvss_score": 7.5,
+        "epss_score": 0.0076,
         "is_kev": true,
-        "priority_tier": "critical"
+        "priority_tier": "high"
       },
       "dates": {
-        "published": "2026-05-08",
-        "kev_added": "2026-06-08",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "published": "2026-12-23",
+        "kev_added": "2026-12-23",
+        "last_updated": "2026-12-23T19:56:33Z"
       },
       "affected": [
         {
-          "vendor": "BerriAI",
-          "product": "LiteLLM",
+          "vendor": "Six Apart",
+          "product": "Movable Type",
           "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Litellm",
-          "product": "Litellm",
-          "versions": ">= 1.74.2, < 1.83.7"
-        },
-        {
-          "vendor": "Redhat",
-          "product": "Openshift Ai",
-          "versions": ">= 2.25, < 2.25.8"
-        },
-        {
-          "vendor": "Redhat",
-          "product": "Openshift Ai",
-          "versions": ">= 3.3, < 3.3.4"
-        },
-        {
-          "vendor": "Redhat",
-          "product": "Openshift Ai",
-          "versions": "3.4"
         }
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78",
-        "CWE-77",
-        "high-epss"
+        "CWE-203",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "Vulnerability Discovery and Exploitation Trends in the AI Era",
-          "source": "Google TI / Mandiant",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
-          "published": "2026-09-30"
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-23"
         }
       ],
       "references": {
         "advisories": [
-          "https://github.com/BerriAI/litellm/security/advisories/GHSA-v4p8-mg3p-g94g",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-42271",
-          "https://access.redhat.com/errata/RHSA-2026:27784",
-          "https://access.redhat.com/errata/RHSA-2026:28960",
-          "https://access.redhat.com/errata/RHSA-2026:30056",
-          "https://access.redhat.com/security/cve/CVE-2026-42271",
-          "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-42271.json"
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+          "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         ],
         "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-42271"
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
         ],
         "writeups": [
-          "https://github.com/BerriAI/litellm/releases/tag/v1.83.7-stable",
-          "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
-          "https://bugzilla.redhat.com/show_bug.cgi?id=2467924"
+          "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "https://jvn.jp/en/jp/JVN87281170/",
+          "https://movabletype.org/news/2026/12/mt-933-released.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156442",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "severity": {
+        "cvss_score": 7.7,
+        "epss_score": 0.0046,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-21",
+        "kev_added": "2026-12-23",
+        "last_updated": "2026-12-23T19:56:33Z"
+      },
+      "affected": [
+        {
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-89",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-23"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+          "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "https://www.quantum.com/en/service-support/security-bulletins/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442"
+        ],
+        "writeups": [
+          "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+          "https://www.squarebox.com/download/ServerReleaseNotes.html",
+          "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
         ]
       }
     },
@@ -13026,14 +13166,14 @@
       "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
       "severity": {
         "cvss_score": 7.0,
-        "epss_score": 0.0036,
+        "epss_score": 0.0057,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-22T23:00:37Z"
+        "last_updated": "2026-12-23T19:56:33Z"
       },
       "affected": [
         {
@@ -19094,178 +19234,6 @@
           "https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/",
           "https://www.litespeedtech.com/products/litespeed-web-server/control-panel-support/cpanel"
         ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-20245",
-      "title": "Cisco Catalyst SD-WAN Manager Improper Encoding or Escaping of Output Vulnerability",
-      "summary": "Cisco Catalyst SD-WAN Manager formerly SD-WAN vManage contains an improper encoding or escaping of output vulnerability. This vulnerability could allow an authenticated, local attacker to execute arbitrary commands as root by supplying a crafted file to the affected system.",
-      "severity": {
-        "cvss_score": 7.8,
-        "epss_score": 0.2532,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-06-04",
-        "kev_added": "2026-06-09",
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst SD-WAN Manager",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": "< 20.9.9.1"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.10, < 20.12.5.4"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.12.6, < 20.12.6.2"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.13, < 20.15.4.4"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.15.5, < 20.15.5.2"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.16, < 20.18.2.2"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 26.1, < 26.1.1.1"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": "20.12.7"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-116"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-privesc-4uxFrdzx",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-20245",
-          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa2-v69WY2SW"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20245"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2026-11645",
-      "title": "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
-      "summary": "Google Chromium V8 out-of-bounds read and write vulnerability that could allow a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "severity": {
-        "cvss_score": 8.8,
-        "epss_score": 0.0243,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-06-09",
-        "kev_added": "2026-06-09",
-        "last_updated": "2026-12-22T02:07:47Z"
-      },
-      "affected": [
-        {
-          "vendor": "Google",
-          "product": "Chromium V8",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Google",
-          "product": "Chrome",
-          "versions": "< 149.0.7827.103"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-787",
-        "CWE-125"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-11645",
-          "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0153744567.html"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-11645"
-        ],
-        "writeups": [
-          "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0153744567.html",
-          "https://issues.chromium.org/issues/506689381"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-7473",
-      "title": "Arista Extensible Operating System Incomplete Comparison with Missing Factors Vulnerability",
-      "summary": "Arista Extensible Operating System (EOS) contains an incomplete comparison with missing factors vulnerability when the switch incorrectly decapsulate and forwards other unexpected tunneled packet with a destination IP matching its configured decapsulation IP.",
-      "severity": {
-        "cvss_score": 5.8,
-        "epss_score": 0.008,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-06-05",
-        "kev_added": "2026-06-09",
-        "last_updated": "2026-12-22T08:49:51Z"
-      },
-      "affected": [
-        {
-          "vendor": "Arista",
-          "product": "Extensible Operating System",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Arista",
-          "product": "Eos",
-          "versions": "All / unspecified"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-1023"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.arista.com/en/support/advisories-notices/security-advisory/24005-security-advisory-0137",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-7473"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-7473"
-        ],
-        "writeups": []
       }
     }
   ]
