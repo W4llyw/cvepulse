@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T08:47:22Z",
-  "count": 292,
+  "generated_at": "2026-12-24T17:15:04Z",
+  "count": 291,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -16,14 +16,14 @@
       "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.2641,
+        "epss_score": 0.7463,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-01",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -35,6 +35,7 @@
       "tags": [
         "cisa-kev",
         "CWE-78",
+        "high-epss",
         "research-feed"
       ],
       "attributions": [],
@@ -72,14 +73,14 @@
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.0082,
+        "epss_score": 0.014,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T08:47:18Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -1286,14 +1287,14 @@
       "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.7592,
+        "epss_score": 0.7191,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-09",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-23T13:40:45Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -2053,14 +2054,14 @@
       "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.8605,
+        "epss_score": 0.8359,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-11-26",
         "kev_added": "2026-12-15",
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -4377,14 +4378,14 @@
       "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0309,
+        "epss_score": 0.0307,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2025-03-19",
         "kev_added": "2026-11-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -10887,14 +10888,14 @@
       "summary": "Langflow contains an inclusion of functionality from untrusted control sphere vulnerability that allows remote attackers to execute arbitrary code on affected installations.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.6256,
+        "epss_score": 0.5677,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-01-23",
         "kev_added": "2026-07-21",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -13995,14 +13996,14 @@
       "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
       "severity": {
         "cvss_score": 7.5,
-        "epss_score": 0.0076,
+        "epss_score": 0.0117,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -14048,14 +14049,14 @@
       "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
       "severity": {
         "cvss_score": 7.7,
-        "epss_score": 0.0046,
+        "epss_score": 0.0087,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -14553,14 +14554,14 @@
       "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "severity": {
         "cvss_score": 5.3,
-        "epss_score": 0.0169,
+        "epss_score": 0.113,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -20262,14 +20263,14 @@
       "summary": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.005,
+        "epss_score": 0.0053,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [],
       "tags": [
@@ -20345,114 +20346,42 @@
       }
     },
     {
-      "cve_id": "CVE-2026-152654",
-      "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an...",
-      "summary": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+      "cve_id": "CVE-2026-107101",
+      "title": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5",
+      "summary": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
       "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0199,
+        "cvss_score": 9.2,
+        "epss_score": 0.007,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
-        "published": "2026-12-17",
+        "published": "2026-12-14",
         "kev_added": null,
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
-      "affected": [
-        {
-          "vendor": "SonicWall",
-          "product": "SMA1000",
-          "versions": "12.4.3-03670 (platform-hotfix) and older versions"
-        }
-      ],
+      "affected": [],
       "tags": [
         "research-feed",
-        "CWE-288"
+        "CWE-290"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-          "published": "2026-12-18"
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "published": "2026-12-24"
         }
       ],
       "references": {
         "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-          "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
         ],
         "pocs": [],
         "writeups": [
-          "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-149556",
-      "title": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA devic...",
-      "summary": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
-      "severity": {
-        "cvss_score": 9.3,
-        "epss_score": 0.0048,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-17",
-        "kev_added": null,
-        "last_updated": "2026-12-21T14:20:06Z"
-      },
-      "affected": [
-        {
-          "vendor": "VMware",
-          "product": "VMware ESX",
-          "versions": "9.1.x.x < ESXi-9.1.2.0-25946735, 9.0.x.x < ESXi-9.0.2.0200-25953133, 8.0 < ESXi80U3m-25926933"
-        },
-        {
-          "vendor": "VMware",
-          "product": "VMware Workstation",
-          "versions": "26H1 < 26H2"
-        },
-        {
-          "vendor": "VMware",
-          "product": "VMware Fusion",
-          "versions": "26H1 < 26H2"
-        },
-        {
-          "vendor": "VMware",
-          "product": "VMware Cloud Foundation (ESX)",
-          "versions": "5.x < 5.2.5"
-        },
-        {
-          "vendor": "VMware",
-          "product": "VMware Telco Cloud Platform (ESX)",
-          "versions": "5.0.x, 5.1.x"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-119"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-          "published": "2026-12-18"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
-          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+          "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "https://support.trellix.com/s/article/000015975"
         ]
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:47:22Z",
+  "generated_at": "2026-12-24T17:15:04Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -16,14 +16,14 @@
       "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.2641,
+        "epss_score": 0.7463,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-01",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -35,6 +35,7 @@
       "tags": [
         "cisa-kev",
         "CWE-78",
+        "high-epss",
         "research-feed"
       ],
       "attributions": [],
@@ -72,14 +73,14 @@
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.0082,
+        "epss_score": 0.014,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T08:47:18Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -1286,14 +1287,14 @@
       "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.7592,
+        "epss_score": 0.7191,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-09",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-23T13:40:45Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -2053,14 +2054,14 @@
       "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.8605,
+        "epss_score": 0.8359,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-11-26",
         "kev_added": "2026-12-15",
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -4377,14 +4378,14 @@
       "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0309,
+        "epss_score": 0.0307,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2025-03-19",
         "kev_added": "2026-11-18",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -10887,14 +10888,14 @@
       "summary": "Langflow contains an inclusion of functionality from untrusted control sphere vulnerability that allows remote attackers to execute arbitrary code on affected installations.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.6256,
+        "epss_score": 0.5677,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-01-23",
         "kev_added": "2026-07-21",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -13066,14 +13067,14 @@
       "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
       "severity": {
         "cvss_score": 7.5,
-        "epss_score": 0.0076,
+        "epss_score": 0.0117,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -13119,14 +13120,14 @@
       "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
       "severity": {
         "cvss_score": 7.7,
-        "epss_score": 0.0046,
+        "epss_score": 0.0087,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
@@ -13624,14 +13625,14 @@
       "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "severity": {
         "cvss_score": 5.3,
-        "epss_score": 0.0169,
+        "epss_score": 0.113,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-17",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-24T17:14:59Z"
       },
       "affected": [
         {
