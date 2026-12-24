@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:56:40Z",
+  "generated_at": "2026-12-24T08:47:22Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -79,7 +79,7 @@
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-24T08:47:18Z"
       },
       "affected": [
         {
@@ -95,6 +95,12 @@
       ],
       "attributions": [],
       "articles": [
+        {
+          "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+          "published": "2026-12-24"
+        },
         {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "source": "CISA Advisories",
@@ -116,6 +122,7 @@
         "writeups": [
           "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
           "https://www.squarebox.com/download/ServerReleaseNotes.html",
+          "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
           "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
         ]
       }
