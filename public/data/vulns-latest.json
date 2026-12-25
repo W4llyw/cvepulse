@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T13:39:38Z",
-  "count": 292,
+  "generated_at": "2026-12-25T19:48:34Z",
+  "count": 291,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -16,14 +16,14 @@
       "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.7463,
+        "epss_score": 0.8246,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-01",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T17:14:59Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -73,14 +73,14 @@
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.014,
+        "epss_score": 0.0162,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T17:14:59Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -134,14 +134,14 @@
       "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
       "severity": {
         "cvss_score": 9.3,
-        "epss_score": 0.0284,
+        "epss_score": 0.0313,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -368,6 +368,84 @@
       }
     },
     {
+      "cve_id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0726,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-16",
+        "kev_added": "2026-12-17",
+        "last_updated": "2026-12-25T19:48:31Z"
+      },
+      "affected": [
+        {
+          "vendor": "Barracuda Networks",
+          "product": "Email Security Gateway (ESG)",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 300 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 400 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 600 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 800 Firmware",
+          "versions": "< 9.4.0.033"
+        },
+        {
+          "vendor": "Barracuda",
+          "product": "Email Security Gateway 900 Firmware",
+          "versions": "< 9.4.0.033"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-78",
+        "CWE-306"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-17"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+          "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "https://trust.barracuda.com/security/cve-2026-151754"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
+        ],
+        "writeups": [
+          "https://trust.barracuda.com/security/cve-2026-151754",
+          "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0059.md"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-133146",
       "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
@@ -462,84 +540,6 @@
           "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
           "https://product-downloads.pingidentity.com/browse/am/all/productId:am",
           "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-151754",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0278,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-12-16",
-        "kev_added": "2026-12-17",
-        "last_updated": "2026-12-22T02:07:47Z"
-      },
-      "affected": [
-        {
-          "vendor": "Barracuda Networks",
-          "product": "Email Security Gateway (ESG)",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 300 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 400 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 600 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 800 Firmware",
-          "versions": "< 9.4.0.033"
-        },
-        {
-          "vendor": "Barracuda",
-          "product": "Email Security Gateway 900 Firmware",
-          "versions": "< 9.4.0.033"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-78",
-        "CWE-306"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-17"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-          "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "https://trust.barracuda.com/security/cve-2026-151754"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
-        ],
-        "writeups": [
-          "https://trust.barracuda.com/security/cve-2026-151754",
-          "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0059.md"
         ]
       }
     },
@@ -1361,77 +1361,19 @@
       }
     },
     {
-      "cve_id": "CVE-2026-86934",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "severity": {
-        "cvss_score": 9.1,
-        "epss_score": 0.1049,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-09-23",
-        "kev_added": "2026-12-16",
-        "last_updated": "2026-12-22T02:07:47Z"
-      },
-      "affected": [
-        {
-          "vendor": "Claris",
-          "product": "FileMaker Server",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Claris",
-          "product": "Filemaker Server",
-          "versions": "< 26.0.3"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-693",
-        "CWE-639"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-16"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-          "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-          "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
-        ],
-        "writeups": [
-          "https://support.claris.com/s/answerview?anum=000049217&language=en_US",
-          "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-131524",
       "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
       "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
       "severity": {
         "cvss_score": 10.0,
-        "epss_score": 0.0985,
+        "epss_score": 0.1547,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-16",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-22T02:07:47Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -1525,6 +1467,64 @@
         "writeups": [
           "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
           "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-86934",
+      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.1049,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-09-23",
+        "kev_added": "2026-12-16",
+        "last_updated": "2026-12-22T02:07:47Z"
+      },
+      "affected": [
+        {
+          "vendor": "Claris",
+          "product": "FileMaker Server",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Claris",
+          "product": "Filemaker Server",
+          "versions": "< 26.0.3"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-693",
+        "CWE-639"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-16"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+          "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
+        ],
+        "writeups": [
+          "https://support.claris.com/s/answerview?anum=000049217&language=en_US",
+          "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita/"
         ]
       }
     },
@@ -1852,14 +1852,14 @@
       "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
       "severity": {
         "cvss_score": 10.0,
-        "epss_score": 0.013,
+        "epss_score": 0.0129,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-11-10",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -2680,14 +2680,14 @@
       "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.685,
+        "epss_score": 0.6953,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-02",
         "kev_added": "2026-12-10",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -11108,14 +11108,14 @@
       "summary": "Oracle E-Business Suite contains an improper privilege management vulnerability that allows an unauthenticated attacker with network access via HTTP to compromise Oracle Payments. Successful attacks of this vulnerability can result in takeover of Oracle Payments.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.142,
+        "epss_score": 0.1444,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-05-28",
         "kev_added": "2026-07-15",
-        "last_updated": "2026-12-21T19:48:35Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -13679,14 +13679,14 @@
       "summary": "BerriAI LiteLLM contains a command injection vulnerability that could allow any authenticated user, including holders of low-privilege internal-user keys, to run arbitrary commands on the host.",
       "severity": {
         "cvss_score": 8.8,
-        "epss_score": 0.945,
+        "epss_score": 0.9471,
         "is_kev": false,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-05-08",
         "kev_added": null,
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -13756,14 +13756,14 @@
       "summary": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.81.16 to before version 1.83.7, a database query used during proxy API key checks mixed the caller-supplied key value into the query text instead of passing it as a separate parameter. An unauthenticated attacker could send a specially crafted Authorization header to any LLM API route (for example POST /chat/completions) and reach this query through the proxy's error-handling path. An attacker could read data from the proxy's database and may be able to modify it, leading to unauthorised access to the proxy and the credentials it manages. This issue has been patched in version 1.83.7.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.8942,
+        "epss_score": 0.897,
         "is_kev": false,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-05-08",
         "kev_added": null,
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -13800,14 +13800,14 @@
       "summary": "cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.9886,
+        "epss_score": 0.9891,
         "is_kev": false,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-04-29",
         "kev_added": null,
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -13995,14 +13995,14 @@
       "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
       "severity": {
         "cvss_score": 7.5,
-        "epss_score": 0.0117,
+        "epss_score": 0.013,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T17:14:59Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -14048,14 +14048,14 @@
       "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
       "severity": {
         "cvss_score": 7.7,
-        "epss_score": 0.0087,
+        "epss_score": 0.0114,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-24T17:14:59Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -14102,14 +14102,14 @@
       "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
       "severity": {
         "cvss_score": 7.0,
-        "epss_score": 0.0057,
+        "epss_score": 0.0184,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -20173,19 +20173,59 @@
       }
     },
     {
-      "cve_id": "CVE-2026-113805",
-      "title": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nex...",
-      "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.",
+      "cve_id": "CVE-2026-155101",
+      "title": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated ...",
+      "summary": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
       "severity": {
-        "cvss_score": 9.3,
-        "epss_score": 0.0076,
+        "cvss_score": 9.8,
+        "epss_score": 0.0883,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
+      },
+      "affected": [],
+      "tags": [
+        "research-feed",
+        "CWE-178"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+          "published": "2026-12-23"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+          "https://jira.mongodb.org/browse/CLOUDP-483114"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113805",
+      "title": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nex...",
+      "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.",
+      "severity": {
+        "cvss_score": 9.3,
+        "epss_score": 0.0103,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-22",
+        "kev_added": null,
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [],
       "tags": [
@@ -20220,14 +20260,14 @@
       "summary": "Improper restriction of the destination file path in the DropLabel handler (NetworkListener.Listener.DropLabelFile) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to create or overwrite arbitrary text files at any location writable by the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 specifying the path in the DropLabel element and the file contents in the Contents element. The written content is text only, not byte-exact binary.",
       "severity": {
         "cvss_score": 8.7,
-        "epss_score": 0.0057,
+        "epss_score": 0.0077,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [],
       "tags": [
@@ -20257,107 +20297,19 @@
       }
     },
     {
-      "cve_id": "CVE-2026-155101",
-      "title": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated ...",
-      "summary": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0053,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-22",
-        "kev_added": null,
-        "last_updated": "2026-12-24T17:14:59Z"
-      },
-      "affected": [],
-      "tags": [
-        "research-feed",
-        "CWE-178"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "published": "2026-12-23"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "https://jira.mongodb.org/browse/CLOUDP-483114"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-149932",
-      "title": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on adm...",
-      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.0098,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-18",
-        "kev_added": null,
-        "last_updated": "2026-12-21T14:20:06Z"
-      },
-      "affected": [
-        {
-          "vendor": "Tycon Systems",
-          "product": "TPDIN-SC48-20 V3 (switch board firmware)",
-          "versions": "< 3.2.0"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-306"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Tycon Systems TPDIN-SC48-20",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "published": "2026-12-17"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-149932"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware",
-          "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-107101",
       "title": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5",
       "summary": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
       "severity": {
         "cvss_score": 9.2,
-        "epss_score": 0.007,
+        "epss_score": 0.0081,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-14",
         "kev_added": null,
-        "last_updated": "2026-12-24T17:14:59Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [],
       "tags": [
@@ -20737,14 +20689,14 @@
       "summary": "A flaw was found in Samba. A remote attacker can exploit a misconfiguration in Samba file servers and classic domain controllers that use the \"check password script\" feature. If this script is configured with the %u substitution character, the client-controlled username is passed without proper escaping of shell meta-characters. This vulnerability allows an attacker to achieve remote command execution on the affected system. This issue primarily affects non-standard configurations where the \"check password script\" is used with %u and the samba-dcerpcd service is started as a system service.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.564,
+        "epss_score": 0.5698,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-05-28",
         "kev_added": null,
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [
         {
@@ -21125,14 +21077,14 @@
       "summary": "Improper limitation of a pathname in the GetIconFiles handler (NetworkListener.Listener.GetIconFiles) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to list the file names in any directory readable by the ScanWorkX service account, and to determine whether a given directory exists, via a crafted length-prefixed XML request to TCP port 20001 specifying the target directory in the GetIconFiles element. Only top-level file names are returned, with no subdirectories, recursion or file contents.",
       "severity": {
         "cvss_score": 6.9,
-        "epss_score": 0.0067,
+        "epss_score": 0.0113,
         "is_kev": false,
         "priority_tier": "medium"
       },
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-23T19:56:33Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [],
       "tags": [
@@ -21167,14 +21119,14 @@
       "summary": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
       "severity": {
         "cvss_score": 8.1,
-        "epss_score": 0.0089,
+        "epss_score": 0.0113,
         "is_kev": false,
         "priority_tier": "medium"
       },
       "dates": {
         "published": "2026-12-21",
         "kev_added": null,
-        "last_updated": "2026-12-25T13:39:34Z"
+        "last_updated": "2026-12-25T19:48:31Z"
       },
       "affected": [],
       "tags": [
