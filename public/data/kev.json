@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:50:45Z",
+  "generated_at": "2026-12-27T18:51:26Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -13826,14 +13826,14 @@
       "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
       "severity": {
         "cvss_score": 5.3,
-        "epss_score": 0.3546,
+        "epss_score": 0.3656,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2023-10-10",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-27T18:51:22Z"
       },
       "affected": [
         {
