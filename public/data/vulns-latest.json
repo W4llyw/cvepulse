@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T01:49:35Z",
-  "count": 293,
+  "generated_at": "2026-12-29T09:29:14Z",
+  "count": 294,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -20462,6 +20462,50 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
           "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-81735",
+      "title": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no ...",
+      "summary": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.0053,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-08-27",
+        "kev_added": null,
+        "last_updated": "2026-12-29T09:29:10Z"
+      },
+      "affected": [],
+      "tags": [
+        "research-feed",
+        "CWE-306"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-81735",
+          "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "https://github.com/bytedance/UI-TARS-desktop",
+          "https://github.com/bytedance/UI-TARS-desktop/blob/e9f3387288da4af2ad99972da2ac916cdabce093/packages/agent-infra/mcp-http-server/src/startServer.ts#L263",
+          "https://github.com/bytedance/UI-TARS-desktop/commit/c2ad42e3eb9b27830db41a3e6f51ca7179d9b168",
+          "https://github.com/bytedance/UI-TARS-desktop/pull/1918"
         ]
       }
     },
