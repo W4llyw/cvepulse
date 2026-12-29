@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:47:42Z",
+  "generated_at": "2026-12-29T01:49:35Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -10,6 +10,147 @@
     "NVD API 2.0"
   ],
   "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-139968",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0223,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-23",
+        "kev_added": "2026-12-28",
+        "last_updated": "2026-12-29T01:49:27Z"
+      },
+      "affected": [
+        {
+          "vendor": "Six Apart",
+          "product": "Movable Type",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Sixapart",
+          "product": "Movable Type",
+          "versions": "< 2.21"
+        },
+        {
+          "vendor": "Sixapart",
+          "product": "Movable Type",
+          "versions": "< 8.8.9"
+        },
+        {
+          "vendor": "Sixapart",
+          "product": "Movable Type",
+          "versions": ">= 9.0.0, < 9.0.13"
+        },
+        {
+          "vendor": "Sixapart",
+          "product": "Movable Type",
+          "versions": ">= 9.0.5, < 9.0.13"
+        },
+        {
+          "vendor": "Sixapart",
+          "product": "Movable Type",
+          "versions": ">= 9.3.0, < 9.3.3"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-94",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-28"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+          "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "https://movabletype.org/news/2026/12/mt-933-released.html",
+          "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+        ],
+        "writeups": [
+          "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "https://movabletype.org/news/2026/12/mt-933-released.html",
+          "https://jvn.jp/en/jp/JVN87281170/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152654",
+      "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0199,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": "2026-12-28",
+        "last_updated": "2026-12-29T01:49:27Z"
+      },
+      "affected": [
+        {
+          "vendor": "SonicWall",
+          "product": "SMA1000 Appliances",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "SonicWall",
+          "product": "SMA1000",
+          "versions": "12.4.3-03670 (platform-hotfix) and older versions"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-288",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+          "published": "2026-12-18"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+          "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        ]
+      }
+    },
     {
       "cve_id": "CVE-2026-125615",
       "title": "Six Apart Movable Type OS Command Injection Vulnerability",
@@ -325,7 +466,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-29T01:49:27Z"
       },
       "affected": [
         {
@@ -341,8 +482,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-1188",
-        "research-feed"
+        "CWE-1188"
       ],
       "attributions": [],
       "articles": [
@@ -13040,153 +13180,61 @@
       }
     },
     {
-      "cve_id": "CVE-2026-35273",
-      "title": "Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability",
-      "summary": "Oracle PeopleSoft Enterprise PeopleTools contains a missing authentication for critical function vulnerability which could allow an unauthenticated attacker to obtain takeover of PeopleSoft Enterprise PeopleTools.",
+      "cve_id": "CVE-2026-155261",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.9844,
+        "cvss_score": 7.2,
+        "epss_score": 0.0058,
         "is_kev": true,
-        "priority_tier": "critical"
+        "priority_tier": "high"
       },
       "dates": {
-        "published": "2026-06-11",
-        "kev_added": "2026-06-12",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "published": "2026-12-18",
+        "kev_added": "2026-12-28",
+        "last_updated": "2026-12-29T01:49:27Z"
       },
       "affected": [
         {
-          "vendor": "Oracle",
-          "product": "PeopleSoft Enterprise PeopleTools",
+          "vendor": "Rocket Software",
+          "product": "Rocket Terminal Emulator",
           "versions": "See vendor advisory"
         },
         {
-          "vendor": "Oracle",
-          "product": "Peoplesoft Enterprise Peopletools",
-          "versions": "8.61"
-        },
-        {
-          "vendor": "Oracle",
-          "product": "Peoplesoft Enterprise Peopletools",
-          "versions": "8.62"
+          "vendor": "Rocketsoftware",
+          "product": "Rocket Terminal Emulator",
+          "versions": ">= 10.1.0, < 10.3.1.5"
         }
       ],
       "tags": [
         "cisa-kev",
-        "ransomware",
         "CWE-306",
-        "high-epss"
-      ],
-      "attributions": [
-        {
-          "name": "ShinyHunters",
-          "aliases": [
-            "UNC6240",
-            "Bling Libra"
-          ],
-          "type": "group",
-          "source": "MITRE ATT&CK",
-          "source_id": "G1057",
-          "url": "https://attack.mitre.org/groups/G1057"
-        },
-        {
-          "name": "UNC6240",
-          "aliases": [],
-          "type": "group",
-          "source": "Reported by Google TI / Mandiant",
-          "source_id": null,
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/"
-        }
-      ],
-      "articles": [
-        {
-          "title": "ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft",
-          "source": "Google TI / Mandiant",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/",
-          "published": "2026-09-25"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-35273",
-          "https://www.oracle.com/security-alerts/alert-cve-2026-35273.html"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-35273"
-        ],
-        "writeups": [
-          "https://www.oracle.com/security-alerts/alert-cve-2026-35273.html",
-          "https://support.oracle.com/signin/",
-          "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-10520",
-      "title": "Ivanti Sentry OS Command Injection Vulnerability",
-      "summary": "Ivanti Sentry (formerly known as MobileIron Sentry) contains an OS command injection vulnerability which could allow a remote unauthenticated user to achieve root-level remote code execution. This vulnerability can be successfully exploited in cases where the Sentry appliance is in an unmanaged state with its endpoints externally reachable. The use of mTLS with EPMM or restricted HTTPS access through Neurons for MDM makes interfaces inaccessible to external actors.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.9992,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-09",
-        "kev_added": "2026-06-11",
-        "last_updated": "2026-12-21T01:14:14Z"
-      },
-      "affected": [
-        {
-          "vendor": "Ivanti",
-          "product": "Sentry",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Ivanti",
-          "product": "Standalone Sentry",
-          "versions": "< 10.5.2"
-        },
-        {
-          "vendor": "Ivanti",
-          "product": "Standalone Sentry",
-          "versions": ">= 10.6.0, < 10.6.2"
-        },
-        {
-          "vendor": "Ivanti",
-          "product": "Standalone Sentry",
-          "versions": "10.7.0"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-78",
-        "high-epss"
+        "CWE-441",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
         {
-          "title": "More Evidence That Words Don't Mean What We Thought They Meant (Ivanti Sentry Pre-Auth OS Command Injection CVE-2026-10520)",
-          "source": "watchTowr Labs",
-          "url": "https://labs.watchtowr.com/more-evidence-that-words-dont-mean-what-we-thought-they-meant-ivanti-sentry-pre-auth-os-command-injection-cve-2026-10520/",
-          "published": "2026-06-10"
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-28"
         }
       ],
       "references": {
         "advisories": [
-          "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Sentry-CVE-2026-10520-CVE-2026-10523?language=en_US",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-10520"
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+          "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+          "https://www.cve.org/CVERecord?id=CVE-2026-155261"
         ],
         "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-10520"
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
         ],
         "writeups": [
-          "https://labs.watchtowr.com/more-evidence-that-words-dont-mean-what-we-thought-they-meant-ivanti-sentry-pre-auth-os-command-injection-cve-2026-10520/",
-          "https://github.com/watchtowrlabs/watchTowr-vs-Ivanti-Sentry-RCE-CVE-2026-10520-CVE-2026-10523"
+          "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
         ]
       }
     },
@@ -13481,7 +13529,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-29T01:49:27Z"
       },
       "affected": [
         {
@@ -13497,8 +13545,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78",
-        "research-feed"
+        "CWE-78"
       ],
       "attributions": [],
       "articles": [
@@ -13706,7 +13753,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-29T01:49:27Z"
       },
       "affected": [
         {
@@ -13722,8 +13769,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-426",
-        "research-feed"
+        "CWE-426"
       ],
       "attributions": [],
       "articles": [
@@ -19122,77 +19168,6 @@
           "http://jbrownsec.blogspot.com/2008/09/cisco-0day-released.html",
           "https://exchange.xforce.ibmcloud.com/vulnerabilities/45226"
         ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-20262",
-      "title": "Cisco Catalyst SD-WAN Manager Directory or Path Traversal Vulnerability",
-      "summary": "Cisco Catalyst SD-WAN Manager contains a directory or path traversal vulnerability that could allow an authenticated, remote attacker to create a file or overwrite any file on the filesystem of an affected system.",
-      "severity": {
-        "cvss_score": 6.5,
-        "epss_score": 0.2916,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-06-15",
-        "kev_added": "2026-06-15",
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst SD-WAN Manager",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": "< 20.9.9.2"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.10, < 20.12.7.2"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.13, < 20.15.4.5"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.15.5, < 20.15.5.3"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 20.16, < 20.18.3.1"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Catalyst Sd-Wan Manager",
-          "versions": ">= 26.1, < 26.1.1.2"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-22"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-arbfw-c2rZvQ",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-20262"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20262"
-        ],
-        "writeups": []
       }
     },
     {
