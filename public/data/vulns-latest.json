@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-29T09:29:14Z",
-  "count": 294,
+  "generated_at": "2026-12-29T17:57:56Z",
+  "count": 295,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
     "MITRE ATT&CK",
     "MISP Galaxy",
     "Security Research Feeds",
-    "NVD API 2.0"
+    "NVD API 2.0",
+    "CVE.org"
   ],
   "vulnerabilities": [
     {
@@ -16,14 +17,14 @@
       "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0223,
+        "epss_score": 0.0881,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T01:49:27Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -96,14 +97,14 @@
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0199,
+        "epss_score": 0.0267,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T01:49:27Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -2502,14 +2503,14 @@
       "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
       "severity": {
         "cvss_score": 8.1,
-        "epss_score": 0.9991,
+        "epss_score": 0.9856,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-10",
         "kev_added": "2026-12-10",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -4379,6 +4380,57 @@
       }
     },
     {
+      "cve_id": "CVE-2026-90436",
+      "title": "Apache Axis Unsafe Reflection Vulnerability",
+      "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.9948,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-11-06",
+        "kev_added": "2026-11-18",
+        "last_updated": "2026-12-29T17:57:31Z"
+      },
+      "affected": [
+        {
+          "vendor": "Apache",
+          "product": "Axis",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Axis",
+          "versions": ">= 1.0, <= 1.4"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-470",
+        "high-epss"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
+          "https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd",
+          "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-90436"
+        ],
+        "writeups": [
+          "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+          "http://www.openwall.com/lists/oss-security/2026/11/06/12"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-40217",
       "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
       "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
@@ -4469,57 +4521,6 @@
           "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
           "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
           "https://bugzilla.redhat.com/show_bug.cgi?id=2457301"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-90436",
-      "title": "Apache Axis Unsafe Reflection Vulnerability",
-      "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.7186,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-11-06",
-        "kev_added": "2026-11-18",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Apache",
-          "product": "Axis",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Apache",
-          "product": "Axis",
-          "versions": ">= 1.0, <= 1.4"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-470",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-          "https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd",
-          "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-90436"
-        ],
-        "writeups": [
-          "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
-          "http://www.openwall.com/lists/oss-security/2026/11/06/12"
         ]
       }
     },
@@ -10410,14 +10411,14 @@
       "summary": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored credentials for the connected databases, read any data accessible through those connections, and export data.",
       "severity": {
         "cvss_score": 10.0,
-        "epss_score": 0.9949,
+        "epss_score": 0.9959,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-08-10",
         "kev_added": "2026-08-11",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -14114,14 +14115,14 @@
       "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.0058,
+        "epss_score": 0.014,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T01:49:27Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -16801,14 +16802,14 @@
       "summary": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
       "severity": {
         "cvss_score": 5.5,
-        "epss_score": 0.0121,
+        "epss_score": 0.0123,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2024-05-14",
         "kev_added": "2026-11-04",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [
         {
@@ -20159,14 +20160,14 @@
       "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
       "severity": {
         "cvss_score": 8.5,
-        "epss_score": 0.0082,
+        "epss_score": 0.0104,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-27",
         "kev_added": null,
-        "last_updated": "2026-12-28T16:47:38Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [],
       "tags": [
@@ -20471,14 +20472,14 @@
       "summary": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.",
       "severity": {
         "cvss_score": 10.0,
-        "epss_score": 0.0053,
+        "epss_score": 0.0055,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-08-27",
         "kev_added": null,
-        "last_updated": "2026-12-29T09:29:10Z"
+        "last_updated": "2026-12-29T17:57:31Z"
       },
       "affected": [],
       "tags": [
@@ -21676,6 +21677,60 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
           "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-157642",
+      "title": "netfilter: nf_conntrack_reasm: do not set transport header to fragment header",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack_reasm: do not set transport header to fragment header\n\nnf_ct_frag6_reasm() resets the transport header to the fragment header,\nthis is confusing the stack in case an IPv6 extension header precedes\nthe fragment header.\n\nDo not use the transport header when dealing with fragments, simply\nadjust the transport header after the frag_hdr is removed on reassembly\nif it was set.\n\nHeavily based on patch by Ryosuke Iwahashi.",
+      "severity": {
+        "cvss_score": null,
+        "epss_score": 0.0029,
+        "is_kev": false,
+        "priority_tier": "low"
+      },
+      "dates": {
+        "published": "2026-12-22",
+        "kev_added": null,
+        "last_updated": "2026-12-29T17:57:31Z"
+      },
+      "affected": [
+        {
+          "vendor": "Linux",
+          "product": "Linux",
+          "versions": "6aafeef03b9d9ecf255f3a80ed85ee070260e1ae < 3a1ec21f0975c1e2486bf83d88cc962ce93b01b8, 6aafeef03b9d9ecf255f3a80ed85ee070260e1ae < d2335c72c2e8504fcfc9aa0081c1ac77c74103fa, 6aafeef03b9d9ecf255f3a80ed85ee070260e1ae < 5b1d2f82437906aecf69178af5439055a8e92bfa, 6aafeef03b9d9ecf255f3a80ed85ee070260e1ae < 860c980366b59865f9ea7e1fe2750e06dd3c1f0b"
+        },
+        {
+          "vendor": "Linux",
+          "product": "Linux",
+          "versions": "3.13"
+        }
+      ],
+      "tags": [
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-157642"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "https://git.kernel.org/stable/c/3a1ec21f0975c1e2486bf83d88cc962ce93b01b8",
+          "https://git.kernel.org/stable/c/5b1d2f82437906aecf69178af5439055a8e92bfa",
+          "https://git.kernel.org/stable/c/860c980366b59865f9ea7e1fe2750e06dd3c1f0b",
+          "https://git.kernel.org/stable/c/d2335c72c2e8504fcfc9aa0081c1ac77c74103fa",
+          "https://git.kernel.org/stable/c/e048a66805d89abb1694a6cdb3353a0ec2322792"
         ]
       }
     },
