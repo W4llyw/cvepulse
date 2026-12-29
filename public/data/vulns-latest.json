@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:57:56Z",
-  "count": 295,
+  "generated_at": "2026-12-29T23:31:55Z",
+  "count": 296,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -11,6 +11,127 @@
     "CVE.org"
   ],
   "vulnerabilities": [
+    {
+      "cve_id": "CVE-2020-15175",
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.6986,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2020-10-07",
+        "kev_added": "2026-12-29",
+        "last_updated": "2026-12-29T23:31:45Z"
+      },
+      "affected": [
+        {
+          "vendor": "GLPI Project / Teclib",
+          "product": "GLPI",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Glpi-Project",
+          "product": "Glpi",
+          "versions": ">= 0.70, < 9.5.2"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-552",
+        "high-epss",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+          "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "https://github.com/glpi-project/glpi/commit/6ca9a0e77299a755c356d758344a23278df67f65"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+        ],
+        "writeups": [
+          "https://www.glpi-project.org/en/glpi-9-5-2",
+          "https://github.com/glpi-project/glpi/security"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0295,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-28",
+        "kev_added": "2026-12-29",
+        "last_updated": "2026-12-29T23:31:45Z"
+      },
+      "affected": [
+        {
+          "vendor": "Validator",
+          "product": "Nu.Validator",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Validator",
+          "product": "The Nu Html Checker",
+          "versions": "< 26.12.22"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-73",
+        "CWE-94",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+          "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1",
+          "https://github.com/validator/validator/commit/d604c23c94a5430b094d41c2497657cb58ce3671",
+          "https://github.com/validator/validator/commit/f180e4c48fecf49e4d19f5d87a5f93d16fc4abba"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+        ],
+        "writeups": [
+          "https://github.com/validator/validator/releases/tag/26.12.22"
+        ]
+      }
+    },
     {
       "cve_id": "CVE-2026-139968",
       "title": "Six Apart Movable Type Code Injection Vulnerability",
@@ -344,7 +465,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-29T23:31:45Z"
       },
       "affected": [
         {
@@ -360,8 +481,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78",
-        "research-feed"
+        "CWE-78"
       ],
       "attributions": [],
       "articles": [
@@ -12659,204 +12779,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-34908",
-      "title": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
-      "summary": "Ubiquiti UniFi OS contains an improper access control vulnerability which could allow a malicious actor with access to the network to make unauthorized changes to the system.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.889,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-05-22",
-        "kev_added": "2026-06-23",
-        "last_updated": "2026-12-21T01:14:14Z"
-      },
-      "affected": [
-        {
-          "vendor": "Ubiquiti",
-          "product": "UniFi OS",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Os Server",
-          "versions": "< 5.0.8"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Industrial Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Special Edition Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Fortress Gateway Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Wall Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Express 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Instant Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Ultra Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Fiber Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 5G Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Core Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Key Plus Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Enterprise Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Beast Firmware",
-          "versions": "< 5.1.11"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 2 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 8 Firmware",
-          "versions": "< 5.1.10"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-284",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-34908"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34908",
-          "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
-        ],
-        "writeups": []
-      }
-    },
-    {
       "cve_id": "CVE-2025-67038",
       "title": "Lantronix EDS5000 Code Injection Vulnerability",
       "summary": "Lantronix EDS5000 contains a code injection vulnerability that could allow attackers to inject arbitrary OS commands into the username parameter. Injected commands are executed with root privileges.",
@@ -13064,119 +12986,6 @@
         "writeups": [
           "https://ltrxdev.atlassian.net/wiki/spaces/LTRXTS/pages/2538438657/Latest+Firmware+for+the+EDS5000+series+EDS5008+EDS5016+EDS5032",
           "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-069-02.json"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-20253",
-      "title": "Splunk Enterprise Missing Authentication for Critical Function Vulnerability",
-      "summary": "Splunk Enterprise contains a missing authentication for critical function vulnerability which could allow an unauthenticated user to create or truncate arbitrary files through a PostgreSQL sidecar service endpoint.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.9694,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-10",
-        "kev_added": "2026-06-18",
-        "last_updated": "2026-12-21T01:14:14Z"
-      },
-      "affected": [
-        {
-          "vendor": "Splunk",
-          "product": "Enterprise",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Splunk",
-          "product": "Splunk",
-          "versions": ">= 10.0.0, < 10.0.7"
-        },
-        {
-          "vendor": "Splunk",
-          "product": "Splunk",
-          "versions": ">= 10.2.0, < 10.2.4"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-306",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)",
-          "source": "watchTowr Labs",
-          "url": "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
-          "published": "2026-06-12"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://advisory.splunk.com/advisories/SVD-2026-0603",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-20253"
-        ],
-        "pocs": [
-          "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20253"
-        ],
-        "writeups": [
-          "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-48907",
-      "title": "Widget Factory Joomla Content Editor Improper Access Control Vulnerability",
-      "summary": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for upload and execution of PHP code via the creation of new editor profiles for unauthenticated users.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.8544,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-05",
-        "kev_added": "2026-06-16",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Widget Factory",
-          "product": "Joomla Content Editor",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Widgetfactorylimited",
-          "product": "Jce",
-          "versions": "< 2.9.99.5"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-284",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48907",
-          "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48907"
-        ],
-        "writeups": [
-          "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites",
-          "https://www.joomlacontenteditor.net/support/changelog/editor",
-          "https://www.joomlacontenteditor.net/"
         ]
       }
     },
@@ -13425,6 +13234,57 @@
           "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
           "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
           "https://support.checkpoint.com/results/sk/sk185033?_gl=1*1wqeqhc*_gcl_au*MTI1MzE5MjI2LjE3ODA5MzQ1NTM"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-48907",
+      "title": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for u...",
+      "summary": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for upload and execution of PHP code via the creation of new editor profiles for unauthenticated users.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.8544,
+        "is_kev": false,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-06-05",
+        "kev_added": null,
+        "last_updated": "2026-12-29T23:31:45Z"
+      },
+      "affected": [
+        {
+          "vendor": "Widget Factory",
+          "product": "Joomla Content Editor",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Widgetfactorylimited",
+          "product": "Jce",
+          "versions": "< 2.9.99.5"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "CWE-284"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48907",
+          "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48907"
+        ],
+        "writeups": [
+          "https://www.joomlacontenteditor.net/news/jce-security-update-and-a-free-patch-for-older-sites",
+          "https://www.joomlacontenteditor.net/support/changelog/editor",
+          "https://www.joomlacontenteditor.net/"
         ]
       }
     },
@@ -14110,6 +13970,114 @@
       }
     },
     {
+      "cve_id": "CVE-2026-52728",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "severity": {
+        "cvss_score": 7.2,
+        "epss_score": 0.0069,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-23",
+        "kev_added": "2026-12-29",
+        "last_updated": "2026-12-29T23:31:45Z"
+      },
+      "affected": [
+        {
+          "vendor": "pluginsGLPI",
+          "product": "GenericObject",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Glpi-Project",
+          "product": "Genericobject",
+          "versions": ">= 2.12.0, < 2.14.15"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-78",
+        "CWE-94",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+          "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
+        ],
+        "writeups": [
+          "https://github.com/pluginsGLPI/genericobject/blob/2.14.15/CHANGELOG.md",
+          "https://github.com/pluginsGLPI/genericobject/releases/tag/2.14.15"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149358",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "severity": {
+        "cvss_score": null,
+        "epss_score": null,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-29",
+        "kev_added": "2026-12-29",
+        "last_updated": "2026-12-29T23:31:45Z"
+      },
+      "affected": [
+        {
+          "vendor": "CAREL",
+          "product": "boss Supervisors",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-1391",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-29"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+          "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": []
+      }
+    },
+    {
       "cve_id": "CVE-2026-155261",
       "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
       "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
@@ -14399,7 +14367,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-29T23:31:45Z"
       },
       "affected": [
         {
@@ -14420,8 +14388,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78",
-        "research-feed"
+        "CWE-78"
       ],
       "attributions": [],
       "articles": [
@@ -14568,7 +14535,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-29T23:31:45Z"
       },
       "affected": [
         {
@@ -14584,8 +14551,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-798",
-        "research-feed"
+        "CWE-798"
       ],
       "attributions": [],
       "articles": [
@@ -14623,7 +14589,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-29T23:31:45Z"
       },
       "affected": [
         {
@@ -14644,8 +14610,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-863",
-        "research-feed"
+        "CWE-863"
       ],
       "attributions": [],
       "articles": [
@@ -20101,60 +20066,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-54420",
-      "title": "LiteSpeed cPanel Plugin UNIX Symbolic Link (Symlink) Following Vulnerability",
-      "summary": "LiteSpeed cPanel plugin contains a UNIX symbolic link (Symlink) following vulnerability that could allow a user with FTP or web shell access on a shared hosting server running CloudLinux/CageFS.",
-      "severity": {
-        "cvss_score": 8.5,
-        "epss_score": 0.0144,
-        "is_kev": true,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-06-14",
-        "kev_added": "2026-06-15",
-        "last_updated": "2026-12-22T08:49:51Z"
-      },
-      "affected": [
-        {
-          "vendor": "LiteSpeed",
-          "product": "cPanel Plugin",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Litespeedtech",
-          "product": "Litespeed Cpanel Plugin",
-          "versions": "< 2.4.8"
-        },
-        {
-          "vendor": "Litespeedtech",
-          "product": "Litespeed Whm Plugin",
-          "versions": "< 5.3.2.0"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-61"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-54420",
-          "https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-54420"
-        ],
-        "writeups": [
-          "https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/",
-          "https://www.litespeedtech.com/products/litespeed-web-server/control-panel-support/cpanel"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-160591",
       "title": "Vim is an open source, command line text editor",
       "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
@@ -20479,7 +20390,7 @@
       "dates": {
         "published": "2026-08-27",
         "kev_added": null,
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-29T23:31:45Z"
       },
       "affected": [],
       "tags": [
@@ -20488,6 +20399,12 @@
       ],
       "attributions": [],
       "articles": [
+        {
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "published": "2026-12-29"
+        },
         {
           "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
           "source": "The Hacker News",
@@ -20502,6 +20419,7 @@
         ],
         "pocs": [],
         "writeups": [
+          "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
           "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
           "https://github.com/bytedance/UI-TARS-desktop",
           "https://github.com/bytedance/UI-TARS-desktop/blob/e9f3387288da4af2ad99972da2ac916cdabce093/packages/agent-infra/mcp-http-server/src/startServer.ts#L263",
