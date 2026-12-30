@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:31:55Z",
+  "generated_at": "2026-12-30T06:13:08Z",
   "count": 296,
   "sources": [
     "CISA KEV",
@@ -24,7 +24,7 @@
       "dates": {
         "published": "2020-10-07",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-29T23:31:45Z"
+        "last_updated": "2026-12-30T06:13:03Z"
       },
       "affected": [
         {
@@ -47,6 +47,12 @@
       "attributions": [],
       "articles": [
         {
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "published": "2026-12-30"
+        },
+        {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "source": "CISA Advisories",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -67,7 +73,8 @@
         ],
         "writeups": [
           "https://www.glpi-project.org/en/glpi-9-5-2",
-          "https://github.com/glpi-project/glpi/security"
+          "https://github.com/glpi-project/glpi/security",
+          "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
         ]
       }
     },
@@ -14535,7 +14542,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-29T23:31:45Z"
+        "last_updated": "2026-12-30T06:13:03Z"
       },
       "affected": [
         {
@@ -14551,7 +14558,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-798"
+        "CWE-798",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
