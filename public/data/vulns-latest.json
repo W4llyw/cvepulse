@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T06:13:08Z",
-  "count": 296,
+  "generated_at": "2026-12-30T23:52:01Z",
+  "count": 298,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -12,19 +12,331 @@
   ],
   "vulnerabilities": [
     {
+      "cve_id": "CVE-2026-160619",
+      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0148,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-29",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "PaperCut",
+          "product": "MF",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.8"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.8"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-502",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+        ],
+        "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "severity": {
+        "cvss_score": 9.2,
+        "epss_score": 0.0081,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "versions": "See vendor advisory"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-290",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        },
+        {
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "published": "2026-12-24"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+          "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "https://support.trellix.com/s/article/000015975"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107105",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.008,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Trellix",
+          "product": "Endpoint Security Hx Server",
+          "versions": "<= 10.0.5"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-288",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.trellix.com/trust/information-security/security-advisory/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+        ],
+        "writeups": [
+          "https://support.trellix.com/s/article/000015975"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0076,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-10",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 25.0.14"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.7"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 25.0.14"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.7"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-1390",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+        ],
+        "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-13403",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0068,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Trellix",
+          "product": "Endpoint Security Hx Server",
+          "versions": "<= 10.0.5"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-918",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+        ],
+        "writeups": [
+          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+          "https://support.trellix.com/s/article/000015975"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2020-15175",
       "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
       "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.6986,
+        "epss_score": 0.6975,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2020-10-07",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-30T06:13:03Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -84,14 +396,14 @@
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0295,
+        "epss_score": 0.0626,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-28",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-29T23:31:45Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -145,14 +457,14 @@
       "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0881,
+        "epss_score": 0.0936,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -225,14 +537,14 @@
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0267,
+        "epss_score": 0.027,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -411,7 +723,7 @@
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -427,8 +739,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-470",
-        "research-feed"
+        "CWE-470"
       ],
       "attributions": [],
       "articles": [
@@ -534,7 +845,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-22T17:32:25Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -555,8 +866,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-434",
-        "research-feed"
+        "CWE-434"
       ],
       "attributions": [],
       "articles": [
@@ -2288,14 +2598,14 @@
       "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.0086,
+        "epss_score": 0.0088,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-05-13",
         "kev_added": "2026-12-16",
-        "last_updated": "2026-12-22T08:49:51Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -4143,14 +4453,14 @@
       "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.9387,
+        "epss_score": 0.9423,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-11-26",
         "kev_added": "2026-11-24",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -4512,14 +4822,14 @@
       "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.9948,
+        "epss_score": 0.9969,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-11-06",
         "kev_added": "2026-11-18",
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -8651,7 +8961,7 @@
       "dates": {
         "published": "2026-08-19",
         "kev_added": "2026-09-09",
-        "last_updated": "2026-12-21T08:49:45Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -8693,10 +9003,18 @@
       "tags": [
         "cisa-kev",
         "CWE-288",
-        "high-epss"
+        "high-epss",
+        "research-feed"
       ],
       "attributions": [],
-      "articles": [],
+      "articles": [
+        {
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "published": "2026-12-30"
+        }
+      ],
       "references": {
         "advisories": [
           "https://support.citrix.com/external/article/CTX696939/netscaler-adc-and-netscaler-gateway-secu.html",
@@ -8708,7 +9026,9 @@
         "pocs": [
           "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-19490"
         ],
-        "writeups": []
+        "writeups": [
+          "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        ]
       }
     },
     {
@@ -9886,14 +10206,14 @@
       "summary": "Gitea contains a code injection vulnerability that allows an attacker with repository write access to send a malicious patch to the diffpatch API endpoint to plant an executable Git hook and run shell commands as the Gitea service account.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.9905,
+        "epss_score": 0.9668,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-08-26",
         "kev_added": "2026-08-25",
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -11919,60 +12239,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-48282",
-      "title": "Adobe ColdFusion Path Traversal Vulnerability",
-      "summary": "Adobe ColdFusion contains a path traversal vulnerability that could lead to arbitrary code execution in the context of the current user.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.9982,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-30",
-        "kev_added": "2026-07-07",
-        "last_updated": "2026-12-26T18:50:40Z"
-      },
-      "affected": [
-        {
-          "vendor": "Adobe",
-          "product": "ColdFusion",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Adobe",
-          "product": "Coldfusion",
-          "versions": "2023"
-        },
-        {
-          "vendor": "Adobe",
-          "product": "Coldfusion",
-          "versions": "2025"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-22",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48282",
-          "https://helpx.adobe.com/security/products/coldfusion/apsb26-68.html"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48282"
-        ],
-        "writeups": [
-          "https://helpx.adobe.com/security/products/coldfusion/apsb26-68.html"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-48908",
       "title": "JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability",
       "summary": "JoomShaper SP Page Builder contains an unrestricted upload of file with dangerous type vulnerability that allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.",
@@ -12127,876 +12393,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-45659",
-      "title": "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability",
-      "summary": "Microsoft SharePoint Server contains a deserialization of untrusted data vulnerability which allows an authorized attacker to execute code over a network.",
-      "severity": {
-        "cvss_score": 8.8,
-        "epss_score": 0.7891,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-05-22",
-        "kev_added": "2026-07-01",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Microsoft",
-          "product": "SharePoint Server",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Sharepoint Server",
-          "versions": "< 16.0.19725.20280"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Sharepoint Server",
-          "versions": "2016"
-        },
-        {
-          "vendor": "Microsoft",
-          "product": "Sharepoint Server",
-          "versions": "2019"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "ransomware",
-        "CWE-502",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45659",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-45659"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45659"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2026-48558",
-      "title": "SimpleHelp Authentication Bypass Vulnerability",
-      "summary": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow. When OIDC authentication is configured, identity tokens submitted during login are accepted without verifying their cryptographic signature. In a vulnerable configuration, a remote, unauthenticated attacker can submit a forged token containing arbitrary identity claims to obtain a fully authenticated technician session. In some configurations, this may also allow bypass of multi-factor authentication.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.8025,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-12",
-        "kev_added": "2026-06-29",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "SimpleHelp",
-          "product": "SimpleHelp",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Simple-Help",
-          "product": "Simplehelp",
-          "versions": "< 5.5.16"
-        },
-        {
-          "vendor": "Simple-Help",
-          "product": "Simplehelp",
-          "versions": "6.0"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-347",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-48558",
-          "https://simple-help.com/security/simplehelp-security-update-2026-05"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48558"
-        ],
-        "writeups": [
-          "https://simple-help.com/security/simplehelp-security-update-2026-05",
-          "https://horizon3.ai/attack-research/disclosures/cve-2026-48558-simplehelp-authentication-bypass-iocs/",
-          "https://simple-help.com/release-news",
-          "https://blackpointcyber.com/blog/a-djinn-in-the-machine-taskweavers-node-js-intrusion-chain/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-20230",
-      "title": "Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability",
-      "summary": "Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) contain a server-side request forgery (SSRF) Vulnerability that could allow an unauthenticated, remote attacker to write files to the underlying operating system that could be used later to elevate to root.",
-      "severity": {
-        "cvss_score": 8.6,
-        "epss_score": 0.8853,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-03",
-        "kev_added": "2026-06-25",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Cisco",
-          "product": "Unified Communications Manager",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Unified Communications Manager",
-          "versions": ">= 14.0, < 14su6"
-        },
-        {
-          "vendor": "Cisco",
-          "product": "Unified Communications Manager",
-          "versions": ">= 15.0, <= 15su4a"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-918",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-cucm-ssrf-cXPnHcW.html",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-20230",
-          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW"
-        ],
-        "pocs": [
-          "https://denizhalil.com/2026/06/12/cve-2026-20230-cisco-unified-cm-ssrf/",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20230"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2026-12569",
-      "title": "PTC Windchill and FlexPLM Improper Input Validation Vulnerability",
-      "summary": "PTC Windchill and FlexPLM contains an improper input validation vulnerability allowing an unauthenticated, remote attacker to execute arbitrary code by sending a malicious request to the network.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.4605,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-18",
-        "kev_added": "2026-06-25",
-        "last_updated": "2026-12-21T19:48:35Z"
-      },
-      "affected": [
-        {
-          "vendor": "PTC",
-          "product": "Windchill and FlexPLM",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "<= 11.0m030"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "11.1m020"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "11.2.1.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "12.0.0.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "12.0.2.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "12.1.3.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "13.0.2.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Flexplm",
-          "versions": "13.0.3.0"
-        },
-        {
-          "vendor": "Ptc",
-          "product": "Windchill Pdmlink",
-          "versions": "< 11.0m030"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "ransomware",
-        "CWE-20",
-        "CWE-502"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-12569"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-12569"
-        ],
-        "writeups": [
-          "https://www.ptc.com/en/support/article/CS473270"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-34910",
-      "title": "Ubiquiti UniFi OS Improper Input Validation Vulnerability",
-      "summary": "Ubiquiti UniFi OS contains an improper input validation vulnerability which could allow a malicious actor with access to the network to conduct command injection.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.9073,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-05-22",
-        "kev_added": "2026-06-23",
-        "last_updated": "2026-12-26T18:50:40Z"
-      },
-      "affected": [
-        {
-          "vendor": "Ubiquiti",
-          "product": "UniFi OS",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Os Server",
-          "versions": "< 5.0.8"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Industrial Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Special Edition Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Fortress Gateway Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Wall Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Express 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Instant Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Ultra Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Fiber Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 5G Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Core Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Key Plus Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Enterprise Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Beast Firmware",
-          "versions": "< 5.1.11"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 2 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 8 Firmware",
-          "versions": "< 5.1.10"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-20",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-34910"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34910",
-          "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2026-34909",
-      "title": "Ubiquiti UniFi OS Path Traversal Vulnerability",
-      "summary": "Ubiquiti UniFi OS contains a path traversal vulnerability which could allow a malicious actor with access to the network to access files on the underlying system that could be manipulated to access an underlying account.",
-      "severity": {
-        "cvss_score": 10.0,
-        "epss_score": 0.8987,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-05-22",
-        "kev_added": "2026-06-23",
-        "last_updated": "2026-12-26T18:50:40Z"
-      },
-      "affected": [
-        {
-          "vendor": "Ubiquiti",
-          "product": "UniFi OS",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Os Server",
-          "versions": "< 5.0.8"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Industrial Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Special Edition Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Pro Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Fortress Gateway Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Wall Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Express 7 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder Instant Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Ultra Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Gateway Fiber Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Router 5G Max Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Enterprise Network Video Recorder Core Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloud Key Plus Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Cloudkey Enterprise Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Network Video Recorder G2 Pro Firmware",
-          "versions": "< 5.1.12"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Dream Machine Beast Firmware",
-          "versions": "< 5.1.11"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 2 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 4 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unas Pro 8 Firmware",
-          "versions": "< 5.1.10"
-        },
-        {
-          "vendor": "Ui",
-          "product": "Unifi Express Firmware",
-          "versions": "< 4.0.14"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-22",
-        "high-epss"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-34909"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34909",
-          "https://www.pwndefend.com/2026/06/09/cve-2026-34910-exploitation-itw-building-a-botnet-mirai/"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2025-67038",
-      "title": "Lantronix EDS5000 Code Injection Vulnerability",
-      "summary": "Lantronix EDS5000 contains a code injection vulnerability that could allow attackers to inject arbitrary OS commands into the username parameter. Injected commands are executed with root privileges.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.2066,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-03-11",
-        "kev_added": "2026-06-23",
-        "last_updated": "2026-12-26T18:50:40Z"
-      },
-      "affected": [
-        {
-          "vendor": "Lantronix",
-          "product": "EDS5000",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "Eds5008 Firmware",
-          "versions": "< 2.2.0.0r1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "Eds5016 Firmware",
-          "versions": "< 2.2.0.0r1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "Eds5032 Firmware",
-          "versions": "< 2.2.0.0r1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G526Gp12S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G526Gp17S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G526Gp1Cs Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G526Gp1Asg Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G526Gp1As Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G527Gp22S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G527Gp27S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G527Gp2As Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G527Gp2Asg Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G528Gp2Fs Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G528Gp2Fsg Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "G528Gp2Fsgc Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X300F202S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X303F202S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X304G00As Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X304G000S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X304G002S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X304G007S Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "X304G00Cs Firmware",
-          "versions": "< 2.6.0.4R6"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E228G002S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E228G004S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E228G00Cb28 Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E228G00Cs Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E213F102S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E214F002S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E214F00Cs Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E214G000S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E214G001S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E218F004S Firmware",
-          "versions": "< 3.21.0.0R1"
-        },
-        {
-          "vendor": "Lantronix",
-          "product": "E218G107S Firmware",
-          "versions": "< 3.21.0.0R1"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-78",
-        "CWE-94"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2025-67038",
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-069-02",
-          "https://www.lantronix.com/technical-support/security-updates/vulnerability-disclosure-policy/vulnerability-library/?_gl=16c8bez_upMQ.._gaMzQwNjk5ODI5LjE3ODI5MTM3NTk._ga_M2G6RLT5L3*czE3ODI5MTM3NTgkbzEkZzAkdDE3ODI5MTM3NTgkajYwJGwwJGgw"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-67038"
-        ],
-        "writeups": [
-          "https://ltrxdev.atlassian.net/wiki/spaces/LTRXTS/pages/2538438657/Latest+Firmware+for+the+EDS5000+series+EDS5008+EDS5016+EDS5032",
-          "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-069-02.json"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-98432",
       "title": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an...",
       "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: free inet_opt and ireq_opt after an RCU grace period\n\ntcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the\nchild socket (newinet->inet_opt) without copying it.\n\nAnother cpu can concurrently process a retransmitted SYN for the same\nrequest socket, and send a SYNACK from tcp_check_req().\ntcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt\nunder rcu_read_lock() only, and ip_build_and_send_pkt() and\nip_options_build() then read opt->optlen twice.\n\nNote that the SYNACK timer itself is not an issue: it holds a\nreference on its request socket, and inet_csk_reqsk_queue_drop()\ncalls timer_delete_sync() before the child can be freed.\n\nSince commit 079096f103fa (\"tcp/dccp: install syn_recv requests\ninto ehash table\"), request sockets are processed without holding\nthe listener lock, so nothing prevents the child socket from being\nfreed while the SYNACK is still being built. TCP child sockets do\nnot have SOCK_RCU_FREE, and inet_sock_destruct() frees inet_opt\nwith a plain kfree(), leading to a use-after-free in\nip_options_build().\n\nA similar issue exists with request socket migration\n(net.ipv4.tcp_migrate_req=1, or a BPF_SK_REUSEPORT_SELECT_OR_MIGRATE\nprogram). reqsk_timer_handler() clones the request socket with\ninet_reqsk_clone(), so that the old request socket and its clone\nshare the same ireq_opt, then reqsk_migrate_reset() clears the\npointer in the old one. Another cpu holding a reference on the old\nrequest socket can still be using these options (sending a SYNACK,\nor creating a child in tcp_v4_syn_recv_sock()) when the clone is\nfreed, and tcp_v4_reqsk_destructor() also uses a plain kfree().\n\nReaders already use RCU, and other paths replacing inet_opt\n(do_ip_setsockopt(), cipso_v4_sock_setattr()...) already use\nkfree_rcu(). Use kfree_rcu() in inet_sock_destruct() and\ntcp_v4_reqsk_destructor() as well.\n\nIPv6 is not affected by the first issue, because tcp_v6_syn_recv_sock()\nduplicates the options. tcp_v6_reqsk_destructor() has the same\nmigration issue with ipv6_opt, which is only set by CALIPSO. This\nwill be addressed in a separate patch.",
@@ -13148,6 +12544,117 @@
         "pocs": [],
         "writeups": [
           "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3137947"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-48282",
+      "title": "Adobe ColdFusion contains a path traversal vulnerability that could lead to arbitrary code execution in the co...",
+      "summary": "Adobe ColdFusion contains a path traversal vulnerability that could lead to arbitrary code execution in the context of the current user.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.9982,
+        "is_kev": false,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-06-30",
+        "kev_added": null,
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Adobe",
+          "product": "ColdFusion",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Coldfusion",
+          "versions": "2023"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Coldfusion",
+          "versions": "2025"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "CWE-22"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48282",
+          "https://helpx.adobe.com/security/products/coldfusion/apsb26-68.html"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48282"
+        ],
+        "writeups": [
+          "https://helpx.adobe.com/security/products/coldfusion/apsb26-68.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-48558",
+      "title": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow",
+      "summary": "SimpleHelp contains an authentication bypass vulnerability in the OIDC authentication flow. When OIDC authentication is configured, identity tokens submitted during login are accepted without verifying their cryptographic signature. In a vulnerable configuration, a remote, unauthenticated attacker can submit a forged token containing arbitrary identity claims to obtain a fully authenticated technician session. In some configurations, this may also allow bypass of multi-factor authentication.",
+      "severity": {
+        "cvss_score": 10.0,
+        "epss_score": 0.8025,
+        "is_kev": false,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-06-12",
+        "kev_added": null,
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "SimpleHelp",
+          "product": "SimpleHelp",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Simple-Help",
+          "product": "Simplehelp",
+          "versions": "< 5.5.16"
+        },
+        {
+          "vendor": "Simple-Help",
+          "product": "Simplehelp",
+          "versions": "6.0"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "CWE-347"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-48558",
+          "https://simple-help.com/security/simplehelp-security-update-2026-05"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48558"
+        ],
+        "writeups": [
+          "https://simple-help.com/security/simplehelp-security-update-2026-05",
+          "https://horizon3.ai/attack-research/disclosures/cve-2026-48558-simplehelp-authentication-bypass-iocs/",
+          "https://simple-help.com/release-news",
+          "https://blackpointcyber.com/blog/a-djinn-in-the-machine-taskweavers-node-js-intrusion-chain/"
         ]
       }
     },
@@ -13538,14 +13045,14 @@
       "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),\nso later paths that may modify packet data can first make a private\ncopy. The IPv4/IPv6 datagram append paths did not set this flag when\nsplicing pages into UDP skbs.\n\nThat leaves an ESP-in-UDP packet made from shared pipe pages looking\nlike an ordinary uncloned nonlinear skb. ESP input then takes the no-COW\nfast path for uncloned skbs without a frag_list and decrypts in place\nover data that is not owned privately by the skb.\n\nMark IPv4/IPv6 datagram splice frags with SKBFL_SHARED_FRAG, matching\nTCP. Also make ESP input fall back to skb_cow_data() when the flag is\npresent, so ESP does not decrypt externally backed frags in place.\nPrivate nonlinear skb frags still use the existing fast path.\n\nThis intentionally does not change ESP output. In esp_output_head(),\nthe path that appends the ESP trailer to existing skb tailroom without\ncalling skb_cow_data() is not reachable for nonlinear skbs:\nskb_tailroom() returns zero when skb->data_len is nonzero, while ESP\ntailen is positive. Thus ESP output will either use the separate\ndestination-frag path or fall back to skb_cow_data().",
       "severity": {
         "cvss_score": 8.8,
-        "epss_score": 0.9941,
+        "epss_score": 0.9976,
         "is_kev": false,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-05-08",
         "kev_added": null,
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -13977,19 +13484,240 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149566",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "severity": {
+        "cvss_score": 7.2,
+        "epss_score": 0.0126,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-17",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Broadcom",
+          "product": "VMware vCenter",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.0, < 9.0.2.0400"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": ">= 9.1, < 9.1.2.0100"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Vcenter Server",
+          "versions": "8.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Cloud Foundation",
+          "versions": ">= 5.0, <= 5.2.5"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Telco Cloud Infrastructure",
+          "versions": "3.0"
+        },
+        {
+          "vendor": "Vmware",
+          "product": "Telco Cloud Platform",
+          "versions": ">= 3.0, <= 5.2"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-78",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+        ],
+        "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-160618",
+      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "severity": {
+        "cvss_score": 4.9,
+        "epss_score": 0.0061,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-29",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "PaperCut",
+          "product": "NG/MF",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.8"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.8"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-73",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+        ],
+        "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-160616",
+      "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "severity": {
+        "cvss_score": 6.5,
+        "epss_score": 0.0054,
+        "is_kev": true,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-29",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.8"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 25.0.15"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.8"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-1220",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+        ],
+        "writeups": []
+      }
+    },
+    {
       "cve_id": "CVE-2026-52728",
       "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
       "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.0069,
+        "epss_score": 0.0211,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-29T23:31:45Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14090,14 +13818,14 @@
       "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.014,
+        "epss_score": 0.016,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14156,7 +13884,7 @@
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-28T16:47:38Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14167,8 +13895,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-89",
-        "research-feed"
+        "CWE-89"
       ],
       "attributions": [],
       "articles": [
@@ -14210,7 +13937,7 @@
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-25T19:48:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14221,8 +13948,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-203",
-        "research-feed"
+        "CWE-203"
       ],
       "attributions": [],
       "articles": [
@@ -14263,7 +13989,7 @@
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-25T19:48:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14274,8 +14000,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-89",
-        "research-feed"
+        "CWE-89"
       ],
       "attributions": [],
       "articles": [
@@ -14319,7 +14044,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14335,8 +14060,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-78",
-        "research-feed"
+        "CWE-78"
       ],
       "attributions": [],
       "articles": [
@@ -14487,7 +14211,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14503,8 +14227,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-89",
-        "research-feed"
+        "CWE-89"
       ],
       "attributions": [],
       "articles": [
@@ -14542,7 +14265,7 @@
       "dates": {
         "published": "2026-12-18",
         "kev_added": "2026-12-18",
-        "last_updated": "2026-12-30T06:13:03Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -14558,8 +14281,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-798",
-        "research-feed"
+        "CWE-798"
       ],
       "attributions": [],
       "articles": [
@@ -20074,6 +19796,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-162355",
+      "title": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name...",
+      "summary": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+      "severity": {
+        "cvss_score": 9.6,
+        "epss_score": 0.0052,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-30",
+        "kev_added": null,
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [],
+      "tags": [
+        "research-feed",
+        "CWE-73"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-162355",
+          "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-160591",
       "title": "Vim is an open source, command line text editor",
       "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
@@ -20111,46 +19873,6 @@
         "writeups": [
           "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
           "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-155101",
-      "title": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated ...",
-      "summary": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0883,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-22",
-        "kev_added": null,
-        "last_updated": "2026-12-25T19:48:31Z"
-      },
-      "affected": [],
-      "tags": [
-        "research-feed",
-        "CWE-178"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "published": "2026-12-23"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "https://jira.mongodb.org/browse/CLOUDP-483114"
         ]
       }
     },
@@ -20235,46 +19957,6 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-107101",
-      "title": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5",
-      "summary": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-      "severity": {
-        "cvss_score": 9.2,
-        "epss_score": 0.0081,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-14",
-        "kev_added": null,
-        "last_updated": "2026-12-25T19:48:31Z"
-      },
-      "affected": [],
-      "tags": [
-        "research-feed",
-        "CWE-290"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "published": "2026-12-24"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "https://support.trellix.com/s/article/000015975"
         ]
       }
     },
@@ -20391,14 +20073,14 @@
       "summary": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.",
       "severity": {
         "cvss_score": 10.0,
-        "epss_score": 0.0055,
+        "epss_score": 0.0056,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-08-27",
         "kev_added": null,
-        "last_updated": "2026-12-29T23:31:45Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [],
       "tags": [
@@ -20803,6 +20485,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-45659",
+      "title": "Microsoft SharePoint Server contains a deserialization of untrusted data vulnerability which allows an authori...",
+      "summary": "Microsoft SharePoint Server contains a deserialization of untrusted data vulnerability which allows an authorized attacker to execute code over a network.",
+      "severity": {
+        "cvss_score": 8.8,
+        "epss_score": 0.7891,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-05-22",
+        "kev_added": null,
+        "last_updated": "2026-12-30T23:51:49Z"
+      },
+      "affected": [
+        {
+          "vendor": "Microsoft",
+          "product": "SharePoint Server",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "< 16.0.19725.20280"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2016"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Sharepoint Server",
+          "versions": "2019"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "ransomware",
+        "CWE-502"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45659",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-45659"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45659"
+        ],
+        "writeups": []
+      }
+    },
+    {
       "cve_id": "CVE-2026-42897",
       "title": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Ser...",
       "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
@@ -20857,14 +20597,14 @@
       "summary": "NGINX Plus and NGINX Open Source have a vulnerability in the ngx_http_rewrite_module module. This vulnerability exists when the rewrite directive is followed by a rewrite, if, or set directive and an unnamed Perl-Compatible Regular Expression (PCRE) capture (for example, $1, $2) with a replacement string that includes a question mark (?). An unauthenticated attacker along with conditions beyond its control can exploit this vulnerability by sending crafted HTTP requests. This may cause a heap buffer overflow in the NGINX worker process leading to a restart. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.  Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
       "severity": {
         "cvss_score": 8.1,
-        "epss_score": 0.7106,
+        "epss_score": 0.7159,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-05-13",
         "kev_added": null,
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
@@ -21612,14 +21352,14 @@
       "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack_reasm: do not set transport header to fragment header\n\nnf_ct_frag6_reasm() resets the transport header to the fragment header,\nthis is confusing the stack in case an IPv6 extension header precedes\nthe fragment header.\n\nDo not use the transport header when dealing with fragments, simply\nadjust the transport header after the frag_hdr is removed on reassembly\nif it was set.\n\nHeavily based on patch by Ryosuke Iwahashi.",
       "severity": {
         "cvss_score": null,
-        "epss_score": 0.0029,
+        "epss_score": 0.0083,
         "is_kev": false,
         "priority_tier": "low"
       },
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-29T17:57:31Z"
+        "last_updated": "2026-12-30T23:51:49Z"
       },
       "affected": [
         {
