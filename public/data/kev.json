@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:52:01Z",
+  "generated_at": "2026-12-31T02:37:40Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -662,7 +662,7 @@
       "dates": {
         "published": "2026-12-21",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-28T16:47:38Z"
+        "last_updated": "2026-12-31T02:37:34Z"
       },
       "affected": [
         {
@@ -673,8 +673,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-306",
-        "research-feed"
+        "CWE-306"
       ],
       "attributions": [],
       "articles": [
