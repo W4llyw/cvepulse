@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T12:16:17Z",
-  "count": 298,
+  "generated_at": "2026-12-31T19:53:22Z",
+  "count": 299,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -12,19 +12,86 @@
   ],
   "vulnerabilities": [
     {
+      "cve_id": "CVE-2026-160777",
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0145,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-28",
+        "kev_added": "2026-12-31",
+        "last_updated": "2026-12-31T19:53:17Z"
+      },
+      "affected": [
+        {
+          "vendor": "Halo Service Solutions",
+          "product": "HaloPSA",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Usehalo",
+          "product": "Halopsa",
+          "versions": "< 2.250.115"
+        },
+        {
+          "vendor": "Usehalo",
+          "product": "Halopsa",
+          "versions": ">= 2.251.0, < 2.264.9"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-288",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "published": "2026-12-31"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+          "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+        ],
+        "pocs": [
+          "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+          "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell",
+          "https://www.huntress.com/blog/halo2shell-halopsa",
+          "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
+        ],
+        "writeups": [
+          "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+          "https://blog.previdian.com/halo2shell-halopsa/"
+        ]
+      }
+    },
+    {
       "cve_id": "CVE-2026-160619",
       "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
       "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0148,
+        "epss_score": 0.0389,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-29",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -82,19 +149,204 @@
       }
     },
     {
-      "cve_id": "CVE-2026-107101",
-      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "cve_id": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
       "severity": {
-        "cvss_score": 9.2,
-        "epss_score": 0.0081,
+        "cvss_score": 9.8,
+        "epss_score": 0.0169,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-10",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-31T19:53:17Z"
+      },
+      "affected": [
+        {
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": "< 25.0.14"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Mf",
+          "versions": ">= 26.0.2, < 26.0.7"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": "< 25.0.14"
+        },
+        {
+          "vendor": "Papercut",
+          "product": "Papercut Ng",
+          "versions": ">= 26.0.2, < 26.0.7"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-1390",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+        ],
+        "writeups": []
+      }
+    },
+    {
+      "cve_id": "CVE-2026-13403",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.0167,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-14",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-31T12:16:11Z"
+        "last_updated": "2026-12-31T19:53:17Z"
+      },
+      "affected": [
+        {
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Trellix",
+          "product": "Endpoint Security Hx Server",
+          "versions": "<= 10.0.5"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-918",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+        ],
+        "writeups": [
+          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+          "https://support.trellix.com/s/article/000015975"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107105",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "severity": {
+        "cvss_score": 9.1,
+        "epss_score": 0.014,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-31T19:53:17Z"
+      },
+      "affected": [
+        {
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Trellix",
+          "product": "Endpoint Security Hx Server",
+          "versions": "<= 10.0.5"
+        }
+      ],
+      "tags": [
+        "cisa-kev",
+        "CWE-288",
+        "research-feed"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "source": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "published": "2026-12-30"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://www.trellix.com/trust/information-security/security-advisory/",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        ],
+        "pocs": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+        ],
+        "writeups": [
+          "https://support.trellix.com/s/article/000015975"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "severity": {
+        "cvss_score": 9.2,
+        "epss_score": 0.0135,
+        "is_kev": true,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": "2026-12-30",
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -141,191 +393,6 @@
           "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
           "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
           "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "https://support.trellix.com/s/article/000015975"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-107105",
-      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
-      "severity": {
-        "cvss_score": 9.1,
-        "epss_score": 0.008,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-12-14",
-        "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
-      },
-      "affected": [
-        {
-          "vendor": "Trellix",
-          "product": "Trellix HX Console",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Trellix",
-          "product": "Endpoint Security Hx Server",
-          "versions": "<= 10.0.5"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-288",
-        "research-feed"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-30"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.trellix.com/trust/information-security/security-advisory/",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
-        ],
-        "writeups": [
-          "https://support.trellix.com/s/article/000015975"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-94182",
-      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
-      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0076,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-12-10",
-        "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
-      },
-      "affected": [
-        {
-          "vendor": "PaperCut",
-          "product": "PaperCut NG/MF",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Papercut",
-          "product": "Papercut Mf",
-          "versions": "< 25.0.14"
-        },
-        {
-          "vendor": "Papercut",
-          "product": "Papercut Mf",
-          "versions": ">= 26.0.2, < 26.0.7"
-        },
-        {
-          "vendor": "Papercut",
-          "product": "Papercut Ng",
-          "versions": "< 25.0.14"
-        },
-        {
-          "vendor": "Papercut",
-          "product": "Papercut Ng",
-          "versions": ">= 26.0.2, < 26.0.7"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-1390",
-        "research-feed"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-30"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
-        ],
-        "writeups": []
-      }
-    },
-    {
-      "cve_id": "CVE-2026-13403",
-      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.0068,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-12-14",
-        "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
-      },
-      "affected": [
-        {
-          "vendor": "Trellix",
-          "product": "Trellix HX Console",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Trellix",
-          "product": "Endpoint Security Hx Server",
-          "versions": "<= 10.0.5"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-918",
-        "research-feed"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-          "source": "CISA Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-          "published": "2026-12-30"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-          "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
-        ],
-        "pocs": [
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
-        ],
-        "writeups": [
-          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
           "https://support.trellix.com/s/article/000015975"
         ]
       }
@@ -544,14 +611,14 @@
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.027,
+        "epss_score": 0.0739,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-28",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -12296,58 +12363,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-56290",
-      "title": "Joomlack Page Builder Improper Access Control Vulnerability",
-      "summary": "Joomlack Page Builder contains an improper access control vulnerability that could allow for remote code execution via unauthenticated arbitrary file upload.",
-      "severity": {
-        "cvss_score": 9.8,
-        "epss_score": 0.8518,
-        "is_kev": true,
-        "priority_tier": "critical"
-      },
-      "dates": {
-        "published": "2026-06-29",
-        "kev_added": "2026-07-07",
-        "last_updated": "2026-12-21T08:49:45Z"
-      },
-      "affected": [
-        {
-          "vendor": "Joomlack",
-          "product": "Page Builder",
-          "versions": "See vendor advisory"
-        },
-        {
-          "vendor": "Joomlack",
-          "product": "Page Builder Ck",
-          "versions": "< 3.6.0"
-        }
-      ],
-      "tags": [
-        "cisa-kev",
-        "CWE-284",
-        "high-epss",
-        "CWE-434"
-      ],
-      "attributions": [],
-      "articles": [],
-      "references": {
-        "advisories": [
-          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-56290",
-          "https://forum.joomlack.fr/index.php/page-builder-ck/21627-nouvelle-version-de-pbck-et-joomla-3"
-        ],
-        "pocs": [
-          "https://mysites.guru/blog/pagebuilderck-unauthenticated-file-upload-rce/",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56290"
-        ],
-        "writeups": [
-          "https://www.joomlack.fr/en/joomla-extensions/page-builder-ck",
-          "https://www.joomlack.fr/"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-55255",
       "title": "Langflow Authorization Bypass Through User-Controlled Key Vulnerability",
       "summary": "Langflow contains an authorization bypass through user-controlled key vulnerability which allows an authenticated attacker to execute any flow belonging to another user by specifying the victim's flow ID in the request.",
@@ -12604,6 +12619,58 @@
         ],
         "writeups": [
           "https://helpx.adobe.com/security/products/coldfusion/apsb26-68.html"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-56290",
+      "title": "Joomlack Page Builder contains an improper access control vulnerability that could allow for remote code execu...",
+      "summary": "Joomlack Page Builder contains an improper access control vulnerability that could allow for remote code execution via unauthenticated arbitrary file upload.",
+      "severity": {
+        "cvss_score": 9.8,
+        "epss_score": 0.8518,
+        "is_kev": false,
+        "priority_tier": "critical"
+      },
+      "dates": {
+        "published": "2026-06-29",
+        "kev_added": null,
+        "last_updated": "2026-12-31T19:53:17Z"
+      },
+      "affected": [
+        {
+          "vendor": "Joomlack",
+          "product": "Page Builder",
+          "versions": "See vendor advisory"
+        },
+        {
+          "vendor": "Joomlack",
+          "product": "Page Builder Ck",
+          "versions": "< 3.6.0"
+        }
+      ],
+      "tags": [
+        "high-epss",
+        "cisa-kev",
+        "CWE-284",
+        "CWE-434"
+      ],
+      "attributions": [],
+      "articles": [],
+      "references": {
+        "advisories": [
+          "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+          "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-56290",
+          "https://forum.joomlack.fr/index.php/page-builder-ck/21627-nouvelle-version-de-pbck-et-joomla-3"
+        ],
+        "pocs": [
+          "https://mysites.guru/blog/pagebuilderck-unauthenticated-file-upload-rce/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56290"
+        ],
+        "writeups": [
+          "https://www.joomlack.fr/en/joomla-extensions/page-builder-ck",
+          "https://www.joomlack.fr/"
         ]
       }
     },
@@ -13495,14 +13562,14 @@
       "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.0126,
+        "epss_score": 0.0221,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -13575,14 +13642,14 @@
       "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
       "severity": {
         "cvss_score": 4.9,
-        "epss_score": 0.0061,
+        "epss_score": 0.0102,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-29",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -13645,14 +13712,14 @@
       "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
       "severity": {
         "cvss_score": 6.5,
-        "epss_score": 0.0054,
+        "epss_score": 0.0098,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-29",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -13697,12 +13764,12 @@
       ],
       "references": {
         "advisories": [
-          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
           "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
           "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
           "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
           "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-          "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+          "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
         ],
         "pocs": [
           "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
@@ -13943,7 +14010,7 @@
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-31T12:16:11Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
@@ -13954,8 +14021,7 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-203",
-        "research-feed"
+        "CWE-203"
       ],
       "attributions": [],
       "articles": [
@@ -19808,14 +19874,14 @@
       "summary": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
       "severity": {
         "cvss_score": 9.6,
-        "epss_score": 0.0052,
+        "epss_score": 0.0064,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-30",
         "kev_added": null,
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [],
       "tags": [
@@ -20555,14 +20621,14 @@
       "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
       "severity": {
         "cvss_score": 6.1,
-        "epss_score": 0.8154,
+        "epss_score": 0.8188,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-05-14",
         "kev_added": null,
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2026-12-31T19:53:17Z"
       },
       "affected": [
         {
