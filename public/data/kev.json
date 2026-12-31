@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:37:40Z",
+  "generated_at": "2026-12-31T12:16:17Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -94,7 +94,7 @@
       "dates": {
         "published": "2026-12-14",
         "kev_added": "2026-12-30",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T12:16:11Z"
       },
       "affected": [
         {
@@ -110,6 +110,12 @@
       ],
       "attributions": [],
       "articles": [
+        {
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "published": "2026-12-31"
+        },
         {
           "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
           "source": "CISA Advisories",
@@ -133,6 +139,7 @@
         "pocs": [],
         "writeups": [
           "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+          "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
           "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
           "https://support.trellix.com/s/article/000015975"
         ]
@@ -12845,7 +12852,7 @@
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2026-12-31T12:16:11Z"
       },
       "affected": [
         {
@@ -12856,7 +12863,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-203"
+        "CWE-203",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
