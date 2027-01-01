@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:53:22Z",
-  "count": 299,
+  "generated_at": "2027-01-01T09:42:49Z",
+  "count": 298,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -24,7 +24,7 @@
       "dates": {
         "published": "2026-12-28",
         "kev_added": "2026-12-31",
-        "last_updated": "2026-12-31T19:53:17Z"
+        "last_updated": "2027-01-01T09:42:46Z"
       },
       "affected": [
         {
@@ -51,6 +51,12 @@
       "attributions": [],
       "articles": [
         {
+          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "published": "2027-01-01"
+        },
+        {
           "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
           "source": "CISA Advisories",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -74,6 +80,7 @@
         ],
         "writeups": [
           "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+          "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
           "https://blog.previdian.com/halo2shell-halopsa/"
         ]
       }
@@ -14010,7 +14017,7 @@
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-31T19:53:17Z"
+        "last_updated": "2027-01-01T09:42:46Z"
       },
       "affected": [
         {
@@ -14021,7 +14028,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-203"
+        "CWE-203",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
@@ -20960,70 +20968,6 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-114015",
-      "title": "A certificate validation issue was addressed with improved certificate validation",
-      "summary": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
-      "severity": {
-        "cvss_score": 8.1,
-        "epss_score": 0.0153,
-        "is_kev": false,
-        "priority_tier": "medium"
-      },
-      "dates": {
-        "published": "2026-12-21",
-        "kev_added": null,
-        "last_updated": "2026-12-26T18:50:40Z"
-      },
-      "affected": [],
-      "tags": [
-        "research-feed",
-        "CWE-295"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "published": "2026-12-25"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-114015",
-          "https://support.apple.com/en-us/150281",
-          "https://support.apple.com/en-us/150282",
-          "https://support.apple.com/en-us/150283",
-          "https://support.apple.com/en-us/150284",
-          "https://support.apple.com/en-us/150285",
-          "https://support.apple.com/en-us/150286",
-          "https://support.apple.com/en-us/150287",
-          "https://support.apple.com/en-us/150288",
-          "https://support.apple.com/en-us/150289",
-          "https://support.apple.com/en-us/150290",
-          "https://support.apple.com/en-us/150291",
-          "https://support.apple.com/en-us/150292",
-          "https://support.apple.com/en-us/150293",
-          "https://support.apple.com/en-us/150294",
-          "https://support.apple.com/en-us/150298"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "http://seclists.org/fulldisclosure/2026/Dec/60",
-          "http://seclists.org/fulldisclosure/2026/Dec/61",
-          "http://seclists.org/fulldisclosure/2026/Dec/62",
-          "http://seclists.org/fulldisclosure/2026/Dec/64",
-          "http://seclists.org/fulldisclosure/2026/Dec/65",
-          "http://seclists.org/fulldisclosure/2026/Dec/66",
-          "http://seclists.org/fulldisclosure/2026/Dec/67",
-          "http://seclists.org/fulldisclosure/2026/Dec/68",
-          "http://seclists.org/fulldisclosure/2026/Dec/69",
-          "http://seclists.org/fulldisclosure/2026/Dec/73"
         ]
       }
     },

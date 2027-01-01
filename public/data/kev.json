@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:53:22Z",
+  "generated_at": "2027-01-01T09:42:49Z",
   "count": 250,
   "sources": [
     "CISA KEV",
@@ -24,7 +24,7 @@
       "dates": {
         "published": "2026-12-28",
         "kev_added": "2026-12-31",
-        "last_updated": "2026-12-31T19:53:17Z"
+        "last_updated": "2027-01-01T09:42:46Z"
       },
       "affected": [
         {
@@ -51,6 +51,12 @@
       "attributions": [],
       "articles": [
         {
+          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "published": "2027-01-01"
+        },
+        {
           "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
           "source": "CISA Advisories",
           "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -74,6 +80,7 @@
         ],
         "writeups": [
           "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+          "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
           "https://blog.previdian.com/halo2shell-halopsa/"
         ]
       }
@@ -12867,7 +12874,7 @@
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-23",
-        "last_updated": "2026-12-31T19:53:17Z"
+        "last_updated": "2027-01-01T09:42:46Z"
       },
       "affected": [
         {
@@ -12878,7 +12885,8 @@
       ],
       "tags": [
         "cisa-kev",
-        "CWE-203"
+        "CWE-203",
+        "research-feed"
       ],
       "attributions": [],
       "articles": [
