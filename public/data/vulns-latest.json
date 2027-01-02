@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:11:18Z",
-  "count": 298,
+  "generated_at": "2027-01-02T06:01:37Z",
+  "count": 299,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -20040,6 +20040,81 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
+        ]
+      }
+    },
+    {
+      "cve_id": "CVE-2026-132519",
+      "title": "An out-of-bounds write issue was addressed with improved bounds checking",
+      "summary": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+      "severity": {
+        "cvss_score": 8.8,
+        "epss_score": 0.0083,
+        "is_kev": false,
+        "priority_tier": "high"
+      },
+      "dates": {
+        "published": "2026-12-14",
+        "kev_added": null,
+        "last_updated": "2027-01-02T06:01:31Z"
+      },
+      "affected": [
+        {
+          "vendor": "Apple",
+          "product": "Safari",
+          "versions": "< 27.3"
+        },
+        {
+          "vendor": "Apple",
+          "product": "Ipados",
+          "versions": "< 26.7.4"
+        },
+        {
+          "vendor": "Apple",
+          "product": "Ipados",
+          "versions": ">= 27.0, < 27.3"
+        },
+        {
+          "vendor": "Apple",
+          "product": "Iphone Os",
+          "versions": "< 27.3"
+        },
+        {
+          "vendor": "Apple",
+          "product": "Macos",
+          "versions": "< 27.3"
+        },
+        {
+          "vendor": "Apple",
+          "product": "Visionos",
+          "versions": "< 27.3"
+        }
+      ],
+      "tags": [
+        "research-feed",
+        "CWE-787"
+      ],
+      "attributions": [],
+      "articles": [
+        {
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "published": "2027-01-02"
+        }
+      ],
+      "references": {
+        "advisories": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-132519",
+          "https://support.apple.com/en-us/150141",
+          "https://support.apple.com/en-us/150142",
+          "https://support.apple.com/en-us/150143",
+          "https://support.apple.com/en-us/150148",
+          "https://support.apple.com/en-us/150149"
+        ],
+        "pocs": [],
+        "writeups": [
+          "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
         ]
       }
     },
