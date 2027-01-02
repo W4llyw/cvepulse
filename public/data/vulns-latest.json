@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T06:01:37Z",
-  "count": 299,
+  "generated_at": "2027-01-02T19:24:48Z",
+  "count": 297,
   "sources": [
     "CISA KEV",
     "FIRST EPSS",
@@ -410,14 +410,14 @@
       "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.6975,
+        "epss_score": 0.7054,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2020-10-07",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -477,14 +477,14 @@
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.0626,
+        "epss_score": 0.0649,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-28",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -538,14 +538,14 @@
       "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
       "severity": {
         "cvss_score": 9.3,
-        "epss_score": null,
+        "epss_score": 0.0226,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2027-01-01",
         "kev_added": "2026-12-29",
-        "last_updated": "2027-01-01T18:11:10Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -846,14 +846,14 @@
       "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
       "severity": {
         "cvss_score": 9.3,
-        "epss_score": 0.0333,
+        "epss_score": 0.0834,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-12-17",
         "kev_added": "2026-12-22",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -9893,14 +9893,14 @@
       "summary": "PaperCut NG/MF contains a missing authentication for critical function vulnerability which allows an unauthenticated remote attacker to modify certain system configurations. This vulnerability can be chained with CVE-2026-82078.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.8442,
+        "epss_score": 0.8541,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-08-28",
         "kev_added": "2026-08-31",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -9983,14 +9983,14 @@
       "summary": "PaperCut NG/MF contains an unsafe reflection vulnerability that allows an attacker to manipulate system configuration parameters and execute arbitrary Java bytecode residing on the application classpath under the security context of the PaperCut server process. This vulnerability can be chained with CVE-2026-81578.",
       "severity": {
         "cvss_score": 9.1,
-        "epss_score": 0.6102,
+        "epss_score": 0.6317,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-08-28",
         "kev_added": "2026-08-31",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -11538,14 +11538,14 @@
       "summary": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
       "severity": {
         "cvss_score": 9.8,
-        "epss_score": 0.785,
+        "epss_score": 0.7968,
         "is_kev": true,
         "priority_tier": "critical"
       },
       "dates": {
         "published": "2026-07-22",
         "kev_added": "2026-07-22",
-        "last_updated": "2026-12-26T18:50:40Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -13840,14 +13840,14 @@
       "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
       "severity": {
         "cvss_score": 7.2,
-        "epss_score": 0.0211,
+        "epss_score": 0.024,
         "is_kev": true,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-12-23",
         "kev_added": "2026-12-29",
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -19919,47 +19919,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-160591",
-      "title": "Vim is an open source, command line text editor",
-      "summary": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
-      "severity": {
-        "cvss_score": 8.5,
-        "epss_score": 0.0104,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-27",
-        "kev_added": null,
-        "last_updated": "2026-12-29T17:57:31Z"
-      },
-      "affected": [],
-      "tags": [
-        "research-feed",
-        "CWE-78"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "published": "2026-12-28"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-160591",
-          "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
-        ]
-      }
-    },
-    {
       "cve_id": "CVE-2026-113805",
       "title": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nex...",
       "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.",
@@ -20040,81 +19999,6 @@
         "writeups": [
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
           "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
-        ]
-      }
-    },
-    {
-      "cve_id": "CVE-2026-132519",
-      "title": "An out-of-bounds write issue was addressed with improved bounds checking",
-      "summary": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
-      "severity": {
-        "cvss_score": 8.8,
-        "epss_score": 0.0083,
-        "is_kev": false,
-        "priority_tier": "high"
-      },
-      "dates": {
-        "published": "2026-12-14",
-        "kev_added": null,
-        "last_updated": "2027-01-02T06:01:31Z"
-      },
-      "affected": [
-        {
-          "vendor": "Apple",
-          "product": "Safari",
-          "versions": "< 27.3"
-        },
-        {
-          "vendor": "Apple",
-          "product": "Ipados",
-          "versions": "< 26.7.4"
-        },
-        {
-          "vendor": "Apple",
-          "product": "Ipados",
-          "versions": ">= 27.0, < 27.3"
-        },
-        {
-          "vendor": "Apple",
-          "product": "Iphone Os",
-          "versions": "< 27.3"
-        },
-        {
-          "vendor": "Apple",
-          "product": "Macos",
-          "versions": "< 27.3"
-        },
-        {
-          "vendor": "Apple",
-          "product": "Visionos",
-          "versions": "< 27.3"
-        }
-      ],
-      "tags": [
-        "research-feed",
-        "CWE-787"
-      ],
-      "attributions": [],
-      "articles": [
-        {
-          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-          "published": "2027-01-02"
-        }
-      ],
-      "references": {
-        "advisories": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-132519",
-          "https://support.apple.com/en-us/150141",
-          "https://support.apple.com/en-us/150142",
-          "https://support.apple.com/en-us/150143",
-          "https://support.apple.com/en-us/150148",
-          "https://support.apple.com/en-us/150149"
-        ],
-        "pocs": [],
-        "writeups": [
-          "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
         ]
       }
     },
@@ -20282,14 +20166,14 @@
       "summary": "WordPress is vulnerable to a pre-auth reflected XSS vulnerability on the login screen.\r\n\r\nVia a specially crafted malicious third-party website hosted by an attacker, it is possible for this to be escalated to an RCE vulnerability with conditions outside of the attackers control. This requires successful social engineering of and explicit interaction by the target victim.\r\n\r\nThis issue affects all versions of WordPress. Version 7.0.3 has been released, containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.\r\n\r\nDiscovered and responsibly disclosed by [the team at pwn.ai](https://pwn.ai/).",
       "severity": {
         "cvss_score": 8.9,
-        "epss_score": 0.6602,
+        "epss_score": 0.5773,
         "is_kev": false,
         "priority_tier": "high"
       },
       "dates": {
         "published": "2026-08-07",
         "kev_added": null,
-        "last_updated": "2026-12-21T01:14:14Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [],
       "tags": [
@@ -21453,7 +21337,7 @@
       "dates": {
         "published": "2026-12-22",
         "kev_added": null,
-        "last_updated": "2026-12-30T23:51:49Z"
+        "last_updated": "2027-01-02T19:24:43Z"
       },
       "affected": [
         {
@@ -21487,9 +21371,9 @@
         "writeups": [
           "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
           "https://git.kernel.org/stable/c/3a1ec21f0975c1e2486bf83d88cc962ce93b01b8",
+          "https://git.kernel.org/stable/c/d2335c72c2e8504fcfc9aa0081c1ac77c74103fa",
           "https://git.kernel.org/stable/c/5b1d2f82437906aecf69178af5439055a8e92bfa",
           "https://git.kernel.org/stable/c/860c980366b59865f9ea7e1fe2750e06dd3c1f0b",
-          "https://git.kernel.org/stable/c/d2335c72c2e8504fcfc9aa0081c1ac77c74103fa",
           "https://git.kernel.org/stable/c/e048a66805d89abb1694a6cdb3353a0ec2322792"
         ]
       }
